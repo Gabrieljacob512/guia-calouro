@@ -1,0 +1,20 @@
+name: Auditoria de Qualidade e SSOT
+
+on:
+  push:
+    branches: [main, feat-gabriel-jacob]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Verificar sincronização SSOT dos 11 HTMLs
+        run: node scripts/build-static.mjs --check
+      - name: Auditar WebP, zero vídeos, acessibilidade e orçamento <= 265 KB
+        run: node scripts/validate-assets.mjs

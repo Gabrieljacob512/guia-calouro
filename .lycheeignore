@@ -1,0 +1,18 @@
+# Domínios institucionais com WAF estrito ou restrição de rede interna/VPN que retornam 403/429 para crawlers automatizados
+^https://centraldeservicos\.uneb\.br
+^https://gerinf\.uneb\.br
+^https://prograd\.uneb\.br
+^https://ppg\.uneb\.br
+^https://proex\.uneb\.br
+^https://sain\.uneb\.br
+^https://praes\.uneb\.br
+^https://proaf\.uneb\.br
+^https://conselhos\.uneb\.br
+^https://saberaberto\.uneb\.br
+^https://www\.periodicos\.capes\.gov\.br
+^https://www\.tag\.ouvidoriageral\.ba\.gov\.br
+^https://cadunico\.dataprev\.gov\.br
+^https://www\.figma\.com/education
+^https://www\.spotify\.com/br-pt/student
+^https://www\.youtube\.com/premium/student
+^https://br\.amazonforum\.com
