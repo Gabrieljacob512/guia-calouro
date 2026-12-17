@@ -1,0 +1,59 @@
+<div class="skip-links">
+  <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo principal [1]</a>
+  <a class="skip-link" href="#menu-principal">Ir para o menu [2]</a>
+</div>
+
+<div class="utility-bar" aria-label="Atalhos e ferramentas de acessibilidade">
+  <div class="container utility-bar__inner">
+    <div class="utility-bar__links">
+      <a class="utility-bar__link" href="#conteudo-principal">Conteúdo [1]</a>
+      <a class="utility-bar__link" href="#menu-principal">Menu [2]</a>
+      <a class="utility-bar__link" href="portais-e-contatos.html#glossario">Portais e Siglas [3]</a>
+    </div>
+    <div class="utility-bar__controls" role="group" aria-label="Ajustar leitura e contraste">
+      <button type="button" class="a11y-btn" data-font-action="sm" aria-pressed="false" aria-label="Diminuir tamanho da letra">A−</button>
+      <button type="button" class="a11y-btn" data-font-action="default" aria-pressed="true" aria-label="Tamanho padrão da letra">Padrão</button>
+      <button type="button" class="a11y-btn" data-font-action="lg" aria-pressed="false" aria-label="Aumentar tamanho da letra">A+</button>
+      <button type="button" class="a11y-btn" id="btn-high-contrast" aria-pressed="false">Alto Contraste</button>
+      <span id="a11y-live" class="sr-only" aria-live="polite"></span>
+    </div>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container site-header__top">
+    <a class="site-brand" href="index.html">
+      <span class="site-brand__title">Guia do Calouro — UNEB Campus II</span>
+      <span class="site-brand__sub">Alagoinhas · DCET II · DEDC II · DLLARTES II</span>
+    </a>
+    <button
+      type="button"
+      class="menu-toggle"
+      id="menu-toggle-btn"
+      aria-expanded="false"
+      aria-controls="menu-principal-lista"
+    >
+      <svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true" focusable="false">
+        <line x1="3" y1="6" x2="21" y2="6"></line>
+        <line x1="3" y1="12" x2="21" y2="12"></line>
+        <line x1="3" y1="18" x2="21" y2="18"></line>
+      </svg>
+      <span>Menu</span>
+    </button>
+  </div>
+
+  <nav class="primary-nav container" id="menu-principal" aria-label="Navegação principal">
+    <ul class="primary-nav__list" id="menu-principal-lista">
+      <li><a class="primary-nav__link" href="index.html">Início</a></li>
+      <li><a class="primary-nav__link" href="campus-ii.html">Campus II</a></li>
+      <li><a class="primary-nav__link" href="vida-academica.html">Vida Acadêmica</a></li>
+      <li><a class="primary-nav__link" href="aulas-online.html">Aulas Online</a></li>
+      <li><a class="primary-nav__link" href="nupe.html">NUPE e NAIs</a></li>
+      <li class="primary-nav__item--mobile-only"><a class="primary-nav__link" href="nais-inclusao.html">NAIs e Inclusão</a></li>
+      <li><a class="primary-nav__link" href="beneficios.html">Benefícios</a></li>
+      <li><a class="primary-nav__link" href="assistencia-estudantil.html">Assistência</a></li>
+      <li><a class="primary-nav__link" href="pos-graduacao.html">Pós-Graduação</a></li>
+      <li class="primary-nav__item--mobile-only"><a class="primary-nav__link" href="portais-e-contatos.html">Portais e Siglas</a></li>
+    </ul>
+  </nav>
+</header>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gabrieljacob512.github.io/guia-calouro/sitemap.xml

@@ -1,0 +1,94 @@
+{
+  "reference_period": "2026.2 / Vestibular 2027",
+  "verified_at": "2026-12-17",
+  "source_url": "https://portal.uneb.br/",
+  "source_title": "Portais Oficiais DCET II, DEDC II, DLLARTES II, Biblioteca Campus II, Edital 015/2026 e Vestibular 2027",
+  "campus": {
+    "nome": "UNEB — Campus II (Alagoinhas)",
+    "endereco": "Av. Governador Landulfo Alves / Rodovia BR-110, Km 03 (Km 342), Bairro Riacho do Mel — CEP 48005-880, Alagoinhas/BA",
+    "horarios": "Campus: segunda a sexta, 7h30 às 22h; sábados, 7h30 às 11h30. Secretarias: 8h–12h e 14h–18h.",
+    "alerta_endereco": "Todos os 3 departamentos funcionam no mesmo complexo da BR-110 (Km 03). O rodapé do site oficial do DLLARTES II grafa 'BR 101' por erro de digitação.",
+    "transporte": {
+      "linhas": "Linhas municipais 5135 – UNEB e Linha 06, com viagem noturna estendida até 23h.",
+      "cartao": "Cartão Estudantil All Card / aplicativo KIM+ (SMTT Alagoinhas): meia-passagem a R$ 2,30 (tarifa inteira R$ 4,60, ref. jan/2026). Envio de lista institucional pela PRAES via meiapassagem@uneb.br.",
+      "tarifa_zero": "Tarifa Zero aos domingos e feriados municipais no transporte coletivo de Alagoinhas."
+    }
+  },
+  "biblioteca": {
+    "nome": "Biblioteca Carlos Drummond de Andrade (BIB - ALAGOINHAS)",
+    "horario": "Segunda a sexta, 8h às 21h",
+    "portal_url": "https://bibliotecacampus2.uneb.br/",
+    "pergamum_url": "https://pergamum.uneb.br/pergamumweb/",
+    "minha_biblioteca_url": "https://dliportal.zbra.com.br/",
+    "saberaberto_url": "https://www.saberaberto.uneb.br/",
+    "acessivel_url": "https://www.biblioteca.uneb.br/pesquisa_acessibilidade",
+    "contatos": "Manoela Ribeiro Vieira — (75) 3163-3545 · manoelavieira@uneb.br | Rita Barreto — (75) 3422-1139 · rcsbarreto@uneb.br",
+    "regras": "Faça o quiz online na página da Biblioteca Campus II e ative o cadastro presencialmente com comprovante de matrícula, comprovante de residência e foto. Graduação retira até 3 livros por 7 dias (pós-graduação por 15 dias), com até 2 renovações no Pergamum. Atraso na devolução gera multa ou bloqueio de matrícula no Sagres.",
+    "alerta": "A capa de bibliotecacampus2.uneb.br reaproveita texto da biblioteca de Salvador ('Edivaldo Machado Boaventura'), mas o quiz e o cadastro atendem o Campus II."
+  },
+  "departamentos": [
+    {
+      "id": "dcet-ii",
+      "sigla": "DCET II",
+      "nome": "Departamento de Ciências Exatas e da Terra II",
+      "resumo": "Reúne cursos de ciências biológicas, matemática, engenharia de software e engenharia ambiental e sanitária, além de laboratórios de informática, maker e biociências.",
+      "portal_url": "https://dcet.alagoinhas.uneb.br/",
+      "estrutura_url": "https://dcet.alagoinhas.uneb.br/estrutura/",
+      "nupe_url": "https://dcet.alagoinhas.uneb.br/nucleo-de-pesquisa-e-extensao/",
+      "nupe_alerta": "",
+      "nupe_coord": "Prof. José Roberto de Araújo Fontoura (jfontoura@uneb.br) · Secretaria: Sandra Elias (nupedcet2@uneb.br) · (75) 3163-3516",
+      "nai_email": "naidcet2@uneb.br",
+      "ti_contato": "Gabriel Araújo dos Santos · (75) 3163-3526 · gabaraujo@uneb.br",
+      "protocolo_email": "miguelfaro@uneb.br / listaprotdcet2@uneb.br · (75) 3163-3533",
+      "cursos": [
+        { "nome": "Ciências Biológicas", "grau": "Licenciatura", "turno": "Matutino / Diurno", "duracao": "8 semestres", "url": "https://dcet.alagoinhas.uneb.br/ciencias-biologicas/" },
+        { "nome": "Matemática", "grau": "Licenciatura", "turno": "Matutino / Diurno", "duracao": "8 semestres", "url": "https://dcet.alagoinhas.uneb.br/matematica/" },
+        { "nome": "Engenharia de Software", "grau": "Bacharelado", "turno": "Diurno", "duracao": "8 semestres (Res. CONSEPE nº 2.256/2024)", "url": "https://dcet.alagoinhas.uneb.br/engenharia-de-software/" },
+        { "nome": "Engenharia Ambiental e Sanitária", "grau": "Bacharelado", "turno": "Noturno", "duracao": "10 semestres (nos editais: Eng. Sanitária e Ambiental)", "url": "https://dcet.alagoinhas.uneb.br/engenharia-ambiental-sanitaria/" }
+      ],
+      "alerta_portal": "As páginas dos cursos no site do DCET II exibem '0 semestres' por erro de preenchimento e há dois typos '.brr' em e-mails internos."
+    },
+    {
+      "id": "dedc-ii",
+      "sigla": "DEDC II",
+      "nome": "Departamento de Educação II",
+      "resumo": "Concentra cursos ligados à educação física, história e pedagogia, formando professores, pesquisadores e profissionais de esporte, cultura e educação.",
+      "portal_url": "https://dedc.alagoinhas.uneb.br/",
+      "estrutura_url": "https://dedc.alagoinhas.uneb.br/estrutura/",
+      "nupe_url": "https://dedc.alagoinhas.uneb.br/nucleo-de-pesquisa-e-extensao/",
+      "nupe_alerta": "A tabela de projetos no site oficial mantém 1 linha de exemplo vazia, mas os contatos da coordenação são reais.",
+      "nupe_coord": "Prof. Rafael Leal Dantas Estrela (rlestrela@uneb.br) · Secretaria: Karla Cristiane (kreis@uneb.br) · (75) 3422-1139",
+      "nai_email": "naidedc2@uneb.br",
+      "ti_contato": "Danilo Lima Júnior · (75) 3163-3526 · dljunior@uneb.br",
+      "protocolo_email": "listaprotdedc2@uneb.br · (75) 3422-1139",
+      "cursos": [
+        { "nome": "Educação Física (Licenciatura)", "grau": "Licenciatura", "turno": "Diurno", "duracao": "8 semestres (16 vagas no Vest. 2027)", "url": "https://dedc.alagoinhas.uneb.br/educacao-fisica/" },
+        { "nome": "Educação Física (Bacharelado)", "grau": "Bacharelado", "turno": "Diurno", "duracao": "8 semestres (16 vagas separadas no Vest. 2027)", "url": "https://dedc.alagoinhas.uneb.br/educacao-fisica/" },
+        { "nome": "História", "grau": "Licenciatura", "turno": "Noturno e Vespertino (novo turno no Vest. 2027)", "duracao": "8 semestres", "url": "https://dedc.alagoinhas.uneb.br/historia/" },
+        { "nome": "Pedagogia", "grau": "Licenciatura", "turno": "Noturno", "duracao": "8 semestres (curso e colegiado ativos; sem novas vagas regulares nos quadros de 2025–2027)", "url": "https://dedc.alagoinhas.uneb.br/pedagogia/" }
+      ],
+      "alerta_portal": "As páginas dos cursos no site do DEDC II exibem '0 semestres' e campos modelo em NDE/TCC/Estágio; confira sempre os turnos no edital vigente."
+    },
+    {
+      "id": "dllartes-ii",
+      "sigla": "DLLARTES II",
+      "nome": "Departamento de Linguística, Literatura e Artes II",
+      "resumo": "Dedica-se ao ensino, pesquisa e extensão em língua portuguesa, literaturas e línguas estrangeiras (inglês, francês — único presencial da UNEB — e língua chinesa), além de abrigar o único doutorado do Campus II.",
+      "portal_url": "https://www.dllartes2.uneb.br/",
+      "estrutura_url": "https://www.dllartes2.uneb.br/estrutura/",
+      "nupe_url": "https://www.dllartes2.uneb.br/estrutura/",
+      "nupe_alerta": "ALERTA EDITORIAL: a subpágina /nucleo-de-pesquisa-e-extensao/ deste site contém texto fictício ('Fulana Maria da Silva'). Utilize o link de /estrutura/ e os contatos reais ao lado.",
+      "nupe_coord": "Prof. Rafael Leal Dantas Estrela (restrela@uneb.br) · Secretaria do departamento: ltoliveira@uneb.br · (75) 3422-1139",
+      "nai_email": "listanaidllartes2@uneb.br",
+      "ti_contato": "Tiago Cerqueira · (75) 3422-1139 · tccerqueira@uneb.br",
+      "protocolo_email": "Secretaria Geral: ltoliveira@uneb.br · (75) 3422-1139",
+      "cursos": [
+        { "nome": "Letras — Língua Portuguesa e Literaturas (Vernáculas)", "grau": "Licenciatura", "turno": "Vespertino (nos editais recentes)", "duracao": "8 semestres", "url": "https://www.dllartes2.uneb.br/licenciatura-em-letras-vernaculas/" },
+        { "nome": "Letras — Língua Inglesa e Literaturas", "grau": "Licenciatura", "turno": "Vespertino (nos editais recentes)", "duracao": "8 semestres", "url": "https://www.dllartes2.uneb.br/licenciatura-em-letras-ingles-e-literaturas/" },
+        { "nome": "Letras — Língua Francesa e Literaturas", "grau": "Licenciatura", "turno": "Vespertino (único presencial da UNEB; ausente no Vest. 2027)", "duracao": "8 semestres", "url": "https://www.dllartes2.uneb.br/licenciatura-em-letras-lingua-francesa-e-literaturas/" },
+        { "nome": "Letras — Dupla Habilitação em Língua Chinesa, Portuguesa e Literaturas", "grau": "Licenciatura", "turno": "Integral (implantado em 2026; ofertado no Vest. 2027)", "duracao": "Sem página individual no site do DLLARTES II; ver Vestibular 2027", "url": "https://vestibular2027.uneb.br/" }
+      ],
+      "alerta_portal": "ALERTA GRAVE: as 3 páginas individuais de Letras no portal do DLLARTES II exibem 'Lorem ipsum', contatos fictícios ('Cicrana Santos') e endereço de Salvador. Para dados oficiais atualizados, consulte a página do Vestibular 2027 ou a secretaria."
+    }
+  ]
+}

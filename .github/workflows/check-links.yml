@@ -1,0 +1,19 @@
+name: Verificação Periódica de Links Oficiais
+
+on:
+  schedule:
+    - cron: "0 9 1 * *"
+  workflow_dispatch:
+
+jobs:
+  link-checker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verificar links nos HTMLs e JSONs
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: "--no-progress --accept 200,206,301,302,403,429 *.html assets/data/*.json"
+          fail: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
