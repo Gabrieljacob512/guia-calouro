@@ -41,9 +41,9 @@
 ### Fase 3 — Customização do Workspace (`AGENTS.md` e `.agents/skills/`) *(CONCLUÍDA)*
 - Criação das regras permanentes em [`AGENTS.md`](../AGENTS.md) e das 3 skills sob demanda: `editorial-a11y-css`, `webp-media-pipeline` e `uneb-source-curator`.
 
-### Fase 4 — Design System Editorial, Fontes `.woff2` & Mídia 100% WebP *(CONCLUÍDA)*
-- CSS modular com `@layer` em [`assets/css/`](../assets/css/) (`tokens.css`, `base.css`, `layout.css`, `components.css`, `themes.css`), paleta WCAG AAA, escala compacta (`15px`) e destaque no hover do menu.
-- Fontes `Atkinson Hyperlegible` e `Source Serif 4` auto-hospedadas em [`assets/fonts/`](../assets/fonts/) (`55,1 KB` total).
+### Fase 4 — Design System Portal UNEB, Fontes `.woff2` & Mídia 100% WebP *(CONCLUÍDA)*
+- CSS modular com `@layer` em [`assets/css/`](../assets/css/) (`tokens.css`, `base.css`, `layout.css`, `components.css`, `themes.css`), identidade institucional Portal UNEB (`#FFFFFF`/`#F7FAFF`/`#2A4993`/`#CF2E2E`/`#F5B731`), fonte `Poppins`, escala compacta (`15px`) e destaque no hover do menu.
+- Fontes `Poppins` (`400`, `600`, `700`) auto-hospedadas em [`assets/fonts/`](../assets/fonts/) (`23,1 KB` total).
 - Ilustrações autorais, diagramas em PT-BR e logos oficiais 100% em `.webp` em [`assets/img/`](../assets/img/) (zero vídeos).
 
 ### Fase 5 — Desenvolvimento Modular em HTML5, CSS3 e JS Puro *(CONCLUÍDA)*

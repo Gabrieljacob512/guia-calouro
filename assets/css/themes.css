@@ -1,7 +1,7 @@
 @layer themes {
   @media (prefers-contrast: more) {
     :root {
-      --color-border-subtle: #464E58;
+      --color-border-subtle: #2A4993;
     }
   }
 

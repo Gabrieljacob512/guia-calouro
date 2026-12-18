@@ -74,6 +74,7 @@
 | **SiSU UNEB (Editais da Seleção)** | `https://www.sisu.uneb.br/index.php/editais-da-selecao/` | `Editais do SiSU UNEB` | Editais, quadros de vagas, listas de espera e convocações de matrícula via SiSU/ENEM na UNEB. Acesso público. | **Verificado via `google:browse`**: carregado ao vivo normalmente. |
 | **Sistema de Seleção — Editais CPS / Vagas Remanescentes** | `https://uneb.selecao.net.br/informacoes/6/` | `Inscrições Seleção / Vestibular` | Portal operacional de inscrições e informações de processos seletivos da UNEB. Acesso público para consulta / CPF e senha para inscrição. | **Verificado via `google:browse`**: funciona sem `www.`. **Atenção:** a variante com `www.` falhou no browse; usar sempre sem `www.`. |
 | **Portal Unificado de Editais UNEB** | `https://editais.uneb.br/` | `Todos os Editais da UNEB` | Buscador central de editais abertos e encerrados (vestibular, bolsas, moradia, extensão, IC, vagas remanescentes). Acesso público. | **Verificado via `google:browse`**: carregado ao vivo normalmente. |
+| **Plataforma Lattes (CNPq — Cadastro e Atualização)** | `https://lattes.cnpq.br/` | `Plataforma Lattes (CNPq)` | Cadastro gratuito de currículo acadêmico (obrigatório em seleções de iniciação científica, extensão, monitoria e pós-graduação na UNEB). Fluxo direto de cadastro: `https://wwws.cnpq.br/cvlattesweb/pkg_cv_estr.inicio`. | **Verificado via `curl -sIL`** (`HTTP/2 200` em `https://lattes.cnpq.br/`) e confirmado via **`google_search`** (`pkg_cv_estr.inicio`). |
 
 ### Documentos Oficiais, Resoluções, Editais e Referências da Seção
 

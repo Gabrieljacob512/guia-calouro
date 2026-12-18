@@ -1,396 +1,81 @@
 @layer layout {
-  .container {
-    width: 100%;
-    max-width: var(--container-max);
-    margin-inline: auto;
-    padding-inline: var(--space-4);
-  }
+  .container { width: 100%; max-width: var(--container-max); margin-inline: auto; padding-inline: var(--space-4); }
 
-  /* Cabeçalho Limpo e Marca Oficial UNEB */
-  .site-header {
-    background-color: var(--color-bg-card);
-    border-bottom: 2px solid var(--color-border-subtle);
-  }
+  /* Cabeçalho Institucional Portal UNEB */
+  .site-header { background-color: var(--color-bg-card); border-top: 4px solid var(--color-accent-blue); border-image: linear-gradient(90deg, #2156B8 0 60%, #CF2E2E 60% 85%, #F5B731 85% 100%) 1; border-image-width: 4px 0 0 0; border-bottom: 1px solid var(--color-border-subtle); box-shadow: var(--shadow-header); }
+  .site-header__top { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); padding-block: 0.55rem; }
+  .site-brand { display: inline-flex; flex-direction: row; align-items: center; text-decoration: none; color: var(--color-heading); gap: 0.7rem; min-width: 0; flex: 1 1 auto; }
+  .brand-logo { height: 2.4rem; width: auto; flex-shrink: 0; border-radius: 0; }
+  .site-brand__text { display: flex; flex-direction: column; gap: 0.08rem; min-width: 0; }
+  .site-brand__title { font-family: var(--font-heading); font-weight: 700; font-size: clamp(0.98rem, 0.92rem + 0.3vw, 1.15rem); line-height: 1.2; color: var(--color-heading); }
+  .site-brand__sub { font-size: 0.76rem; color: var(--color-ink-muted); }
 
-  .site-header__top {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: var(--space-3);
-    padding-block: 0.6rem;
-  }
+  .menu-toggle { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; white-space: nowrap; gap: var(--space-2); min-width: var(--tap-min); min-height: var(--tap-min); padding: 0 var(--space-3); background-color: var(--color-btn-primary-bg); color: var(--color-btn-primary-fg); border: 2px solid var(--color-btn-primary-bg); border-radius: var(--radius-sm); font-size: 0.88rem; font-weight: 600; cursor: pointer; }
+  .primary-nav { border-top: 1px solid var(--color-border-subtle); padding-block: 0.3rem; }
+  .primary-nav__list { list-style: none; margin: 0; padding: 0; display: none; flex-direction: column; gap: var(--space-1); max-width: none; }
+  .primary-nav__list.is-open { display: flex; padding-bottom: var(--space-3); }
 
-  .site-brand {
-    display: inline-flex;
-    flex-direction: row;
-    align-items: center;
-    text-decoration: none;
-    color: var(--color-ink-primary);
-    gap: 0.7rem;
-    min-width: 0;
-    flex: 1 1 auto;
-  }
-
-  .brand-logo {
-    height: 2.35rem;
-    width: auto;
-    flex-shrink: 0;
-    border-radius: 0;
-  }
-
-  .site-brand__text {
-    display: flex;
-    flex-direction: column;
-    gap: 0.1rem;
-    min-width: 0;
-  }
-
-  .site-brand__title {
-    font-family: var(--font-serif);
-    font-weight: 700;
-    font-size: clamp(1rem, 0.94rem + 0.3vw, 1.18rem);
-    line-height: 1.2;
-    color: var(--color-link);
-  }
-
-  .site-brand__sub {
-    font-size: 0.78rem;
-    color: var(--color-ink-muted);
-  }
-
-  .menu-toggle {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-    white-space: nowrap;
-    gap: var(--space-2);
-    min-width: var(--tap-min);
-    min-height: var(--tap-min);
-    padding: 0 var(--space-3);
-    background-color: var(--color-btn-primary-bg);
-    color: var(--color-btn-primary-fg);
-    border: 2px solid var(--color-btn-primary-bg);
-    border-radius: var(--radius-sm);
-    font-size: 0.88rem;
-    font-weight: 700;
-    cursor: pointer;
-  }
-
-  .primary-nav {
-    border-top: 1px solid var(--color-border-subtle);
-    padding-block: 0.35rem;
-  }
-
-  .primary-nav__list {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    display: none;
-    flex-direction: column;
-    gap: var(--space-1);
-    max-width: none;
-  }
-
-  .primary-nav__list.is-open {
-    display: flex;
-    padding-bottom: var(--space-3);
-  }
-
-  .primary-nav__link {
-    position: relative;
-    display: inline-flex;
-    align-items: center;
-    min-height: var(--tap-min);
-    padding: 0.35rem 0.62rem;
-    border-radius: var(--radius-sm);
-    text-decoration: none;
-    font-weight: 700;
-    color: var(--color-ink-primary);
-    width: 100%;
-    transform-origin: center;
-    will-change: transform;
-    transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1),
-      background-color 200ms ease,
-      color 200ms ease,
-      box-shadow 220ms ease;
-  }
-
-  .primary-nav__link::after {
-    content: "";
-    position: absolute;
-    left: 0.55rem;
-    right: 0.55rem;
-    bottom: 0.35rem;
-    height: 2.5px;
-    border-radius: 2px;
-    background-color: var(--color-accent-terracotta);
-    transform: scaleX(0);
-    transform-origin: center;
-    transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
-  }
-
-  .primary-nav__link:hover,
-  .primary-nav__link:focus-visible {
-    background-color: var(--color-bg-surface);
-    color: var(--color-link);
-    transform: scale(1.11) translateY(-1px);
-    box-shadow: 0 4px 12px rgba(18, 60, 105, 0.14);
-    z-index: 2;
-  }
-
-  .primary-nav__link:hover::after,
-  .primary-nav__link:focus-visible::after {
-    transform: scaleX(1);
-  }
-
-  .primary-nav__link[aria-current="page"] {
-    background-color: var(--color-btn-primary-bg);
-    color: var(--color-btn-primary-fg);
-  }
-
-  .primary-nav__link[aria-current="page"]::after {
-    background-color: var(--color-bg-canvas);
-  }
-
-  .primary-nav__link[aria-current="page"]:hover,
-  .primary-nav__link[aria-current="page"]:focus-visible {
-    background-color: var(--color-btn-primary-hover);
-    color: var(--color-btn-primary-fg);
-    transform: scale(1.08) translateY(-1px);
-    box-shadow: 0 6px 16px rgba(18, 60, 105, 0.22);
-  }
+  .primary-nav__link { position: relative; display: inline-flex; align-items: center; min-height: var(--tap-min); padding: 0.3rem 0.56rem; border-radius: var(--radius-sm); text-decoration: none; font-weight: 600; color: var(--color-heading); width: 100%; transform-origin: center; will-change: transform; transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1), background-color 200ms ease, color 200ms ease, box-shadow 220ms ease; }
+  .primary-nav__link::after { content: ""; position: absolute; left: 0.5rem; right: 0.5rem; bottom: 0.35rem; height: 2.5px; border-radius: 2px; background-color: var(--color-accent-red); transform: scaleX(0); transform-origin: center; transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1); }
+  .primary-nav__link:hover, .primary-nav__link:focus-visible { background-color: var(--color-bg-hero); color: var(--color-heading-deep); transform: scale(1.11) translateY(-1px); box-shadow: 0 4px 12px rgba(29, 79, 168, 0.14); z-index: 2; }
+  .primary-nav__link:hover::after, .primary-nav__link:focus-visible::after { transform: scaleX(1); }
+  .primary-nav__link[aria-current="page"] { background-color: var(--color-btn-primary-bg); color: var(--color-btn-primary-fg); }
+  .primary-nav__link[aria-current="page"]::after { background-color: var(--color-bg-canvas); }
+  .primary-nav__link[aria-current="page"]:hover, .primary-nav__link[aria-current="page"]:focus-visible { background-color: var(--color-btn-primary-hover); color: var(--color-btn-primary-fg); transform: scale(1.08) translateY(-1px); box-shadow: 0 6px 16px rgba(13, 77, 153, 0.22); }
 
   @media (min-width: 48rem) {
-    .menu-toggle {
-      display: none;
-    }
-
-    .primary-nav__list {
-      display: flex;
-      flex-direction: row;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 0.2rem 0.35rem;
-    }
-
-    .primary-nav__link {
-      width: auto;
-      font-size: 0.84rem;
-    }
+    .menu-toggle { display: none; }
+    .primary-nav__list { display: flex; flex-direction: row; flex-wrap: wrap; align-items: center; gap: 0.15rem 0.22rem; }
+    .primary-nav__link { width: auto; font-size: 0.81rem; padding: 0.3rem 0.52rem; }
   }
 
   /* Transições Laterais Suaves Entre Páginas */
-  @keyframes pageSlideInRight {
-    from {
-      opacity: 0;
-      transform: translate3d(52px, 0, 0);
-    }
-    to {
-      opacity: 1;
-      transform: translate3d(0, 0, 0);
-    }
-  }
+  @keyframes pageSlideInRight { from { opacity: 0; transform: translate3d(52px, 0, 0); } to { opacity: 1; transform: translate3d(0, 0, 0); } }
+  @keyframes pageSlideInLeft { from { opacity: 0; transform: translate3d(-52px, 0, 0); } to { opacity: 1; transform: translate3d(0, 0, 0); } }
+  @keyframes pageFadeIn { from { opacity: 0; transform: translate3d(0, 10px, 0); } to { opacity: 1; transform: translate3d(0, 0, 0); } }
 
-  @keyframes pageSlideInLeft {
-    from {
-      opacity: 0;
-      transform: translate3d(-52px, 0, 0);
-    }
-    to {
-      opacity: 1;
-      transform: translate3d(0, 0, 0);
-    }
-  }
-
-  @keyframes pageFadeIn {
-    from {
-      opacity: 0;
-      transform: translate3d(0, 10px, 0);
-    }
-    to {
-      opacity: 1;
-      transform: translate3d(0, 0, 0);
-    }
-  }
-
-  .breadcrumb,
-  .main-content {
-    animation: pageFadeIn 280ms cubic-bezier(0.22, 1, 0.36, 1) both;
-  }
-
-  [data-page-enter="forward"] .breadcrumb,
-  [data-page-enter="forward"] .main-content {
-    animation: pageSlideInRight 380ms cubic-bezier(0.22, 1, 0.36, 1) both;
-  }
-
-  [data-page-enter="backward"] .breadcrumb,
-  [data-page-enter="backward"] .main-content {
-    animation: pageSlideInLeft 380ms cubic-bezier(0.22, 1, 0.36, 1) both;
-  }
-
-  [data-page-leave="forward"] .breadcrumb,
-  [data-page-leave="forward"] .main-content {
-    opacity: 0;
-    transform: translate3d(-44px, 0, 0);
-    transition: transform 200ms cubic-bezier(0.4, 0, 0.2, 1), opacity 180ms ease;
-  }
-
-  [data-page-leave="backward"] .breadcrumb,
-  [data-page-leave="backward"] .main-content {
-    opacity: 0;
-    transform: translate3d(44px, 0, 0);
-    transition: transform 200ms cubic-bezier(0.4, 0, 0.2, 1), opacity 180ms ease;
-  }
+  .breadcrumb, .main-content { animation: pageFadeIn 280ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+  [data-page-enter="forward"] .breadcrumb, [data-page-enter="forward"] .main-content { animation: pageSlideInRight 380ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+  [data-page-enter="backward"] .breadcrumb, [data-page-enter="backward"] .main-content { animation: pageSlideInLeft 380ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+  [data-page-leave="forward"] .breadcrumb, [data-page-leave="forward"] .main-content { opacity: 0; transform: translate3d(-44px, 0, 0); transition: transform 200ms cubic-bezier(0.4, 0, 0.2, 1), opacity 180ms ease; }
+  [data-page-leave="backward"] .breadcrumb, [data-page-leave="backward"] .main-content { opacity: 0; transform: translate3d(44px, 0, 0); transition: transform 200ms cubic-bezier(0.4, 0, 0.2, 1), opacity 180ms ease; }
 
   /* Breadcrumb e Conteúdo Principal */
-  .breadcrumb {
-    padding-top: var(--space-3);
-    font-size: 0.84rem;
-    color: var(--color-ink-muted);
+  .breadcrumb { padding-top: var(--space-3); font-size: 0.84rem; color: var(--color-ink-muted); }
+  .breadcrumb ol { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: var(--space-2); max-width: none; }
+  .breadcrumb li + li::before { content: "›"; margin-right: var(--space-2); color: var(--color-ink-muted); }
+  .main-content { padding-block: var(--space-4) var(--space-7); }
+  .section { padding-block: var(--space-5); border-top: 1px solid var(--color-border-subtle); }
+  .section:first-child { padding-top: 0; border-top: 0; }
+
+  /* Barra dupla azul/vermelha característica do Portal UNEB */
+  .main-content .section > h2 { padding-bottom: 0.15rem; }
+  .main-content .section > h2::after {
+    content: ""; display: block; width: 100%; max-width: 16rem; height: 2px; margin-top: 0.45rem;
+    background: linear-gradient(90deg, #2156B8 0 4.5rem, transparent 4.5rem 5rem, #CF2E2E 5rem 100%);
   }
 
-  .breadcrumb ol {
-    list-style: none;
-    padding: 0;
-    display: flex;
-    flex-wrap: wrap;
-    gap: var(--space-2);
-    max-width: none;
-  }
+  .section__lead { color: var(--color-ink-muted); font-size: 1em; margin-bottom: var(--space-3); }
+  .grid-2, .grid-3 { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-4); margin-top: var(--space-3); }
+  @media (min-width: 42rem) { .grid-2, .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (min-width: 62rem) { .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 
-  .breadcrumb li + li::before {
-    content: "›";
-    margin-right: var(--space-2);
-    color: var(--color-ink-muted);
-  }
+  .toc-box, .sibling-trail { background-color: var(--color-bg-surface); border: 1px solid var(--color-border-subtle); border-radius: var(--radius-md); padding: var(--space-3) var(--space-4); margin-block: var(--space-3); font-size: 0.88rem; }
+  .toc-box__list { list-style: none; padding: 0; margin-top: var(--space-1); display: flex; flex-wrap: wrap; gap: var(--space-1) var(--space-4); max-width: none; }
+  .toc-box__list a { display: inline-flex; align-items: center; min-height: var(--tap-min); font-weight: 600; }
+  .primary-nav__list > li, .breadcrumb li, .toc-box__list > li { margin-top: 0; }
 
-  .main-content {
-    padding-block: var(--space-4) var(--space-7);
-  }
+  .next-steps { margin-top: var(--space-5); padding: var(--space-4); background-color: var(--color-bg-surface); border: 1px solid var(--color-border-subtle); border-left: 4px solid var(--color-accent-blue); border-radius: var(--radius-md); }
+  .next-steps__actions { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-top: var(--space-3); }
 
-  .section {
-    padding-block: var(--space-5);
-    border-top: 1px solid var(--color-border-subtle);
-  }
-
-  .section:first-child {
-    padding-top: 0;
-    border-top: 0;
-  }
-
-  .section__lead {
-    color: var(--color-ink-muted);
-    font-size: 1em;
-    margin-bottom: var(--space-3);
-  }
-
-  .grid-2,
-  .grid-3 {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: var(--space-4);
-    margin-top: var(--space-3);
-  }
-
-  @media (min-width: 42rem) {
-    .grid-2,
-    .grid-3 {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-  }
-
-  @media (min-width: 62rem) {
-    .grid-3 {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-  }
-
-  .toc-box,
-  .sibling-trail {
-    background-color: var(--color-bg-surface);
-    border: 1px solid var(--color-border-subtle);
-    border-radius: var(--radius-md);
-    padding: var(--space-3) var(--space-4);
-    margin-block: var(--space-3);
-    font-size: 0.9rem;
-  }
-
-  .toc-box__list {
-    list-style: none;
-    padding: 0;
-    margin-top: var(--space-1);
-    display: flex;
-    flex-wrap: wrap;
-    gap: var(--space-1) var(--space-4);
-    max-width: none;
-  }
-
-  .toc-box__list a {
-    display: inline-flex;
-    align-items: center;
-    min-height: var(--tap-min);
-    font-weight: 700;
-  }
-
-  .primary-nav__list > li,
-  .breadcrumb li,
-  .toc-box__list > li {
-    margin-top: 0;
-  }
-
-  .next-steps {
-    margin-top: var(--space-5);
-    padding: var(--space-4);
-    background-color: var(--color-bg-surface);
-    border-left: 4px solid var(--color-link);
-    border-radius: var(--radius-md);
-  }
-
-  .next-steps__actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: var(--space-3);
-    margin-top: var(--space-3);
-  }
-
-  /* Rodapé */
-  .site-footer {
-    background-color: var(--color-bg-surface);
-    border-top: 2px solid var(--color-border-subtle);
-    padding-block: var(--space-6);
-    font-size: 0.875rem;
-  }
-
-  .footer-grid {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: var(--space-4);
-  }
-
-  @media (min-width: 48rem) {
-    .footer-grid {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-  }
-
-  .footer-list {
-    list-style: none;
-    padding: 0;
-    margin-top: var(--space-2);
-  }
-
-  .footer-list a {
-    display: inline-flex;
-    align-items: center;
-    min-height: 2.75rem;
-  }
-
-  .footer-meta {
-    margin-top: var(--space-4);
-    padding-top: var(--space-3);
-    border-top: 1px solid var(--color-border-subtle);
-    color: var(--color-ink-muted);
-    font-size: 0.82rem;
-  }
+  /* Rodapé institucional Portal UNEB (#F7FAFF) */
+  .site-footer { background-color: var(--color-bg-surface); border-top: 1px solid var(--color-border-subtle); padding-block: var(--space-6); font-size: 0.86rem; }
+  .site-footer .brand-logo { height: 2.6rem; margin-bottom: var(--space-2); }
+  .site-footer h2 { color: var(--color-heading-deep); font-weight: 600; font-size: 1.05rem; margin-bottom: var(--space-2); }
+  .footer-grid { display: grid; grid-template-columns: 1fr; gap: var(--space-4); }
+  @media (min-width: 48rem) { .footer-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  .footer-list { list-style: none; padding: 0; margin-top: var(--space-2); }
+  .footer-list a { display: inline-flex; align-items: center; min-height: 2.5rem; color: var(--color-ink-primary); text-decoration: none; }
+  .footer-list a:hover { color: var(--color-heading-deep); text-decoration: underline; }
+  .footer-meta { margin-top: var(--space-4); padding-top: var(--space-3); border-top: 1px solid var(--color-border-subtle); color: var(--color-ink-muted); font-size: 0.81rem; }
 }
