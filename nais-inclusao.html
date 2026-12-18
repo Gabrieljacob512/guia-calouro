@@ -6,7 +6,6 @@
   <title>NAIs, SAIN e Apoio Psicossocial — Guia do Calouro UNEB Campus II</title>
   <meta name="description" content="O que são os NAIs (Núcleos de Acessibilidade e Inclusão) da UNEB, quem tem direito segundo a Resolução CONSU 1.700/2025, contatos no Campus II, EMAE e Ouvidoria.">
   <link rel="icon" type="image/webp" href="assets/img/favicon.webp">
-  <script>try{var d=sessionStorage.getItem('guia-nav-dir');if(d==='forward'||d==='backward'){document.documentElement.dataset.pageEnter=d;sessionStorage.removeItem('guia-nav-dir');}}catch(e){}</script>
   <link rel="stylesheet" href="assets/css/tokens.css">
   <link rel="stylesheet" href="assets/css/base.css">
   <link rel="stylesheet" href="assets/css/layout.css">
@@ -18,6 +17,13 @@
 <div class="skip-links">
   <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo principal</a>
   <a class="skip-link" href="#menu-principal">Ir para o menu</a>
+</div>
+
+<div class="gov-bar">
+  <div class="container">
+    <span>Universidade do Estado da Bahia — Campus II, Alagoinhas</span>
+    <a href="https://portal.uneb.br/" target="_blank" rel="noopener noreferrer">Portal oficial da UNEB</a>
+  </div>
 </div>
 
 <header class="site-header">
@@ -32,8 +38,8 @@
         alt="Logo oficial da Universidade do Estado da Bahia (UNEB)"
       >
       <span class="site-brand__text">
-        <span class="site-brand__title">Guia do Calouro — UNEB Campus II</span>
-        <span class="site-brand__sub">Alagoinhas · DCET II · DEDC II · DLLARTES II</span>
+        <span class="site-brand__title">Guia do Calouro</span>
+        <span class="site-brand__sub">DCET II · DEDC II · DLLARTES II</span>
       </span>
     </a>
     <button
@@ -51,195 +57,163 @@
       <span>Menu</span>
     </button>
   </div>
+</header>
 
-  <nav class="primary-nav container" id="menu-principal" aria-label="Navegação principal">
+<nav class="primary-nav" id="menu-principal" aria-label="Navegação principal">
+  <div class="container">
     <ul class="primary-nav__list" id="menu-principal-lista">
       <li><a class="primary-nav__link" href="index.html">Início</a></li>
-      <li><a class="primary-nav__link" href="campus-ii.html">Campus II</a></li>
-      <li><a class="primary-nav__link" href="vida-academica.html">Vida Acadêmica</a></li>
-      <li><a class="primary-nav__link" href="aulas-online.html">Aulas Online</a></li>
-      <li><a class="primary-nav__link" href="nupe.html" title="Núcleo de Pesquisa e Extensão">NUPE</a></li>
-      <li><a class="primary-nav__link" href="nais-inclusao.html" title="Núcleos de Acessibilidade e Inclusão, Saúde Mental e Ouvidoria" aria-current="page">NAIs</a></li>
-      <li><a class="primary-nav__link" href="beneficios.html">Benefícios</a></li>
-      <li><a class="primary-nav__link" href="assistencia-estudantil.html">Assistência</a></li>
-      <li><a class="primary-nav__link" href="pos-graduacao.html">Pós-Graduação</a></li>
-      <li><a class="primary-nav__link" href="portais-e-contatos.html">Portais</a></li>
+      <li class="primary-nav__group">
+        <button type="button" class="primary-nav__label" aria-expanded="false">Primeiros passos</button>
+        <ul class="primary-nav__sub">
+          <li><a class="primary-nav__link" href="campus-ii.html">Campus II e cursos</a></li>
+          <li><a class="primary-nav__link" href="vida-academica.html">Vida acadêmica</a></li>
+          <li><a class="primary-nav__link" href="aulas-online.html">Aulas online</a></li>
+        </ul>
+      </li>
+      <li class="primary-nav__group">
+        <button type="button" class="primary-nav__label" aria-expanded="false">Apoio ao estudante</button>
+        <ul class="primary-nav__sub">
+          <li><a class="primary-nav__link" href="assistencia-estudantil.html">Assistência estudantil</a></li>
+          <li><a class="primary-nav__link" href="beneficios.html">Benefícios do vínculo</a></li>
+          <li><a class="primary-nav__link" href="nais-inclusao.html" aria-current="page">Inclusão e acolhimento</a></li>
+        </ul>
+      </li>
+      <li class="primary-nav__group">
+        <button type="button" class="primary-nav__label" aria-expanded="false">Pesquisa e pós</button>
+        <ul class="primary-nav__sub">
+          <li><a class="primary-nav__link" href="nupe.html">Pesquisa e extensão (NUPE)</a></li>
+          <li><a class="primary-nav__link" href="pos-graduacao.html">Pós-graduação</a></li>
+        </ul>
+      </li>
+      <li><a class="primary-nav__link" href="portais-e-contatos.html">Portais e contatos</a></li>
     </ul>
-  </nav>
-</header>
+  </div>
+</nav>
 <!-- @partial:header:end -->
 
-  <nav class="breadcrumb container" aria-label="Caminho da página">
+  <nav class="breadcrumb container" aria-label="Você está aqui">
     <ol>
       <li><a href="index.html">Início</a></li>
-      <li aria-current="page">NAIs, SAIN e Apoio</li>
+      <li>Apoio ao estudante</li>
+      <li aria-current="page">Inclusão e acolhimento</li>
     </ol>
   </nav>
 
   <main id="conteudo-principal" class="main-content container">
-    <div class="sibling-trail">
-      <strong>Você está em:</strong> NAIs, Inclusão e Escuta ·
-      <strong>Ver também:</strong> <a href="nupe.html">Núcleo de Pesquisa e Extensão (NUPE)</a>
-    </div>
+    <header class="page-head">
+      <h1>Inclusão, acessibilidade e acolhimento</h1>
+      <p class="page-head__lead">Cada departamento conta com um Núcleo de Acessibilidade e Inclusão (<abbr title="Núcleo de Acessibilidade e Inclusão">NAI</abbr>, no plural NAIs), ligado à Secretaria de Acessibilidade e Inclusão (<abbr title="Secretaria de Acessibilidade e Inclusão">SAIN</abbr>), além de canais gratuitos de saúde mental, Ouvidoria e garantia de Nome Social.</p>
+    </header>
 
-    <section class="section">
-      <div class="section-logo-row">
-        <img class="official-logo" src="assets/img/logos/logo-sain-nai.webp" width="97" height="132" loading="eager" decoding="async" alt="Logo oficial da Secretaria de Acessibilidade e Inclusão (SAIN / NAIs) da UNEB">
-      </div>
-      <h1>NAIs (Núcleos de Acessibilidade e Inclusão) e Apoio Estudantil</h1>
-      <p class="section__lead">
-        Muita gente chama de "NAIS" por ser o plural de <strong>NAI — Núcleo de Acessibilidade e Inclusão</strong>.
-        Na UNEB, os NAIs atuam em cada departamento ligados à Secretaria de Acessibilidade e Inclusão (<abbr title="Secretaria de Acessibilidade e Inclusão">SAIN</abbr>),
-        garantindo apoio pedagógico, físico e digital (Resolução do Conselho Universitário — <abbr title="Conselho Universitário">CONSU</abbr> — nº 1.700/2025).
-      </p>
+    <div class="page-layout">
+      <article>
+        <section class="section" id="quem-tem-direito" aria-labelledby="titulo-direito">
+          <h2 id="titulo-direito">Quem tem direito ao atendimento do NAI</h2>
+          <p>Estudantes de graduação com demanda permanente ou temporária podem pedir atendimento desde o 1º dia de aula (Resolução do Conselho Universitário — <abbr title="Conselho Universitário">CONSU</abbr> — nº 1.700/2025):</p>
+          <ul>
+            <li><strong>Público atendido:</strong> pessoas com deficiência (física, visual, auditiva/surdez, intelectual, múltipla), Transtorno do Espectro Autista (<abbr title="Transtorno do Espectro Autista">TEA</abbr>), Transtorno Global do Desenvolvimento (<abbr title="Transtorno Global do Desenvolvimento">TGD</abbr>), altas habilidades, neurodivergências e transtornos funcionais específicos (como Transtorno do Déficit de Atenção com Hiperatividade — <abbr title="Transtorno do Déficit de Atenção com Hiperatividade">TDAH</abbr>, dislexia, disortografia e discalculia) e condições temporárias de saúde.</li>
+            <li><strong>Serviços:</strong> Plano Educacional Individualizado (<abbr title="Plano Educacional Individualizado">PEI</abbr>) via Atenção Pedagógica Especializada para Apoio à Aprendizagem (<abbr title="Atenção Pedagógica Especializada para Apoio à Aprendizagem">APEAL</abbr>), adaptação de provas e materiais (Braille, fonte ampliada, áudio), intérpretes de Libras e tecnologias assistivas.</li>
+            <li><strong>Monitor Apoiador (<abbr title="Programa Institucional da Secretaria de Acessibilidade e Inclusão">PROSAIN</abbr>):</strong> bolsas de R$ 700,00/mês por 20 horas semanais (Edital nº 015/2026) para acompanhar colegas atendidos pelo NAI.</li>
+          </ul>
+        </section>
 
-      <nav class="toc-box" aria-label="Nesta página">
-        <strong>Nesta página:</strong>
-        <ul class="toc-box__list">
-          <li><a href="#quem-tem-direito">Quem tem direito e serviços</a></li>
-          <li><a href="#contatos-nais">Contatos no Campus II</a></li>
-          <li><a href="#apoio-psicossocial">Apoio psicossocial, Anti-Trote, Nome Social e Ouvidoria</a></li>
-        </ul>
-      </nav>
-    </section>
-
-    <section class="section" id="quem-tem-direito">
-      <h2>Quem tem direito e o que o NAI oferece</h2>
-      <p>Qualquer estudante matriculado (por cota ou ampla concorrência) com demanda permanente ou temporária pode procurar o NAI desde o 1º dia de aula:</p>
-      <ul>
-        <li><strong>Público atendido (Res. CONSU nº 1.700/2025):</strong> pessoas com deficiência (física, visual, auditiva/surdez, intelectual, múltipla), Transtorno do Espectro Autista (<abbr title="Transtorno do Espectro Autista">TEA</abbr>), Transtorno Global do Desenvolvimento (<abbr title="Transtorno Global do Desenvolvimento">TGD</abbr>), altas habilidades/superdotação, <strong>neurodivergências e transtornos funcionais específicos</strong> (como Transtorno do Déficit de Atenção com Hiperatividade — <abbr title="Transtorno do Déficit de Atenção com Hiperatividade">TDAH</abbr>, dislexia, disortografia e discalculia) e <strong>condições temporárias</strong> de saúde ou acidente.</li>
-        <li><strong>Serviços concretos:</strong> construção do Plano Educacional Individualizado (<abbr title="Plano Educacional Individualizado">PEI</abbr>) via Atenção Pedagógica Especializada para Apoio à Aprendizagem (<abbr title="Atenção Pedagógica Especializada para Apoio à Aprendizagem">APEAL</abbr>), adaptação de provas e materiais (Braille, fonte ampliada, áudio, tátil/3D), intérpretes de Libras, tecnologias assistivas e acompanhamento pedagógico.</li>
-        <li><strong>Monitor(a) Apoiador(a) — Programa Institucional da Secretaria de Acessibilidade e Inclusão (<abbr title="Programa Institucional da Secretaria de Acessibilidade e Inclusão">PROSAIN</abbr>):</strong> além de atender quem precisa, você também pode concorrer a bolsas de Monitor Apoiador (Edital nº 015/2026: R$ 700,00/mês por 20h semanais) para auxiliar colegas acompanhados pelo NAI.</li>
-      </ul>
-      <div class="callout callout--info">
-        <p class="callout__title">Tradução automática em Libras (sem pesar o site)</p>
-        <p>Para manter este guia leve em redes 3G/4G e funcionando offline, o site não embute widgets pesados. Se precisar de tradução digital para Libras, recomendamos a <a href="https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/vlibras" target="_blank" rel="noopener noreferrer">extensão gratuita oficial VLibras <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a> ou os intérpretes do NAI/SAIN.</p>
-      </div>
-    </section>
-
-    <section class="section" id="contatos-nais">
-      <h2>Como solicitar atendimento no Campus II (Contatos Reais)</h2>
-      <p>Os NAIs do Campus II não possuem sub-sites próprios: o atendimento direto acontece pelos e-mails de cada departamento e pela secretaria central SAIN.</p>
-      <!-- @data:nais-cards:start -->
-<div class="grid-3">
-  <article class="card">
-    <h3>NAI — DCET II</h3>
-    <p>Atendimento acessível para discentes do Departamento de Ciências Exatas e da Terra II.</p>
-    <p><strong>E-mail oficial:</strong> <a href="mailto:naidcet2@uneb.br">naidcet2@uneb.br</a></p>
-  </article>
-  <article class="card">
-    <h3>NAI — DEDC II</h3>
-    <p>Atendimento acessível para discentes do Departamento de Educação II.</p>
-    <p><strong>E-mail oficial:</strong> <a href="mailto:naidedc2@uneb.br">naidedc2@uneb.br</a></p>
-  </article>
-  <article class="card">
-    <h3>NAI — DLLARTES II</h3>
-    <p>Atendimento acessível para discentes do Departamento de Linguística, Literatura e Artes II.</p>
-    <p><strong>E-mail oficial:</strong> <a href="mailto:listanaidllartes2@uneb.br">listanaidllartes2@uneb.br</a></p>
-  </article>
-</div>
+        <section class="section" id="contatos-nais" aria-labelledby="titulo-contatos-nais">
+          <h2 id="titulo-contatos-nais">Contatos dos NAIs no Campus II e da SAIN</h2>
+          <!-- @data:nais-cards:start -->
+<ul class="topic-list">
+  <li>
+    <h3>NAI do DCET II</h3>
+    <p>Atendimento acessível para estudantes do Departamento de Ciências Exatas e da Terra II. E-mail: <a href="mailto:naidcet2@uneb.br">naidcet2@uneb.br</a></p>
+  </li>
+  <li>
+    <h3>NAI do DEDC II</h3>
+    <p>Atendimento acessível para estudantes do Departamento de Educação II. E-mail: <a href="mailto:naidedc2@uneb.br">naidedc2@uneb.br</a></p>
+  </li>
+  <li>
+    <h3>NAI do DLLARTES II</h3>
+    <p>Atendimento acessível para estudantes do Departamento de Linguística, Literatura e Artes II. E-mail: <a href="mailto:listanaidllartes2@uneb.br">listanaidllartes2@uneb.br</a></p>
+  </li>
+</ul>
 <!-- @data:nais-cards:end -->
-      <article class="official-access-card">
-        <span class="official-access-card__eyebrow">Secretaria Central de Inclusão</span>
-        <h3>SAIN — Secretaria de Acessibilidade e Inclusão da UNEB</h3>
-        <p>Contato central: <a href="mailto:sain@uneb.br">sain@uneb.br</a> · Telefone: (71) 3117-2398 · WhatsApp institucional: (71) 99614-1927.</p>
-        <div class="card__actions">
-          <a class="btn btn--primary" href="https://sain.uneb.br/" target="_blank" rel="noopener noreferrer">Portal Oficial da SAIN <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+          <p><strong>Secretaria central (SAIN):</strong> <a href="mailto:sain@uneb.br">sain@uneb.br</a> · Telefone (71) 3117-2398 · WhatsApp (71) 99614-1927.</p>
+          <a class="more-link" href="https://sain.uneb.br/" target="_blank" rel="noopener noreferrer">Ler mais no portal oficial da SAIN <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+        </section>
+
+        <section class="section" id="apoio-psicossocial" aria-labelledby="titulo-psicossocial">
+          <h2 id="titulo-psicossocial">Saúde mental e apoio psicossocial</h2>
+          <ul>
+            <li><strong>Equipe Multiprofissional de Assistência Estudantil (<abbr title="Equipe Multiprofissional de Assistência Estudantil">EMAE</abbr>) / Pró-Reitoria de Assistência Estudantil (<abbr title="Pró-Reitoria de Assistência Estudantil">PRAES</abbr>):</strong> psicologia, psicopedagogia e serviço social para todos os campi — WhatsApp <code>(71) 99682-5771</code> e <a href="mailto:emaepraes@uneb.br">emaepraes@uneb.br</a>.</li>
+            <li><strong>Projeto Dois Altos:</strong> escuta remota de emergência para campi do interior — WhatsApp <code>(71) 99600-2672</code> (segunda, 13h–17h; terça a sexta, 8h–12h e 13h–17h). O Serviço Médico Odontológico e Social (SMOS) presencial funciona apenas em Salvador.</li>
+            <li><strong>Emergência 24 horas gratuita:</strong> ligue <strong>188</strong> (Centro de Valorização da Vida — CVV).</li>
+          </ul>
+        </section>
+
+        <section class="section" id="recepcao-ouvidoria" aria-labelledby="titulo-ouvidoria">
+          <h2 id="titulo-ouvidoria">Combate ao trote e canais da Ouvidoria</h2>
+          <div class="callout callout--alert">
+            <p class="callout__title">Trote violento, coação, racismo ou assédio não são tolerados</p>
+            <p>Qualquer agressão física ou constrangimento moral — dentro ou fora do campus — deve ser denunciado. Os canais aceitam relatos sigilosos e anônimos.</p>
+          </div>
+          <ul>
+            <li><strong>Ouvidoria da UNEB:</strong> <a href="mailto:ouvidoria@uneb.br">ouvidoria@uneb.br</a> · (71) 3117-2428. <a href="https://ouvidoria.uneb.br/" target="_blank" rel="noopener noreferrer">Acessar Ouvidoria da UNEB <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a></li>
+            <li><strong>Ouvidoria da Mulher Unebiana:</strong> atendimento via WhatsApp <code>(71) 99627-9362</code>.</li>
+            <li><strong>Sistema TAG (Ouvidoria Geral do Estado da Bahia — <abbr title="Ouvidoria Geral do Estado da Bahia">OGE-BA</abbr>):</strong> <a href="https://www.tag.ouvidoriageral.ba.gov.br/tag/NovaManif.dll/" target="_blank" rel="noopener noreferrer">Registrar manifestação no Sistema TAG <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a></li>
+          </ul>
+        </section>
+
+        <section class="section" id="nome-social" aria-labelledby="titulo-nome-social">
+          <h2 id="titulo-nome-social">Direito ao Nome Social</h2>
+          <p>Travestis, mulheres trans, homens trans e pessoas não binárias têm direito ao uso do Nome Social nos registros acadêmicos da UNEB (Resolução CONSU nº 1.094/2014). Solicite na Secretaria Acadêmica do seu departamento no Campus II — Departamento de Ciências Exatas e da Terra II (DCET II), Departamento de Educação II (DEDC II) ou Departamento de Linguística, Literatura e Artes II (DLLARTES II) — ou por protocolo no Sistema Eletrônico de Informações (SEI Bahia Externo); menores de 18 anos precisam de autorização por escrito dos responsáveis.</p>
+        </section>
+
+        <div class="next-step">
+          <p>Próximo passo</p>
+          <a href="nupe.html">Pesquisa e extensão (NUPE): bolsas e projetos desde o 1º semestre</a>
         </div>
       </article>
-    </section>
 
-    <section class="section" id="apoio-psicossocial">
-      <h2>Apoio Psicossocial, Anti-Trote, Nome Social e Ouvidoria</h2>
-      <div class="grid-2">
-        <article class="card">
-          <h3>Saúde Mental e Acolhimento (EMAE e Dois Altos)</h3>
-          <p><strong>Equipe Multiprofissional de Assistência Estudantil (<abbr title="Equipe Multiprofissional de Assistência Estudantil">EMAE</abbr>) / Pró-Reitoria de Assistência Estudantil (<abbr title="Pró-Reitoria de Assistência Estudantil">PRAES</abbr>):</strong> psicologia, psicopedagogia e serviço social abertos a todos os campi — WhatsApp <code>(71) 99682-5771</code> e <a href="mailto:emaepraes@uneb.br">emaepraes@uneb.br</a>.</p>
-          <p><strong>Projeto Dois Altos:</strong> escuta remota de emergência para estudantes dos campi do interior — WhatsApp <code>(71) 99600-2672</code> (seg 13h–17h; ter–sex 8h–12h e 13h–17h). <em>Nota: atendimento presencial do Serviço Médico Odontológico e Social (SMOS) funciona apenas em Salvador.</em></p>
-          <p><strong>Emergência 24h gratuita:</strong> ligue <strong>188</strong> (Centro de Valorização da Vida — CVV).</p>
-        </article>
-        <article class="card card--terracotta">
-          <h3>Ouvidoria da UNEB e Ouvidoria da Mulher</h3>
-          <p>Canal oficial para elogios, sugestões, solicitações, reclamações e denúncias — <a href="mailto:ouvidoria@uneb.br">ouvidoria@uneb.br</a> · (71) 3117-2428.</p>
-          <p><strong>Ouvidoria da Mulher Unebiana:</strong> atendimento especializado via WhatsApp <code>(71) 99627-9362</code>.</p>
-          <div class="card__actions">
-            <a class="btn btn--secondary" href="https://ouvidoria.uneb.br/" target="_blank" rel="noopener noreferrer">Ouvidoria UNEB <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-            <a class="btn btn--outline" href="https://www.tag.ouvidoriageral.ba.gov.br/tag/NovaManif.dll/" target="_blank" rel="noopener noreferrer">Sistema TAG (Ouvidoria Geral do Estado da Bahia — OGE-BA) <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-          </div>
-        </article>
-      </div>
-
-      <div class="grid-2">
-        <article class="card">
-          <h3>Recepção Segura: trote abusivo não é brincadeira</h3>
-          <p>Qualquer manifestação que envolva agressão física, constrangimento moral, coação, racismo ou assédio — dentro ou fora do campus — não é tolerada na UNEB.</p>
-          <p><strong>Onde denunciar:</strong> envie sua manifestação à <strong>Ouvidoria da UNEB</strong> (<a href="mailto:ouvidoria@uneb.br">ouvidoria@uneb.br</a> · (71) 3117-2428), acione a <strong>Ouvidoria da Mulher</strong> (WhatsApp <code>(71) 99627-9362</code>) ou registre no <strong>Sistema TAG</strong> da <strong>OGE-BA</strong>, que também aceita relatos sigilosos e anônimos.</p>
-        </article>
-        <article class="card card--gold">
-          <h3>Direito ao Nome Social na UNEB</h3>
-          <p>A UNEB garante a travestis, mulheres trans, homens trans e pessoas não binárias o reconhecimento da identidade de gênero pelo uso do <strong>Nome Social</strong> em todos os campi (<strong>Resolução CONSU nº 1.094/2014</strong>).</p>
-          <p><strong>Como solicitar:</strong> procure a Secretaria Acadêmica do seu departamento no Campus II (<strong>DCET II</strong>, <strong>DEDC II</strong> ou <strong>DLLARTES II</strong>) ou protocole requerimento formal pelo Sistema Eletrônico de Informações (<strong>SEI Bahia Externo</strong>). Em casos de menores de 18 anos, exige-se autorização por escrito dos responsáveis.</p>
-        </article>
-      </div>
-    </section>
-
-    <aside class="next-steps" aria-labelledby="prox-passo-nais">
-      <h2 id="prox-passo-nais">Qual é o próximo passo?</h2>
-      <p>Confira agora os direitos de moradia estudantil, Mais Futuro e auxílios ou os benefícios digitais do seu vínculo.</p>
-      <div class="next-steps__actions">
-        <a class="btn btn--primary" href="assistencia-estudantil.html">Ver Assistência Estudantil e Moradia</a>
-        <a class="btn btn--outline" href="beneficios.html">Ver Benefícios Digitais</a>
-      </div>
-    </aside>
+      <aside class="page-aside">
+        <nav class="toc" aria-label="Nesta página">
+          <h2>Nesta página</h2>
+          <ul>
+            <li><a href="#quem-tem-direito">Quem tem direito ao NAI</a></li>
+            <li><a href="#contatos-nais">Contatos no Campus II</a></li>
+            <li><a href="#apoio-psicossocial">Saúde mental</a></li>
+            <li><a href="#recepcao-ouvidoria">Anti-trote e Ouvidoria</a></li>
+            <li><a href="#nome-social">Nome Social</a></li>
+          </ul>
+        </nav>
+      </aside>
+    </div>
   </main>
 
   <!-- @partial:footer:start -->
 <footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
+      <img class="brand-logo" src="assets/img/logos/logo-uneb.webp" width="192" height="104" loading="lazy" decoding="async" alt="Logo oficial da Universidade do Estado da Bahia (UNEB)">
       <div>
-        <img class="brand-logo" src="assets/img/logos/logo-uneb.webp" width="192" height="104" loading="lazy" decoding="async" alt="Logo oficial da Universidade do Estado da Bahia (UNEB)">
-        <h2>Guia do Calouro UNEB</h2>
-        <p>Guia independente feito para orientar ingressantes da Universidade do Estado da Bahia no Campus II (Alagoinhas), em linguagem simples e acessível.</p>
-        <p><strong>Endereço do Campus II:</strong><br>Av. Governador Landulfo Alves / Rodovia BR-110, Km 03 (Km 342), Bairro Riacho do Mel — Alagoinhas/BA.</p>
+        <h2>Guia do Calouro — UNEB Campus II</h2>
+        <p>Guia independente, em linguagem simples, para quem entra na Universidade do Estado da Bahia (UNEB) em Alagoinhas.</p>
       </div>
-
       <div>
-        <h2>Seções do Guia</h2>
-        <ul class="footer-list">
-          <li><a href="index.html">Início e Primeiros 5 Passos</a></li>
-          <li><a href="campus-ii.html">Campus II, Departamentos e Biblioteca</a></li>
-          <li><a href="vida-academica.html">Vida Acadêmica, Sagres e Grade</a></li>
-          <li><a href="aulas-online.html">Aulas Online (UNEAD, AVA e Teams)</a></li>
-          <li><a href="nupe.html">NUPE (Pesquisa e Extensão)</a></li>
-        </ul>
-      </div>
-
-      <div>
-        <h2>Direitos e Apoio</h2>
-        <ul class="footer-list">
-          <li><a href="nais-inclusao.html">NAIs, SAIN e Apoio Psicossocial</a></li>
-          <li><a href="beneficios.html">Benefícios Estudantis e Acesso UNEB</a></li>
-          <li><a href="assistencia-estudantil.html">Moradia, Mais Futuro e Auxílios</a></li>
-          <li><a href="pos-graduacao.html">Pós-Graduação no Campus II</a></li>
-          <li><a href="portais-e-contatos.html">Central de Portais e Glossário</a></li>
-        </ul>
+        <h2>Endereço do Campus II</h2>
+        <p>Av. Governador Landulfo Alves / Rodovia BR-110, Km 03 (Km 342), Bairro Riacho do Mel — Alagoinhas/BA.</p>
       </div>
     </div>
-
     <div class="footer-meta">
       <p>
-        <strong>Aviso de transparência:</strong> Este projeto é um guia informativo independente e não substitui editais, portarias ou atos oficiais da UNEB.
-        Valores e prazos podem mudar conforme o edital vigente. <strong>Última verificação:</strong> Semestre 2026.2 / 2027.1 (Dezembro/2026).
-        <a href="https://github.com/Gabrieljacob512/guia-calouro/issues" target="_blank" rel="noopener noreferrer">Informar correção ou atualização no GitHub</a> ·
-        <a href="https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/vlibras" target="_blank" rel="noopener noreferrer">Acessibilidade em Libras (extensão VLibras)</a>
+        Este guia não substitui editais, portarias ou atos oficiais da UNEB. Valores e prazos podem mudar.
+        Última verificação: dezembro de 2026.
+        <a href="https://github.com/Gabrieljacob512/guia-calouro/issues" target="_blank" rel="noopener noreferrer">Informar correção no GitHub</a> ·
+        <a href="https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/vlibras" target="_blank" rel="noopener noreferrer">Acessibilidade em Libras (VLibras)</a>
       </p>
     </div>
   </div>
 </footer>
 <!-- @partial:footer:end -->
 
-  <script defer src="assets/js/transitions.js"></script>
   <script defer src="assets/js/navigation.js"></script>
 </body>
 </html>

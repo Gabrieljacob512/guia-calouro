@@ -4,49 +4,69 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Página não encontrada (404) — Guia do Calouro UNEB Campus II</title>
-  <meta name="description" content="Página não encontrada no Guia do Calouro da UNEB Campus II. Volte para o início ou escolha uma das seções principais.">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231D4FA8'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='bold' font-size='28' fill='%23FFFFFF'%3EGC%3C/text%3E%3C/svg%3E">
-  <script>try{var d=sessionStorage.getItem('guia-nav-dir');if(d==='forward'||d==='backward'){document.documentElement.dataset.pageEnter=d;sessionStorage.removeItem('guia-nav-dir');}}catch(e){}</script>
+  <meta name="description" content="Página não encontrada no Guia do Calouro da UNEB Campus II. Volte para o início do guia.">
+  <link rel="icon" type="image/webp" href="assets/img/favicon.webp">
   <style>
     :root {
-      --bg: #FFFFFF; --surf: #F7FAFF; --hero: #EEF4FC; --card: #FFFFFF; --ink: #263038;
-      --muted: #4F5655; --head: #2A4993; --link: #1D4FA8; --red: #CF2E2E; --border: #DCE4F0;
+      --c-bg: #FFFFFF; --c-on-brand: #FFFFFF; --c-surface: #F4F6F9; --c-line: #D9DEE5;
+      --c-line-strong: #A9B3C1; --c-ink: #1F2933; --c-muted: #4A5563; --c-brand: #0961A4;
+      --c-brand-dark: #073F6B; --c-brand-soft: #E7F0F9; --c-link: #0A5794; --c-focus: #BA1B1B;
+      --container: 72rem; --measure: 46rem; --radius: 4px; --tap: 3rem;
     }
-    * { box-sizing: border-box; }
-    body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Poppins", system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 0.9375rem; line-height: 1.65; overflow-x: clip; }
-    @keyframes pageInR { from { opacity: 0; transform: translate3d(2.5rem, 0, 0); } to { opacity: 1; transform: translate3d(0, 0, 0); } }
-    @keyframes pageInL { from { opacity: 0; transform: translate3d(-2.5rem, 0, 0); } to { opacity: 1; transform: translate3d(0, 0, 0); } }
-    @media (prefers-reduced-motion: no-preference) {
-      [data-page-enter="forward"] main { animation: pageInR 320ms cubic-bezier(0.22, 1, 0.36, 1) both; }
-      [data-page-enter="backward"] main { animation: pageInL 320ms cubic-bezier(0.22, 1, 0.36, 1) both; }
-      [data-page-leave="forward"] main { opacity: 0; transform: translate3d(-2rem, 0, 0); transition: opacity 200ms ease, transform 200ms ease; }
-      [data-page-leave="backward"] main { opacity: 0; transform: translate3d(2rem, 0, 0); transition: opacity 200ms ease, transform 200ms ease; }
+    *, *::before, *::after { box-sizing: border-box; }
+    body, h1, h2, p, ul, ol { margin: 0; }
+    img { display: block; max-width: 100%; height: auto; }
+    html, body { overflow-x: clip; }
+    body { font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-size: 1.0625rem; line-height: 1.65; color: var(--c-ink); background: var(--c-bg); }
+    :focus-visible { outline: 3px solid var(--c-focus); outline-offset: 2px; }
+    .container { width: min(100% - 2rem, var(--container)); margin-inline: auto; }
+    .skip-links { position: absolute; left: 0; top: 0; z-index: 100; }
+    .skip-link { position: absolute; left: -9999px; padding: .75rem 1rem; background: var(--c-brand-dark); color: var(--c-on-brand); }
+    .skip-link:focus { left: .5rem; top: .5rem; }
+    .gov-bar { background: var(--c-brand-dark); color: var(--c-on-brand); font-size: .8125rem; }
+    .gov-bar .container { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding-block: .25rem; }
+    .gov-bar a { display: inline-flex; align-items: center; min-height: 2.25rem; color: var(--c-on-brand); }
+    .site-header { background: var(--c-bg); border-bottom: 1px solid var(--c-line); }
+    .site-header__top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1rem; }
+    .site-brand { display: flex; align-items: center; gap: 1rem; text-decoration: none; color: inherit; }
+    .site-brand .brand-logo { width: 104px; height: auto; }
+    .site-brand__text { display: flex; flex-direction: column; border-left: 1px solid var(--c-line); padding-left: 1rem; }
+    .site-brand__title { font-weight: 700; color: var(--c-brand-dark); font-size: 1.125rem; line-height: 1.3; }
+    .site-brand__sub { color: var(--c-muted); font-size: .875rem; }
+    .menu-toggle { display: none; align-items: center; gap: .5rem; min-height: var(--tap); padding: 0 1rem; border: 1px solid var(--c-line-strong); border-radius: var(--radius); background: var(--c-bg); color: var(--c-brand-dark); font-weight: 600; cursor: pointer; }
+    .primary-nav { background: var(--c-brand); }
+    .primary-nav__list { list-style: none; padding: 0; display: flex; flex-wrap: wrap; }
+    .primary-nav__list > li { position: relative; }
+    .primary-nav__list > li > .primary-nav__link, .primary-nav__label { display: flex; align-items: center; gap: .5rem; min-height: var(--tap); padding: 0 1rem; color: var(--c-on-brand); text-decoration: none; font-weight: 600; font-size: .9375rem; background: none; border: 0; cursor: pointer; font-family: inherit; }
+    .primary-nav__list > li > .primary-nav__link:hover, .primary-nav__label:hover, .primary-nav__group:focus-within > .primary-nav__label { background: var(--c-brand-dark); }
+    .primary-nav__sub { list-style: none; padding: .5rem 0; display: none; position: absolute; left: 0; top: 100%; min-width: 17rem; background: var(--c-bg); border: 1px solid var(--c-line); border-top: 3px solid var(--c-brand-dark); z-index: 20; }
+    .primary-nav__sub .primary-nav__link { display: flex; align-items: center; min-height: var(--tap); padding: 0 1rem; color: var(--c-ink); text-decoration: none; }
+    .primary-nav__sub .primary-nav__link:hover { background: var(--c-brand-soft); color: var(--c-brand-dark); }
+    .primary-nav__group:hover > .primary-nav__sub, .primary-nav__group:focus-within > .primary-nav__sub, .primary-nav__group.is-open > .primary-nav__sub { display: block; }
+    @media (max-width: 56rem) {
+      .menu-toggle { display: inline-flex; }
+      .site-brand__sub { display: none; }
+      .primary-nav__list { display: none; flex-direction: column; padding-block: .5rem; }
+      .primary-nav__list.is-open { display: flex; }
+      .primary-nav__sub { position: static; display: block; border: 0; background: transparent; padding: 0 0 .5rem; }
+      .primary-nav__sub .primary-nav__link { color: var(--c-on-brand); padding-left: 2rem; }
+      .primary-nav__label { cursor: default; font-size: .875rem; }
     }
-    .container { max-width: 72rem; margin: 0 auto; padding: 0.85rem 1rem; }
-    .site-header { background: var(--card); border-top: 4px solid #2156B8; border-image: linear-gradient(90deg, #2156B8 0 60%, #CF2E2E 60% 85%, #F5B731 85% 100%) 1; border-image-width: 4px 0 0 0; border-bottom: 1px solid var(--border); box-shadow: 0 2px 10px rgba(13, 77, 153, 0.06); }
-    .site-header__top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 0.55rem; }
-    .site-footer { border-top: 1px solid var(--border); margin-top: 2.5rem; background: var(--surf); padding-block: 1.5rem; }
-    .menu-toggle { display: none; }
-    .skip-links { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
-    .primary-nav { border-top: 1px solid var(--border); padding-block: 0.3rem; }
-    .primary-nav__list, .footer-list { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.15rem 0.22rem; margin: 0; }
-    .primary-nav__link { position: relative; display: inline-flex; align-items: center; min-height: 3rem; padding: 0.3rem 0.52rem; border-radius: 0.5rem; text-decoration: none; font-weight: 600; font-size: 0.81rem; color: var(--head); transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1), color 180ms ease, background-color 180ms ease; }
-    .primary-nav__link:hover { background: var(--hero); color: #0D4D99; transform: scale(1.11) translateY(-1px); }
-    .footer-grid { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); }
-    .site-footer h2 { color: #0D4D99; font-size: 1.05rem; font-weight: 600; }
-    .site-brand { text-decoration: none; color: var(--head); font-weight: 700; display: inline-flex; align-items: center; gap: 0.7rem; }
-    .site-brand__text { display: flex; flex-direction: column; }
-    .site-brand__title { font-size: 1.1rem; line-height: 1.2; color: var(--head); }
-    .site-brand__sub { font-size: 0.76rem; color: var(--muted); font-weight: 400; }
-    .brand-logo { display: block; height: 2.4rem; width: auto; flex-shrink: 0; }
-    a { color: var(--link); }
-    h1, h2 { line-height: 1.24; color: var(--head); }
-    h1 { font-size: clamp(1.45rem, 2.4vw, 1.95rem); }
-    .card-404 { background: var(--card); border: 1px solid var(--border); border-left: 5px solid var(--red); border-radius: 0.75rem; padding: 1.5rem; margin-block: 2rem; box-shadow: 0 4px 16px rgba(13, 77, 153, 0.07); }
-    .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.25rem; }
-    .btn { display: inline-flex; align-items: center; min-height: 3rem; padding: 0.6rem 1.1rem; border-radius: 0.5rem; font-weight: 600; text-decoration: none; border: 2px solid var(--head); color: var(--head); }
-    .btn--primary { background: var(--link); color: #FFFFFF; border-color: var(--link); }
-    .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
+    .main-content { padding-block: 2rem 3rem; }
+    .page-head { max-width: var(--measure); }
+    h1 { font-size: clamp(1.75rem, 1.3rem + 1.6vw, 2.25rem); line-height: 1.25; color: var(--c-brand-dark); font-weight: 700; overflow-wrap: break-word; }
+    .page-head__lead { margin-top: .75rem; color: var(--c-muted); }
+    .actions { margin-top: 1.5rem; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; min-height: var(--tap); padding: 0 1.5rem; border-radius: var(--radius); font-weight: 600; text-decoration: none; }
+    .btn--primary { background: var(--c-brand); color: var(--c-on-brand); }
+    .btn--primary:hover { background: var(--c-brand-dark); }
+    .site-footer { background: var(--c-surface); border-top: 4px solid var(--c-brand); font-size: .9375rem; color: var(--c-muted); }
+    .footer-grid { display: grid; grid-template-columns: auto 1fr 1fr; gap: 2rem; padding-block: 2rem; align-items: start; }
+    .footer-grid h2 { font-size: 1rem; color: var(--c-brand-dark); margin-bottom: .5rem; }
+    .footer-grid .brand-logo { width: 96px; }
+    .footer-meta { border-top: 1px solid var(--c-line); padding-block: 1rem; font-size: .8125rem; }
+    .footer-meta a { color: var(--c-link); }
+    @media (max-width: 48rem) { .footer-grid { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body>
@@ -54,6 +74,13 @@
 <div class="skip-links">
   <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo principal</a>
   <a class="skip-link" href="#menu-principal">Ir para o menu</a>
+</div>
+
+<div class="gov-bar">
+  <div class="container">
+    <span>Universidade do Estado da Bahia — Campus II, Alagoinhas</span>
+    <a href="https://portal.uneb.br/" target="_blank" rel="noopener noreferrer">Portal oficial da UNEB</a>
+  </div>
 </div>
 
 <header class="site-header">
@@ -68,8 +95,8 @@
         alt="Logo oficial da Universidade do Estado da Bahia (UNEB)"
       >
       <span class="site-brand__text">
-        <span class="site-brand__title">Guia do Calouro — UNEB Campus II</span>
-        <span class="site-brand__sub">Alagoinhas · DCET II · DEDC II · DLLARTES II</span>
+        <span class="site-brand__title">Guia do Calouro</span>
+        <span class="site-brand__sub">DCET II · DEDC II · DLLARTES II</span>
       </span>
     </a>
     <button
@@ -87,77 +114,71 @@
       <span>Menu</span>
     </button>
   </div>
+</header>
 
-  <nav class="primary-nav container" id="menu-principal" aria-label="Navegação principal">
+<nav class="primary-nav" id="menu-principal" aria-label="Navegação principal">
+  <div class="container">
     <ul class="primary-nav__list" id="menu-principal-lista">
       <li><a class="primary-nav__link" href="index.html">Início</a></li>
-      <li><a class="primary-nav__link" href="campus-ii.html">Campus II</a></li>
-      <li><a class="primary-nav__link" href="vida-academica.html">Vida Acadêmica</a></li>
-      <li><a class="primary-nav__link" href="aulas-online.html">Aulas Online</a></li>
-      <li><a class="primary-nav__link" href="nupe.html" title="Núcleo de Pesquisa e Extensão">NUPE</a></li>
-      <li><a class="primary-nav__link" href="nais-inclusao.html" title="Núcleos de Acessibilidade e Inclusão, Saúde Mental e Ouvidoria">NAIs</a></li>
-      <li><a class="primary-nav__link" href="beneficios.html">Benefícios</a></li>
-      <li><a class="primary-nav__link" href="assistencia-estudantil.html">Assistência</a></li>
-      <li><a class="primary-nav__link" href="pos-graduacao.html">Pós-Graduação</a></li>
-      <li><a class="primary-nav__link" href="portais-e-contatos.html">Portais</a></li>
+      <li class="primary-nav__group">
+        <button type="button" class="primary-nav__label" aria-expanded="false">Primeiros passos</button>
+        <ul class="primary-nav__sub">
+          <li><a class="primary-nav__link" href="campus-ii.html">Campus II e cursos</a></li>
+          <li><a class="primary-nav__link" href="vida-academica.html">Vida acadêmica</a></li>
+          <li><a class="primary-nav__link" href="aulas-online.html">Aulas online</a></li>
+        </ul>
+      </li>
+      <li class="primary-nav__group">
+        <button type="button" class="primary-nav__label" aria-expanded="false">Apoio ao estudante</button>
+        <ul class="primary-nav__sub">
+          <li><a class="primary-nav__link" href="assistencia-estudantil.html">Assistência estudantil</a></li>
+          <li><a class="primary-nav__link" href="beneficios.html">Benefícios do vínculo</a></li>
+          <li><a class="primary-nav__link" href="nais-inclusao.html">Inclusão e acolhimento</a></li>
+        </ul>
+      </li>
+      <li class="primary-nav__group">
+        <button type="button" class="primary-nav__label" aria-expanded="false">Pesquisa e pós</button>
+        <ul class="primary-nav__sub">
+          <li><a class="primary-nav__link" href="nupe.html">Pesquisa e extensão (NUPE)</a></li>
+          <li><a class="primary-nav__link" href="pos-graduacao.html">Pós-graduação</a></li>
+        </ul>
+      </li>
+      <li><a class="primary-nav__link" href="portais-e-contatos.html">Portais e contatos</a></li>
     </ul>
-  </nav>
-</header>
+  </div>
+</nav>
 <!-- @partial:header:end -->
 
-  <main id="conteudo-principal" class="container">
-    <div class="card-404">
+  <main id="conteudo-principal" class="main-content container">
+    <header class="page-head">
       <h1>Página não encontrada (erro 404)</h1>
-      <p>O endereço que você acessou não existe ou mudou de lugar neste guia.</p>
-      <p>Escolha abaixo um atalho seguro para voltar ao início ou ir direto à seção desejada:</p>
+      <p class="page-head__lead">O endereço acessado não existe ou mudou de lugar neste guia.</p>
       <div class="actions">
-        <a id="home-link-404" class="btn btn--primary" href="index.html">Voltar para o Início</a>
-        <a class="btn" href="campus-ii.html">Ver Campus II e Cursos</a>
-        <a class="btn" href="portais-e-contatos.html">Central de Portais e Siglas</a>
+        <a id="home-link-404" class="btn btn--primary" href="index.html">Voltar para o início</a>
       </div>
-    </div>
+    </header>
   </main>
 
   <!-- @partial:footer:start -->
 <footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
+      <img class="brand-logo" src="assets/img/logos/logo-uneb.webp" width="192" height="104" loading="lazy" decoding="async" alt="Logo oficial da Universidade do Estado da Bahia (UNEB)">
       <div>
-        <img class="brand-logo" src="assets/img/logos/logo-uneb.webp" width="192" height="104" loading="lazy" decoding="async" alt="Logo oficial da Universidade do Estado da Bahia (UNEB)">
-        <h2>Guia do Calouro UNEB</h2>
-        <p>Guia independente feito para orientar ingressantes da Universidade do Estado da Bahia no Campus II (Alagoinhas), em linguagem simples e acessível.</p>
-        <p><strong>Endereço do Campus II:</strong><br>Av. Governador Landulfo Alves / Rodovia BR-110, Km 03 (Km 342), Bairro Riacho do Mel — Alagoinhas/BA.</p>
+        <h2>Guia do Calouro — UNEB Campus II</h2>
+        <p>Guia independente, em linguagem simples, para quem entra na Universidade do Estado da Bahia (UNEB) em Alagoinhas.</p>
       </div>
-
       <div>
-        <h2>Seções do Guia</h2>
-        <ul class="footer-list">
-          <li><a href="index.html">Início e Primeiros 5 Passos</a></li>
-          <li><a href="campus-ii.html">Campus II, Departamentos e Biblioteca</a></li>
-          <li><a href="vida-academica.html">Vida Acadêmica, Sagres e Grade</a></li>
-          <li><a href="aulas-online.html">Aulas Online (UNEAD, AVA e Teams)</a></li>
-          <li><a href="nupe.html">NUPE (Pesquisa e Extensão)</a></li>
-        </ul>
-      </div>
-
-      <div>
-        <h2>Direitos e Apoio</h2>
-        <ul class="footer-list">
-          <li><a href="nais-inclusao.html">NAIs, SAIN e Apoio Psicossocial</a></li>
-          <li><a href="beneficios.html">Benefícios Estudantis e Acesso UNEB</a></li>
-          <li><a href="assistencia-estudantil.html">Moradia, Mais Futuro e Auxílios</a></li>
-          <li><a href="pos-graduacao.html">Pós-Graduação no Campus II</a></li>
-          <li><a href="portais-e-contatos.html">Central de Portais e Glossário</a></li>
-        </ul>
+        <h2>Endereço do Campus II</h2>
+        <p>Av. Governador Landulfo Alves / Rodovia BR-110, Km 03 (Km 342), Bairro Riacho do Mel — Alagoinhas/BA.</p>
       </div>
     </div>
-
     <div class="footer-meta">
       <p>
-        <strong>Aviso de transparência:</strong> Este projeto é um guia informativo independente e não substitui editais, portarias ou atos oficiais da UNEB.
-        Valores e prazos podem mudar conforme o edital vigente. <strong>Última verificação:</strong> Semestre 2026.2 / 2027.1 (Dezembro/2026).
-        <a href="https://github.com/Gabrieljacob512/guia-calouro/issues" target="_blank" rel="noopener noreferrer">Informar correção ou atualização no GitHub</a> ·
-        <a href="https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/vlibras" target="_blank" rel="noopener noreferrer">Acessibilidade em Libras (extensão VLibras)</a>
+        Este guia não substitui editais, portarias ou atos oficiais da UNEB. Valores e prazos podem mudar.
+        Última verificação: dezembro de 2026.
+        <a href="https://github.com/Gabrieljacob512/guia-calouro/issues" target="_blank" rel="noopener noreferrer">Informar correção no GitHub</a> ·
+        <a href="https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/vlibras" target="_blank" rel="noopener noreferrer">Acessibilidade em Libras (VLibras)</a>
       </p>
     </div>
   </div>
@@ -176,18 +197,13 @@
         }
       });
     }
-    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (!reduce) {
-      document.addEventListener("click", function (ev) {
-        if (ev.defaultPrevented || ev.button !== 0 || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
-        var a = ev.target && ev.target.closest ? ev.target.closest("a[href]") : null;
-        if (!a || a.target === "_blank") return;
-        var href = a.getAttribute("href");
-        if (!href || href.charAt(0) === "#" || href.indexOf("http") === 0) return;
-        ev.preventDefault();
-        try { sessionStorage.setItem("guia-nav-dir", "backward"); } catch (e) {}
-        document.documentElement.dataset.pageLeave = "backward";
-        window.setTimeout(function () { window.location.href = href; }, 200);
+    var toggleBtn = document.getElementById("menu-toggle-btn");
+    var menuList = document.getElementById("menu-principal-lista");
+    if (toggleBtn && menuList) {
+      toggleBtn.addEventListener("click", function () {
+        var open = toggleBtn.getAttribute("aria-expanded") !== "true";
+        toggleBtn.setAttribute("aria-expanded", String(open));
+        menuList.classList.toggle("is-open", open);
       });
     }
   })();

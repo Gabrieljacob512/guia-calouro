@@ -21,6 +21,28 @@
     });
   }
 
+  var groupBtns = document.querySelectorAll(".primary-nav__label");
+  groupBtns.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var li = btn.parentElement;
+      var open = !li.classList.contains("is-open");
+      groupBtns.forEach(function (b) {
+        b.parentElement.classList.remove("is-open");
+        b.setAttribute("aria-expanded", "false");
+      });
+      li.classList.toggle("is-open", open);
+      btn.setAttribute("aria-expanded", String(open));
+    });
+  });
+  document.addEventListener("click", function (ev) {
+    if (!ev.target.closest(".primary-nav__group")) {
+      groupBtns.forEach(function (b) {
+        b.parentElement.classList.remove("is-open");
+        b.setAttribute("aria-expanded", "false");
+      });
+    }
+  });
+
   var stepBoxes = document.querySelectorAll("[data-step-key]");
   var resetBtn = document.getElementById("reset-steps-btn");
   var progressLive = document.getElementById("steps-progress-live");

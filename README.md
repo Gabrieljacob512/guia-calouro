@@ -2,8 +2,18 @@
 
 > Portal informativo, acessível e independente para orientar ingressantes da **Universidade do Estado da Bahia (UNEB) — Campus II (Alagoinhas)** sobre vida acadêmica, grade curricular, aulas online, departamentos, pesquisa e extensão (NUPE), acessibilidade (NAIs/SAIN), assistência estudantil, moradia e benefícios vinculados ao vínculo discente.
 
-- **Branch ativa:** `feat-gabriel-jacob`
-- **Status na Pipeline:** **Fases 1 a 6 concluídas** — site completo implementado em HTML5, CSS3 e JavaScript puro (100% WebP, zero vídeos, SSOT JSON e customizações em `.agents/`).
+- **Site oficial ao vivo (GitHub Pages):** https://gabrieljacob512.github.io/guia-calouro/
+- **Branch ativa de desenvolvimento:** `feat-gabriel-jacob` (publicação na `main` via Pull Request e GitHub Actions)
+- **Stack:** HTML5 semântico, CSS3 em `@layer` e Vanilla JS clássico (`<script defer>` com IIFE, sem `type="module"`), 100% WebP, zero vídeos e orçamento `<= 265 KB` por página na 1ª carga fria.
+
+---
+
+## Principais Recursos e Padrão Editorial
+
+- **Identidade editorial institucional (Portal UNEB):** layout limpo em coluna de leitura única com índice lateral, menu hierárquico por temas, link único por destino e paridade rigorosa entre os 3 departamentos do Campus II (**DCET II**, **DEDC II** e **DLLARTES II**), seguindo prioritariamente as skills instaladas `hallmark` e `frontend-design-uneb`.
+- **Vida Acadêmica (`vida-academica.html`):** matrícula no Sagres, regras de frequência (75%) e média (7,0), **calculadora interativa da Prova Final** (`Mf = (7×Mm + 3×Ef) / 10 >= 5`), dicas práticas de certificados de **ACC**, guia do **Currículo Lattes (CNPq)**, protocolo no **SEI Bahia** e marcos do Calendário Acadêmico 2027.
+- **Acolhimento, Inclusão e Assistência (`index.html`, `nais-inclusao.html`, `assistencia-estudantil.html`):** checklist imprimível dos primeiros 5 passos, bloco explícito de **combate ao trote abusivo** com canais da **Ouvidoria UNEB**, **Ouvidoria da Mulher Unebiana**, **Sistema TAG (OGE-BA)**, **EMAE / Projeto Dois Altos**, **Direito ao Nome Social (Res. CONSU nº 1.094/2014)**, simulador educativo de renda per capita e regras de permanência sem estigma.
+- **Busca offline e portais (`index.html`, `portais-e-contatos.html`):** busca instantânea local (`assets/data/busca-indice.js`), diretório filtrável de portais verificados e glossário completo de siglas, funcionando tanto no GitHub Pages quanto via `file://`.
 
 ---
 
@@ -26,11 +36,15 @@ Depois de clonar ou atualizar, você também pode executar [`scripts/setup-windo
 ## Estrutura do Projeto
 
 - **Páginas HTML5 estáticas (raiz):** `index.html`, `campus-ii.html`, `vida-academica.html`, `aulas-online.html`, `nupe.html`, `nais-inclusao.html`, `beneficios.html`, `assistencia-estudantil.html`, `pos-graduacao.html`, `portais-e-contatos.html` e `404.html`.
-- **Customizações e Skills:** [`AGENTS.md`](./AGENTS.md) e [`.agents/skills/`](./.agents/skills/) (`editorial-a11y-css`, `webp-media-pipeline`, `uneb-source-curator`).
+- **Regras, Skills e Agentes Permanentes:** [`AGENTS.md`](./AGENTS.md) e [`.agents/skills/`](./.agents/skills/):
+  - **Design e Front-end (prioridade em conflitos de design):** `hallmark` e `frontend-design-uneb`;
+  - **Diretrizes base, Mídia e Curadoria:** `editorial-a11y-css`, `webp-media-pipeline` e `uneb-source-curator`;
+  - **Agentes Supervisores:** `supervisor-padrao-calouro` e `supervisor-organizacao-ux`;
+  - **Fluxo Git/GitHub:** `committer-feat-gabriel` (Agente 1) e `pr-revisor-merge-main` (Agente 2).
 - **Design System, JS Puro, Fontes e Imagens 100% WebP:** [`assets/`](./assets/) (`css/`, `js/`, `data/`, `fonts/`, `img/`).
-- **Parciais e Automação SSOT (Node 22 sem dependências):** [`partials/`](./partials/) e [`scripts/`](./scripts/) (`build-static.mjs`, `validate-assets.mjs`, `setup-windows11.ps1`).
+- **Parciais e Automação SSOT (Node sem dependências externas):** [`partials/`](./partials/) e [`scripts/`](./scripts/) (`build-static.mjs`, `validate-assets.mjs`, `setup-windows11.ps1`).
 - **Workflows GitHub Actions:** [`.github/workflows/`](./.github/workflows/) (`ci-quality.yml`, `check-links.yml`, `deploy-pages.yml`).
-- **Pesquisa Verificada e Arquitetura Revisada:** [`ideias/`](./ideias/) (`00` a `06`) e [`arquitetura/`](./arquitetura/) (`00` a `03`).
+- **Pesquisa Verificada, Benchmark e Arquitetura:** [`ideias/`](./ideias/) (`00` a `07`, incluindo [`ideias/07-benchmark-guias-calouro-universidades.md`](./ideias/07-benchmark-guias-calouro-universidades.md)) e [`arquitetura/`](./arquitetura/) (`00` a `03`).
 
 ---
 
@@ -44,4 +58,4 @@ node scripts/build-static.mjs --check
 node scripts/validate-assets.mjs
 ```
 
-Para publicar online via GitHub Pages quando quiser: faça merge da branch `feat-gabriel-jacob` para `main` e ative **Settings → Pages → Build and deployment → GitHub Actions**.
+Para publicar online via GitHub Pages: envie commits para `feat-gabriel-jacob`, abra o Pull Request para `main` e aguarde o workflow `Auditoria de Qualidade e SSOT` antes do merge (que aciona automaticamente `Publicar no GitHub Pages`).

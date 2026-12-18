@@ -6,7 +6,6 @@
   <title>NUPE (Núcleo de Pesquisa e Extensão) — Guia do Calouro UNEB Campus II</title>
   <meta name="description" content="O que é o NUPE na UNEB, para que serve, oportunidades de bolsas de Iniciação Científica e Extensão para calouros e links diretos dos 3 NUPEs do Campus II.">
   <link rel="icon" type="image/webp" href="assets/img/favicon.webp">
-  <script>try{var d=sessionStorage.getItem('guia-nav-dir');if(d==='forward'||d==='backward'){document.documentElement.dataset.pageEnter=d;sessionStorage.removeItem('guia-nav-dir');}}catch(e){}</script>
   <link rel="stylesheet" href="assets/css/tokens.css">
   <link rel="stylesheet" href="assets/css/base.css">
   <link rel="stylesheet" href="assets/css/layout.css">
@@ -18,6 +17,13 @@
 <div class="skip-links">
   <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo principal</a>
   <a class="skip-link" href="#menu-principal">Ir para o menu</a>
+</div>
+
+<div class="gov-bar">
+  <div class="container">
+    <span>Universidade do Estado da Bahia — Campus II, Alagoinhas</span>
+    <a href="https://portal.uneb.br/" target="_blank" rel="noopener noreferrer">Portal oficial da UNEB</a>
+  </div>
 </div>
 
 <header class="site-header">
@@ -32,8 +38,8 @@
         alt="Logo oficial da Universidade do Estado da Bahia (UNEB)"
       >
       <span class="site-brand__text">
-        <span class="site-brand__title">Guia do Calouro — UNEB Campus II</span>
-        <span class="site-brand__sub">Alagoinhas · DCET II · DEDC II · DLLARTES II</span>
+        <span class="site-brand__title">Guia do Calouro</span>
+        <span class="site-brand__sub">DCET II · DEDC II · DLLARTES II</span>
       </span>
     </a>
     <button
@@ -51,199 +57,171 @@
       <span>Menu</span>
     </button>
   </div>
+</header>
 
-  <nav class="primary-nav container" id="menu-principal" aria-label="Navegação principal">
+<nav class="primary-nav" id="menu-principal" aria-label="Navegação principal">
+  <div class="container">
     <ul class="primary-nav__list" id="menu-principal-lista">
       <li><a class="primary-nav__link" href="index.html">Início</a></li>
-      <li><a class="primary-nav__link" href="campus-ii.html">Campus II</a></li>
-      <li><a class="primary-nav__link" href="vida-academica.html">Vida Acadêmica</a></li>
-      <li><a class="primary-nav__link" href="aulas-online.html">Aulas Online</a></li>
-      <li><a class="primary-nav__link" href="nupe.html" title="Núcleo de Pesquisa e Extensão" aria-current="page">NUPE</a></li>
-      <li><a class="primary-nav__link" href="nais-inclusao.html" title="Núcleos de Acessibilidade e Inclusão, Saúde Mental e Ouvidoria">NAIs</a></li>
-      <li><a class="primary-nav__link" href="beneficios.html">Benefícios</a></li>
-      <li><a class="primary-nav__link" href="assistencia-estudantil.html">Assistência</a></li>
-      <li><a class="primary-nav__link" href="pos-graduacao.html">Pós-Graduação</a></li>
-      <li><a class="primary-nav__link" href="portais-e-contatos.html">Portais</a></li>
+      <li class="primary-nav__group">
+        <button type="button" class="primary-nav__label" aria-expanded="false">Primeiros passos</button>
+        <ul class="primary-nav__sub">
+          <li><a class="primary-nav__link" href="campus-ii.html">Campus II e cursos</a></li>
+          <li><a class="primary-nav__link" href="vida-academica.html">Vida acadêmica</a></li>
+          <li><a class="primary-nav__link" href="aulas-online.html">Aulas online</a></li>
+        </ul>
+      </li>
+      <li class="primary-nav__group">
+        <button type="button" class="primary-nav__label" aria-expanded="false">Apoio ao estudante</button>
+        <ul class="primary-nav__sub">
+          <li><a class="primary-nav__link" href="assistencia-estudantil.html">Assistência estudantil</a></li>
+          <li><a class="primary-nav__link" href="beneficios.html">Benefícios do vínculo</a></li>
+          <li><a class="primary-nav__link" href="nais-inclusao.html">Inclusão e acolhimento</a></li>
+        </ul>
+      </li>
+      <li class="primary-nav__group">
+        <button type="button" class="primary-nav__label" aria-expanded="false">Pesquisa e pós</button>
+        <ul class="primary-nav__sub">
+          <li><a class="primary-nav__link" href="nupe.html" aria-current="page">Pesquisa e extensão (NUPE)</a></li>
+          <li><a class="primary-nav__link" href="pos-graduacao.html">Pós-graduação</a></li>
+        </ul>
+      </li>
+      <li><a class="primary-nav__link" href="portais-e-contatos.html">Portais e contatos</a></li>
     </ul>
-  </nav>
-</header>
+  </div>
+</nav>
 <!-- @partial:header:end -->
 
-  <nav class="breadcrumb container" aria-label="Caminho da página">
+  <nav class="breadcrumb container" aria-label="Você está aqui">
     <ol>
       <li><a href="index.html">Início</a></li>
-      <li aria-current="page">NUPE (Pesquisa e Extensão)</li>
+      <li>Pesquisa e pós</li>
+      <li aria-current="page">Pesquisa e extensão (NUPE)</li>
     </ol>
   </nav>
 
   <main id="conteudo-principal" class="main-content container">
-    <div class="sibling-trail">
-      <strong>Você está em:</strong> NUPE (Pesquisa e Extensão) ·
-      <strong>Ver também:</strong> <a href="nais-inclusao.html">Núcleos de Acessibilidade e Inclusão (NAIs), Secretaria de Acessibilidade e Inclusão (SAIN) e Apoio Psicossocial</a>
-    </div>
+    <header class="page-head">
+      <h1>Pesquisa e extensão (NUPE)</h1>
+      <p class="page-head__lead">O Núcleo de Pesquisa e Extensão (<abbr title="Núcleo de Pesquisa e Extensão">NUPE</abbr>), regulamentado pela Resolução do Conselho Universitário (<abbr title="Conselho Universitário">CONSU</abbr>) nº 1.361/2019, conecta estudantes e docentes do departamento a bolsas de pesquisa, projetos na comunidade e eventos acadêmicos.</p>
+    </header>
 
-    <section class="hero-editorial">
-      <div>
-        <div class="section-logo-row">
-          <img class="official-logo" src="assets/img/logos/logo-nupe.webp" width="272" height="99" loading="eager" decoding="async" alt="Logo oficial do Núcleo de Pesquisa e Extensão (NUPE) da UNEB">
-        </div>
-        <h1>NUPE — Núcleo de Pesquisa e Extensão</h1>
-        <p class="section__lead">
-          O Núcleo de Pesquisa e Extensão (<abbr title="Núcleo de Pesquisa e Extensão">NUPE</abbr>), regulamentado pela Resolução do Conselho Universitário (<abbr title="Conselho Universitário">CONSU</abbr>) nº 1.361/2019,
-          é o setor de cada departamento que conecta estudantes, professores e a comunidade de Alagoinhas e região por meio de projetos de pesquisa científica, ações sociais de extensão, eventos e bolsas remuneradas.
-        </p>
-      </div>
-      <div>
-        <figure class="figure-box">
-          <img
-            src="assets/img/ilustracoes/apoio-comunidade-640.webp"
-            srcset="assets/img/ilustracoes/apoio-comunidade-440.webp 440w, assets/img/ilustracoes/apoio-comunidade-640.webp 640w"
-            sizes="(max-width: 54rem) 100vw, 440px"
-            width="640"
-            height="427"
-            loading="eager"
-            decoding="async"
-            alt="Ilustração de estudantes de diferentes idades colaborando juntos em mesa de estudos sob pérgola do campus universitário."
-          >
-          <figcaption>Grupos de pesquisa, extensão e inclusão aproximam calouros e veteranos desde o início do curso.</figcaption>
-        </figure>
-      </div>
-    </section>
+    <div class="page-layout">
+      <article>
+        <section class="section" id="como-participar" aria-labelledby="titulo-participar">
+          <h2 id="titulo-participar">Como participar desde o início do curso</h2>
+          <ul>
+            <li><strong>Iniciação Científica (<abbr title="Iniciação Científica">IC</abbr>):</strong> pesquisa orientada por docente com bolsa ou voluntariado pelo Programa Institucional de Iniciação Científica (PICIN/UNEB), Programa Institucional de Bolsas de Iniciação Científica do Conselho Nacional de Desenvolvimento Científico e Tecnológico (PIBIC/CNPq) e Fundação de Amparo à Pesquisa do Estado da Bahia (FAPESB) — Edital nº 010/2026 prevê 20h semanais para bolsistas e 12h para voluntários.</li>
+            <li><strong>Extensão universitária (<abbr title="Programa de Iniciação à Extensão Universitária">PROIEX</abbr> / <abbr title="Pró-Reitoria de Extensão">PROEX</abbr>):</strong> ações com escolas e comunidade (Edital PROIEX nº 014/2026 distribuiu 29 bolsas de R$ 700,00/mês no Campus II: 15 no DCET II, 6 no DEDC II e 8 no DLLARTES II) que também contam para os 10% obrigatórios de extensão.</li>
+            <li><strong>Programa AFIRMATIVA (<abbr title="Pró-Reitoria de Ações Afirmativas">PROAF</abbr>):</strong> estudantes cotistas podem disputar bolsas de R$ 700,00/mês em pesquisa ou extensão desde o 1º semestre (Edital nº 012/2026).</li>
+            <li><strong>Eventos e representação:</strong> semanas acadêmicas geram certificados no Sistema de Gestão de Eventos (<abbr title="Sistema de Gestão de Eventos">SGE</abbr>) para horas complementares, e estudantes têm direito a voto e representação no NUPE.</li>
+          </ul>
+        </section>
 
-    <section class="section">
-      <h2>Para que serve o NUPE na prática para quem está entrando?</h2>
-      <div class="grid-2">
-        <article class="card">
-          <h3>Iniciação Científica e Tecnológica (IC)</h3>
-          <p>Permite trabalhar em pesquisas orientadas por professores com bolsa ou como voluntário (ex.: Programa Institucional de Iniciação Científica — <strong>PICIN/UNEB</strong>, Programa Institucional de Bolsas de Iniciação Científica do Conselho Nacional de Desenvolvimento Científico e Tecnológico — <strong>PIBIC/CNPq</strong> — e Fundação de Amparo à Pesquisa do Estado da Bahia — <strong>FAPESB</strong>; edital 010/2026 com 20h semanais para bolsistas e 12h para voluntários).</p>
-        </article>
-        <article class="card card--terracotta">
-          <h3>Projetos de Extensão (PROIEX e PROEX)</h3>
-          <p>Ações com escolas, comunidades e movimentos locais pelo Programa de Iniciação à Extensão Universitária (<strong>PROIEX</strong>) da Pró-Reitoria de Extensão (<strong>PROEX</strong>). No Campus II, o Edital PROIEX nº 014/2026 distribuiu <strong>29 bolsas de R$ 700,00/mês</strong> (15 no Departamento de Ciências Exatas e da Terra II — DCET II, 6 no Departamento de Educação II — DEDC II e 8 no Departamento de Linguística, Literatura e Artes II — DLLARTES II), além de somar para os 10% obrigatórios de extensão.</p>
-        </article>
-      </div>
-      <ul>
-        <li><strong>Programa AFIRMATIVA (Pró-Reitoria de Ações Afirmativas — PROAF):</strong> estudantes cotistas podem concorrer desde o 1º semestre a bolsas de R$ 700,00/mês em pesquisa ou extensão (Edital nº 012/2026).</li>
-        <li><strong>Eventos e certificados para Atividades Acadêmico-Científico-Culturais (<abbr title="Atividades Acadêmico-Científico-Culturais">ACC</abbr>):</strong> semanas acadêmicas, seminários e simpósios divulgados pelo NUPE rendem certificados no Sistema de Gestão de Eventos (<abbr title="Sistema de Gestão de Eventos">SGE</abbr>).</li>
-        <li><strong>Participação estudantil:</strong> você pode votar nas eleições para coordenação do NUPE e ter representação discente nas reuniões do núcleo.</li>
-      </ul>
-    </section>
-
-    <section class="section" id="portais-nupe">
-      <h2>Portais e contatos dos NUPEs do Campus II</h2>
-      <!-- @data:nupe-cards:start -->
-<div class="grid-3">
-  <article class="card">
-    <h3>NUPE — DCET II</h3>
+        <section class="section" id="portais-nupe" aria-labelledby="titulo-portais-nupe">
+          <h2 id="titulo-portais-nupe">Contatos e portais dos 3 NUPEs do Campus II</h2>
+          <!-- @data:nupe-cards:start -->
+<ul class="topic-list">
+  <li>
+    <h3>NUPE do DCET II</h3>
     <p>Prof. José Roberto de Araújo Fontoura (jfontoura@uneb.br) · Secretaria: Sandra Elias (nupedcet2@uneb.br) · (75) 3163-3516</p>
-    
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://dcet.alagoinhas.uneb.br/nucleo-de-pesquisa-e-extensao/" target="_blank" rel="noopener noreferrer">Portal do NUPE DCET II <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-  <article class="card">
-    <h3>NUPE — DEDC II</h3>
+    <a class="more-link" href="https://dcet.alagoinhas.uneb.br/nucleo-de-pesquisa-e-extensao/" target="_blank" rel="noopener noreferrer">Página do NUPE DCET II <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+  <li>
+    <h3>NUPE do DEDC II</h3>
     <p>Prof. Rafael Leal Dantas Estrela (rlestrela@uneb.br) · Secretaria: Karla Cristiane (kreis@uneb.br) · (75) 3422-1139</p>
-    <div class="callout"><p class="callout__title">Atenção editorial</p><p>A tabela de projetos no site oficial mantém 1 linha de exemplo vazia, mas os contatos da coordenação são reais.</p></div>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://dedc.alagoinhas.uneb.br/nucleo-de-pesquisa-e-extensao/" target="_blank" rel="noopener noreferrer">Portal do NUPE DEDC II <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-  <article class="card">
-    <h3>NUPE — DLLARTES II</h3>
+    <p class="meta">A tabela de projetos no site oficial mantém 1 linha de exemplo vazia, mas os contatos da coordenação são reais.</p>
+    <a class="more-link" href="https://dedc.alagoinhas.uneb.br/nucleo-de-pesquisa-e-extensao/" target="_blank" rel="noopener noreferrer">Página do NUPE DEDC II <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+  <li>
+    <h3>NUPE do DLLARTES II</h3>
     <p>Prof. Rafael Leal Dantas Estrela (restrela@uneb.br) · Secretaria do departamento: ltoliveira@uneb.br · (75) 3422-1139</p>
-    <div class="callout"><p class="callout__title">Atenção editorial</p><p>ALERTA EDITORIAL: a subpágina /nucleo-de-pesquisa-e-extensao/ deste site contém texto fictício ('Fulana Maria da Silva'). Utilize o link de /estrutura/ e os contatos reais ao lado.</p></div>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://www.dllartes2.uneb.br/estrutura/" target="_blank" rel="noopener noreferrer">Portal do NUPE DLLARTES II <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-</div>
+    <p class="meta">ALERTA EDITORIAL: a subpágina /nucleo-de-pesquisa-e-extensao/ deste site contém texto fictício ('Fulana Maria da Silva'). Utilize o link de /estrutura/ e os contatos reais ao lado.</p>
+    <a class="more-link" href="https://www.dllartes2.uneb.br/estrutura/" target="_blank" rel="noopener noreferrer">Página do NUPE DLLARTES II <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+</ul>
 <!-- @data:nupe-cards:end -->
-    </section>
+        </section>
 
-    <section class="section" id="sistemas-nupe">
-      <h2>Sistemas Oficiais de Pesquisa, Extensão e Eventos</h2>
-      <div class="grid-2">
-        <article class="official-access-card">
-          <span class="official-access-card__eyebrow">Iniciação Científica</span>
-          <h3>SonIC, SPGU e Pró-Reitoria de Pesquisa e Ensino de Pós-Graduação (PPG)</h3>
-          <p>Sistema Online de Iniciação Científica (<strong>SonIC</strong>), Sistema de Pesquisa e Grupos da UNEB (<strong>SPGU</strong>) e <strong>PPG</strong>: submissão de planos de IC, consulta a grupos de pesquisa certificados e emissão de certificados.</p>
-          <div class="card__actions">
-            <a class="btn btn--primary" href="https://www.sonic.uneb.br/" target="_blank" rel="noopener noreferrer">Acessar SonIC <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-            <a class="btn btn--outline" href="https://spgu.uneb.br/" target="_blank" rel="noopener noreferrer">SPGU <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-            <a class="btn btn--outline" href="https://ppg.uneb.br/" target="_blank" rel="noopener noreferrer">Portal PPG <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-          </div>
-        </article>
-        <article class="official-access-card">
-          <span class="official-access-card__eyebrow">Extensão &amp; Eventos</span>
-          <h3>SISPROEX, PROEX e Eventos (SGE)</h3>
-          <p>Registro e certificados no Sistema de Programas e Projetos de Extensão (<strong>SISPROEX</strong>) e inscrição gratuita em eventos no <strong>SGE</strong>.</p>
-          <div class="card__actions">
-            <a class="btn btn--primary" href="https://www.sisproex.uneb.br/" target="_blank" rel="noopener noreferrer">Acessar SISPROEX <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-            <a class="btn btn--outline" href="https://sge.uneb.br/" target="_blank" rel="noopener noreferrer">Eventos (SGE) <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-            <a class="btn btn--outline" href="https://proex.uneb.br/" target="_blank" rel="noopener noreferrer">Portal PROEX <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-          </div>
-        </article>
-      </div>
-    </section>
+        <section class="section" id="sistemas-nupe" aria-labelledby="titulo-sistemas-nupe">
+          <h2 id="titulo-sistemas-nupe">Sistemas de pesquisa, extensão e eventos</h2>
+          <ul class="topic-list">
+            <li>
+              <h3>SonIC — Sistema Online de Iniciação Científica</h3>
+              <p>Cadastro discente, envio de planos de trabalho e emissão de certificados de iniciação científica.</p>
+              <a class="more-link" href="https://www.sonic.uneb.br/" target="_blank" rel="noopener noreferrer">Acessar o SonIC <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            </li>
+            <li>
+              <h3>SPGU e Pró-Reitoria de Pesquisa e Ensino de Pós-Graduação (PPG)</h3>
+              <p>Consulta a grupos de pesquisa certificados e normas centrais de pesquisa na UNEB.</p>
+              <p>
+                <a class="more-link" href="https://spgu.uneb.br/" target="_blank" rel="noopener noreferrer">Consultar o SPGU <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+                ·
+                <a class="more-link" href="https://ppg.uneb.br/" target="_blank" rel="noopener noreferrer">Portal da PPG <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+              </p>
+            </li>
+            <li>
+              <h3>SISPROEX e Pró-Reitoria de Extensão (PROEX)</h3>
+              <p>Registro e certificados de programas e projetos de extensão universitária.</p>
+              <p>
+                <a class="more-link" href="https://www.sisproex.uneb.br/" target="_blank" rel="noopener noreferrer">Acessar o SISPROEX <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+                ·
+                <a class="more-link" href="https://proex.uneb.br/" target="_blank" rel="noopener noreferrer">Portal da PROEX <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+              </p>
+            </li>
+            <li>
+              <h3>Sistema de Gestão de Eventos (SGE)</h3>
+              <p>Inscrição gratuita em eventos acadêmicos da UNEB e retirada de certificados.</p>
+              <a class="more-link" href="https://sge.uneb.br/" target="_blank" rel="noopener noreferrer">Acessar eventos no SGE <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            </li>
+          </ul>
+        </section>
 
-    <aside class="next-steps" aria-labelledby="prox-passo-nupe">
-      <h2 id="prox-passo-nupe">Qual é o próximo passo?</h2>
-      <p>Conheça agora os Núcleos de Acessibilidade e Inclusão (NAIs), a SAIN e os canais de acolhimento psicossocial da UNEB.</p>
-      <div class="next-steps__actions">
-        <a class="btn btn--primary" href="nais-inclusao.html">Ir para NAIs e Apoio Institucional</a>
-        <a class="btn btn--outline" href="pos-graduacao.html">Ver Pós-Graduação no Campus II</a>
-      </div>
-    </aside>
+        <div class="next-step">
+          <p>Próximo passo</p>
+          <a href="pos-graduacao.html">Pós-graduação: mestrados, doutorado e especializações do Campus II</a>
+        </div>
+      </article>
+
+      <aside class="page-aside">
+        <nav class="toc" aria-label="Nesta página">
+          <h2>Nesta página</h2>
+          <ul>
+            <li><a href="#como-participar">Como participar</a></li>
+            <li><a href="#portais-nupe">NUPEs do Campus II</a></li>
+            <li><a href="#sistemas-nupe">Sistemas oficiais</a></li>
+          </ul>
+        </nav>
+      </aside>
+    </div>
   </main>
 
   <!-- @partial:footer:start -->
 <footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
+      <img class="brand-logo" src="assets/img/logos/logo-uneb.webp" width="192" height="104" loading="lazy" decoding="async" alt="Logo oficial da Universidade do Estado da Bahia (UNEB)">
       <div>
-        <img class="brand-logo" src="assets/img/logos/logo-uneb.webp" width="192" height="104" loading="lazy" decoding="async" alt="Logo oficial da Universidade do Estado da Bahia (UNEB)">
-        <h2>Guia do Calouro UNEB</h2>
-        <p>Guia independente feito para orientar ingressantes da Universidade do Estado da Bahia no Campus II (Alagoinhas), em linguagem simples e acessível.</p>
-        <p><strong>Endereço do Campus II:</strong><br>Av. Governador Landulfo Alves / Rodovia BR-110, Km 03 (Km 342), Bairro Riacho do Mel — Alagoinhas/BA.</p>
+        <h2>Guia do Calouro — UNEB Campus II</h2>
+        <p>Guia independente, em linguagem simples, para quem entra na Universidade do Estado da Bahia (UNEB) em Alagoinhas.</p>
       </div>
-
       <div>
-        <h2>Seções do Guia</h2>
-        <ul class="footer-list">
-          <li><a href="index.html">Início e Primeiros 5 Passos</a></li>
-          <li><a href="campus-ii.html">Campus II, Departamentos e Biblioteca</a></li>
-          <li><a href="vida-academica.html">Vida Acadêmica, Sagres e Grade</a></li>
-          <li><a href="aulas-online.html">Aulas Online (UNEAD, AVA e Teams)</a></li>
-          <li><a href="nupe.html">NUPE (Pesquisa e Extensão)</a></li>
-        </ul>
-      </div>
-
-      <div>
-        <h2>Direitos e Apoio</h2>
-        <ul class="footer-list">
-          <li><a href="nais-inclusao.html">NAIs, SAIN e Apoio Psicossocial</a></li>
-          <li><a href="beneficios.html">Benefícios Estudantis e Acesso UNEB</a></li>
-          <li><a href="assistencia-estudantil.html">Moradia, Mais Futuro e Auxílios</a></li>
-          <li><a href="pos-graduacao.html">Pós-Graduação no Campus II</a></li>
-          <li><a href="portais-e-contatos.html">Central de Portais e Glossário</a></li>
-        </ul>
+        <h2>Endereço do Campus II</h2>
+        <p>Av. Governador Landulfo Alves / Rodovia BR-110, Km 03 (Km 342), Bairro Riacho do Mel — Alagoinhas/BA.</p>
       </div>
     </div>
-
     <div class="footer-meta">
       <p>
-        <strong>Aviso de transparência:</strong> Este projeto é um guia informativo independente e não substitui editais, portarias ou atos oficiais da UNEB.
-        Valores e prazos podem mudar conforme o edital vigente. <strong>Última verificação:</strong> Semestre 2026.2 / 2027.1 (Dezembro/2026).
-        <a href="https://github.com/Gabrieljacob512/guia-calouro/issues" target="_blank" rel="noopener noreferrer">Informar correção ou atualização no GitHub</a> ·
-        <a href="https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/vlibras" target="_blank" rel="noopener noreferrer">Acessibilidade em Libras (extensão VLibras)</a>
+        Este guia não substitui editais, portarias ou atos oficiais da UNEB. Valores e prazos podem mudar.
+        Última verificação: dezembro de 2026.
+        <a href="https://github.com/Gabrieljacob512/guia-calouro/issues" target="_blank" rel="noopener noreferrer">Informar correção no GitHub</a> ·
+        <a href="https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/vlibras" target="_blank" rel="noopener noreferrer">Acessibilidade em Libras (VLibras)</a>
       </p>
     </div>
   </div>
 </footer>
 <!-- @partial:footer:end -->
 
-  <script defer src="assets/js/transitions.js"></script>
   <script defer src="assets/js/navigation.js"></script>
 </body>
 </html>
