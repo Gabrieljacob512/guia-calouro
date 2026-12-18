@@ -42,34 +42,30 @@ function renderHeader(headerTpl, filename) {
   return headerTpl.replace(re, '$1 aria-current="page"$2').trim();
 }
 
+function ext(url, label) {
+  return `<a class="more-link" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${label} ${externalIconSvg()}</a>`;
+}
+
 function renderDepartamentosCards(deptData) {
   return (
-    '<div class="grid-3">\n' +
+    '<div class="dept-grid">\n' +
     deptData.departamentos
       .map((d) => {
         const cursosHtml = d.cursos
-          .map(
-            (c) =>
-              `<li><strong><a href="${esc(c.url)}" target="_blank" rel="noopener noreferrer">${esc(c.nome)}</a></strong> (${esc(c.grau)} · ${esc(c.turno)} · ${esc(c.duracao)})</li>`
-          )
+          .map((c) => `<li><a href="${esc(c.url)}" target="_blank" rel="noopener noreferrer">${esc(c.nome)}</a> <span class="meta">(${esc(c.grau)} · ${esc(c.turno)} · ${esc(c.duracao)})</span></li>`)
           .join("\n        ");
-        return `  <article class="card" id="${esc(d.id)}" data-filter-item data-depto="${esc(d.id)}">
-    <h3>${esc(d.sigla)} — ${esc(d.nome)}</h3>
+        return `  <section class="dept" id="${esc(d.id)}" data-filter-item data-depto="${esc(d.id)}" aria-labelledby="titulo-${esc(d.id)}">
+    <h3 id="titulo-${esc(d.id)}">${esc(d.sigla)}</h3>
+    <p class="dept__name">${esc(d.nome)}</p>
     <p>${esc(d.resumo)}</p>
-    <h4>Cursos de Graduação</h4>
+    <h4>Cursos de graduação</h4>
     <ul>
-      ${cursosHtml}
+        ${cursosHtml}
     </ul>
-    <p class="card__meta"><strong>TI local:</strong> ${esc(d.ti_contato)}<br><strong>Protocolo:</strong> ${esc(d.protocolo_email)}</p>
-    <div class="callout">
-      <p class="callout__title">Aviso sobre o site oficial deste departamento</p>
-      <p>${esc(d.alerta_portal)}</p>
-    </div>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="${esc(d.portal_url)}" target="_blank" rel="noopener noreferrer">Site oficial do ${esc(d.sigla)} ${externalIconSvg()}</a>
-      <a class="btn btn--outline" href="${esc(d.estrutura_url)}" target="_blank" rel="noopener noreferrer">Contatos e Setores ${externalIconSvg()}</a>
-    </div>
-  </article>`;
+    <p class="meta"><strong>TI local:</strong> ${esc(d.ti_contato)}<br><strong>Protocolo:</strong> ${esc(d.protocolo_email)}</p>
+    <p class="meta">${esc(d.alerta_portal)}</p>
+    ${ext(d.portal_url, `Site oficial do ${esc(d.sigla)}`)}
+  </section>`;
       })
       .join("\n") +
     "\n</div>"
@@ -79,33 +75,23 @@ function renderDepartamentosCards(deptData) {
 function renderBibliotecaTransporte(deptData) {
   const b = deptData.biblioteca;
   const t = deptData.campus.transporte;
-  return `<div class="grid-2">
-  <article class="card">
-    <h3>${esc(b.nome)}</h3>
-    <p><strong>Horário:</strong> ${esc(b.horario)}</p>
-    <p>${esc(b.regras)}</p>
-    <p class="card__meta"><strong>Contatos locais:</strong> ${esc(b.contatos)}</p>
-    <div class="callout callout--info">
-      <p class="callout__title">Atenção na página de cadastro</p>
-      <p>${esc(b.alerta)}</p>
-    </div>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="${esc(b.portal_url)}" target="_blank" rel="noopener noreferrer">Cadastro da Biblioteca (Quiz) ${externalIconSvg()}</a>
-      <a class="btn btn--outline" href="${esc(b.pergamum_url)}" target="_blank" rel="noopener noreferrer">Pergamum Web ${externalIconSvg()}</a>
-      <a class="btn btn--outline" href="${esc(b.minha_biblioteca_url)}" target="_blank" rel="noopener noreferrer">Minha Biblioteca ${externalIconSvg()}</a>
-    </div>
-  </article>
-  <article class="card card--terracotta" id="transporte">
-    <h3>Ônibus e Meia-Passagem em Alagoinhas</h3>
-    <p><strong>Linhas até o campus:</strong> ${esc(t.linhas)}</p>
-    <p><strong>Cartão estudantil:</strong> ${esc(t.cartao)}</p>
-    <p><strong>Domingos e feriados:</strong> ${esc(t.tarifa_zero)}</p>
-    <div class="card__actions">
-      <a class="btn btn--secondary" href="mailto:meiapassagem@uneb.br">E-mail Meia-Passagem UNEB</a>
-      <a class="btn btn--outline" href="https://www.alagoinhas.ba.gov.br/index.php/cartao-estudantil-no-transporte-coletivo-e-retomado-em-alagoinhas/" target="_blank" rel="noopener noreferrer">Regras SMTT Alagoinhas ${externalIconSvg()}</a>
-    </div>
-  </article>
-</div>`;
+  return `<h3 id="biblioteca">${esc(b.nome)}</h3>
+<p><strong>Horário:</strong> ${esc(b.horario)}</p>
+<p>${esc(b.regras)}</p>
+<p class="meta"><strong>Contatos:</strong> ${esc(b.contatos)}</p>
+<div class="callout"><p>${esc(b.alerta)}</p></div>
+<ul>
+  <li><a href="${esc(b.portal_url)}" target="_blank" rel="noopener noreferrer">Cadastro na biblioteca (quiz online) ${externalIconSvg()}</a></li>
+  <li><a href="${esc(b.pergamum_url)}" target="_blank" rel="noopener noreferrer">Catálogo Pergamum ${externalIconSvg()}</a></li>
+  <li><a href="${esc(b.minha_biblioteca_url)}" target="_blank" rel="noopener noreferrer">Minha Biblioteca (livros digitais) ${externalIconSvg()}</a></li>
+</ul>
+<h3 id="transporte">Ônibus e meia-passagem em Alagoinhas</h3>
+<ul>
+  <li><strong>Linhas até o campus:</strong> ${esc(t.linhas)}</li>
+  <li><strong>Cartão estudantil:</strong> ${esc(t.cartao)}</li>
+  <li><strong>Domingos e feriados:</strong> ${esc(t.tarifa_zero)}</li>
+</ul>
+<p>Dúvidas sobre a meia-passagem: <a href="mailto:meiapassagem@uneb.br">meiapassagem@uneb.br</a>. Regras municipais na <a href="https://www.alagoinhas.ba.gov.br/index.php/cartao-estudantil-no-transporte-coletivo-e-retomado-em-alagoinhas/" target="_blank" rel="noopener noreferrer">notícia da Prefeitura de Alagoinhas ${externalIconSvg()}</a>.</p>`;
 }
 
 function renderCalendario2027(calData) {
@@ -136,54 +122,43 @@ ${rows}
 
 function renderNupeCards(deptData) {
   return (
-    '<div class="grid-3">\n' +
+    '<ul class="topic-list">\n' +
     deptData.departamentos
       .map((d) => {
-        const alertaHtml = d.nupe_alerta
-          ? `<div class="callout"><p class="callout__title">Atenção editorial</p><p>${esc(d.nupe_alerta)}</p></div>`
-          : "";
-        return `  <article class="card">
-    <h3>NUPE — ${esc(d.sigla)}</h3>
-    <p>${esc(d.nupe_coord)}</p>
-    ${alertaHtml}
-    <div class="card__actions">
-      <a class="btn btn--primary" href="${esc(d.nupe_url)}" target="_blank" rel="noopener noreferrer">Portal do NUPE ${esc(d.sigla)} ${externalIconSvg()}</a>
-    </div>
-  </article>`;
+        const alerta = d.nupe_alerta ? `\n    <p class="meta">${esc(d.nupe_alerta)}</p>` : "";
+        return `  <li>
+    <h3>NUPE do ${esc(d.sigla)}</h3>
+    <p>${esc(d.nupe_coord)}</p>${alerta}
+    ${ext(d.nupe_url, `Página do NUPE ${esc(d.sigla)}`)}
+  </li>`;
       })
       .join("\n") +
-    "\n</div>"
+    "\n</ul>"
   );
 }
 
 function renderNaisCards(deptData) {
   return (
-    '<div class="grid-3">\n' +
+    '<ul class="topic-list">\n' +
     deptData.departamentos
       .map(
-        (d) => `  <article class="card">
-    <h3>NAI — ${esc(d.sigla)}</h3>
-    <p>Atendimento acessível para discentes do ${esc(d.nome)}.</p>
-    <p><strong>E-mail oficial:</strong> <a href="mailto:${esc(d.nai_email)}">${esc(d.nai_email)}</a></p>
-  </article>`
+        (d) => `  <li>
+    <h3>NAI do ${esc(d.sigla)}</h3>
+    <p>Atendimento acessível para estudantes do ${esc(d.nome)}. E-mail: <a href="mailto:${esc(d.nai_email)}">${esc(d.nai_email)}</a></p>
+  </li>`
       )
       .join("\n") +
-    "\n</div>"
+    "\n</ul>"
   );
 }
 
 function renderBeneficiosSelosLegenda(benData) {
   return (
-    '<div class="grid-2">\n' +
+    '<dl class="glossary-list">\n' +
     benData.selos
-      .map(
-        (s) => `  <div class="card">
-    <span class="badge ${esc(s.classe)}">${esc(s.titulo)}</span>
-    <p>${esc(s.descricao)}</p>
-  </div>`
-      )
+      .map((s) => `  <div class="glossary-item"><dt><span class="badge ${esc(s.classe)}">${esc(s.titulo)}</span></dt><dd>${esc(s.descricao)}</dd></div>`)
       .join("\n") +
-    "\n</div>"
+    "\n</dl>"
   );
 }
 
@@ -191,84 +166,66 @@ function renderBeneficiosLista(benData) {
   const badgeMap = Object.fromEntries(benData.selos.map((s) => [s.id, s.classe]));
   const subMap = Object.fromEntries(benData.subcategorias.map((s) => [s.id, s.titulo]));
   return (
-    '<div class="grid-2">\n' +
+    '<ul class="topic-list">\n' +
     benData.itens
       .map((item) => {
         const badgeClass = badgeMap[item.selo] || "badge--eligible";
         const subTitle = subMap[item.subcategoria] || item.subcategoria;
-        return `  <article class="card" id="${esc(item.id)}" data-filter-item data-subcat="${esc(item.subcategoria)}" data-selo="${esc(item.selo)}">
-    <span class="badge ${esc(badgeClass)}">${esc(item.selo_label)}</span>
+        return `  <li id="${esc(item.id)}" data-filter-item data-subcat="${esc(item.subcategoria)}" data-selo="${esc(item.selo)}">
     <h3>${esc(item.titulo)}</h3>
-    <p class="card__meta">Subcategoria: ${esc(subTitle)}</p>
+    <p class="meta"><span class="badge ${esc(badgeClass)}">${esc(item.selo_label)}</span> · ${esc(subTitle)}</p>
     <p>${esc(item.resumo)}</p>
     <details class="accordion">
-      <summary>Como ativar e observações importantes</summary>
+      <summary>Como ativar</summary>
       <div class="accordion__body">
-        <p><strong>Como funciona:</strong> ${esc(item.como_ativar)}</p>
-        <p><strong>Atenção:</strong> ${esc(item.observacao)}</p>
+        <p>${esc(item.como_ativar)}</p>
+        <p class="meta">${esc(item.observacao)}</p>
       </div>
     </details>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="${esc(item.url)}" target="_blank" rel="noopener noreferrer">${esc(item.rotulo_botao)} ${externalIconSvg()}</a>
-    </div>
-  </article>`;
+    ${ext(item.url, esc(item.rotulo_botao))}
+  </li>`;
       })
       .join("\n") +
-    "\n</div>"
+    "\n</ul>"
   );
 }
 
 function renderAssistenciaProgramas(assData) {
   const alertsHtml =
-    '<div class="callout">\n  <p class="callout__title">Transparência antes de solicitar (Campus II — Alagoinhas)</p>\n  <ul>\n' +
+    '<div class="callout">\n  <p class="callout__title">Antes de solicitar</p>\n  <ul>\n' +
     assData.alertas_transparencia.map((a) => `    <li>${esc(a)}</li>`).join("\n") +
     "\n  </ul>\n</div>";
 
-  const cardsHtml =
-    '<div class="grid-2">\n' +
+  const listHtml =
+    '<ul class="topic-list">\n' +
     assData.programas
       .map(
-        (p) => `  <article class="card" id="${esc(p.id)}">
+        (p) => `  <li id="${esc(p.id)}">
     <h3>${esc(p.titulo)}</h3>
-    <p class="card__meta">${esc(p.orgao)}</p>
-    <p><strong>Benefício / valor:</strong> ${esc(p.valor)}</p>
-    <p><strong>Critério de renda:</strong> ${esc(p.renda_maxima)}</p>
+    <p class="meta">${esc(p.orgao)}</p>
+    <p><strong>Valor:</strong> ${esc(p.valor)}<br><strong>Renda:</strong> ${esc(p.renda_maxima)}</p>
     <details class="accordion">
-      <summary>Requisitos e como solicitar</summary>
+      <summary>Quem pode pedir e como</summary>
       <div class="accordion__body">
-        <p><strong>Critérios:</strong> ${esc(p.criterios)}</p>
-        <p><strong>Como solicitar:</strong> ${esc(p.como_solicitar)}</p>
+        <p>${esc(p.criterios)}</p>
+        <p>${esc(p.como_solicitar)}</p>
       </div>
     </details>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">${esc(p.rotulo_botao)} ${externalIconSvg()}</a>
-    </div>
-  </article>`
+    ${ext(p.url, esc(p.rotulo_botao))}
+  </li>`
       )
       .join("\n") +
-    "\n</div>";
+    "\n</ul>";
 
   const matrixRows = assData.matriz_acumulacao
-    .map(
-      (r) => `      <tr>
-        <td>${esc(r.programa_a)}</td>
-        <td>${esc(r.programa_b)}</td>
-        <td><strong>${esc(r.situacao)}</strong></td>
-      </tr>`
-    )
+    .map((r) => `      <tr><td>${esc(r.programa_a)}</td><td>${esc(r.programa_b)}</td><td><strong>${esc(r.situacao)}</strong></td></tr>`)
     .join("\n");
 
-  const matrixHtml = `<section class="section" id="matriz-acumulo">
-  <h2>O que pode acumular com o quê?</h2>
+  const matrixHtml = `<section class="section" id="matriz-acumulo" aria-labelledby="titulo-matriz">
+  <h2 id="titulo-matriz">O que pode acumular com o quê</h2>
   <div class="table-wrap">
     <table>
-      <thead>
-        <tr>
-          <th scope="col">Auxílio / Bolsa Principal</th>
-          <th scope="col">Outro Auxílio ou Bolsa</th>
-          <th scope="col">Situação</th>
-        </tr>
-      </thead>
+      <thead><tr><th scope="col">Auxílio ou bolsa</th><th scope="col">Outro auxílio ou bolsa</th><th scope="col">Situação</th></tr></thead>
       <tbody>
 ${matrixRows}
       </tbody>
@@ -276,17 +233,16 @@ ${matrixRows}
   </div>
 </section>`;
 
-  return `${alertsHtml}\n${cardsHtml}\n${matrixHtml}`;
+  return `${alertsHtml}\n${listHtml}\n${matrixHtml}`;
 }
 
 function renderPosProgramas(posData) {
   const rows = posData.programas
     .map(
       (p) => `      <tr>
-        <th scope="row">${esc(p.sigla)} — ${esc(p.nome)}</th>
+        <th scope="row"><a href="#${esc(p.id)}">${esc(p.sigla)}</a> — ${esc(p.nome)}</th>
         <td>${esc(p.departamento)}</td>
         <td>${esc(p.nivel)}</td>
-        <td>${p.tem_doutorado ? "<strong>Sim (Mestrado e Doutorado)</strong>" : "Não"}</td>
         <td>${esc(p.capes)}</td>
       </tr>`
     )
@@ -294,23 +250,15 @@ function renderPosProgramas(posData) {
 
   const tableHtml = `<div class="table-wrap">
   <table>
-    <thead>
-      <tr>
-        <th scope="col">Programa</th>
-        <th scope="col">Departamento</th>
-        <th scope="col">Nível Ofertado</th>
-        <th scope="col">Tem Doutorado?</th>
-        <th scope="col">Conceito</th>
-      </tr>
-    </thead>
+    <thead><tr><th scope="col">Programa</th><th scope="col">Departamento</th><th scope="col">Nível</th><th scope="col">Conceito</th></tr></thead>
     <tbody>
 ${rows}
     </tbody>
   </table>
 </div>`;
 
-  const cards =
-    '<div class="grid-2">\n' +
+  const list =
+    '<ul class="topic-list">\n' +
     posData.programas
       .map((p) => {
         const deptoKey = p.departamento.toLowerCase().includes("dcet")
@@ -318,48 +266,34 @@ ${rows}
           : p.departamento.toLowerCase().includes("dedc")
           ? "dedc-ii"
           : "dllartes-ii";
-        const logoHtml = p.logo
-          ? `\n    <div class="section-logo-row"><img class="official-logo official-logo--compact" src="${esc(p.logo.src)}" width="${p.logo.w}" height="${p.logo.h}" loading="lazy" decoding="async" alt="${esc(p.logo.alt)}"></div>`
-          : "";
-        return `  <article class="card" id="${esc(p.id)}" data-filter-item data-depto="${deptoKey}" data-tipo="${esc(p.tipo)}">${logoHtml}
-    <span class="badge ${p.tem_doutorado ? "badge--official" : "badge--eligible"}">${esc(p.nivel)}</span>
+        return `  <li id="${esc(p.id)}" data-filter-item data-depto="${deptoKey}" data-tipo="${esc(p.tipo)}">
     <h3>${esc(p.sigla)} — ${esc(p.nome)}</h3>
-    <p class="card__meta">${esc(p.departamento)} · ${esc(p.duracao_creditos)} · ${esc(p.capes)}</p>
+    <p class="meta">${esc(p.departamento)} · ${esc(p.nivel)} · ${esc(p.duracao_creditos)}</p>
     <p>${esc(p.descricao)}</p>
-    <p><strong>Seleção:</strong> ${esc(p.selecao)}<br><strong>Contato:</strong> ${esc(p.contato)}</p>
-    <div class="callout callout--info">
-      <p class="callout__title">Nota importante</p>
-      <p>${esc(p.alerta)}</p>
-    </div>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">Portal do ${esc(p.sigla)} ${externalIconSvg()}</a>
-      <a class="btn btn--outline" href="${esc(p.url_selecao)}" target="_blank" rel="noopener noreferrer">Seleção / Editais ${externalIconSvg()}</a>
-    </div>
-  </article>`;
+    <p class="meta"><strong>Seleção:</strong> ${esc(p.selecao)} · <strong>Contato:</strong> ${esc(p.contato)}</p>
+    ${ext(p.url, `Página oficial do ${esc(p.sigla)}`)}
+  </li>`;
       })
       .join("\n") +
-    "\n</div>";
+    "\n</ul>";
 
-  return `${tableHtml}\n${cards}`;
+  return `${tableHtml}\n${list}`;
 }
 
 function renderPortaisLista(portaisData) {
   return (
-    '<div class="grid-2">\n' +
+    '<ul class="topic-list">\n' +
     portaisData.portais
       .map(
-        (p) => `  <article class="official-access-card" id="portal-${esc(p.id)}" data-filter-item data-cat="${esc(p.categoria)}">
-    <span class="official-access-card__eyebrow">${esc(p.categoria_label)}</span>
+        (p) => `  <li id="portal-${esc(p.id)}" data-filter-item data-cat="${esc(p.categoria)}">
     <h3>${esc(p.nome)}</h3>
     <p>${esc(p.descricao)}</p>
-    <p class="card__meta"><strong>Acesso / login:</strong> ${esc(p.login)}</p>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">${esc(p.rotulo)} ${externalIconSvg()}</a>
-    </div>
-  </article>`
+    <p class="meta">${esc(p.categoria_label)} · Login: ${esc(p.login)}</p>
+    ${ext(p.url, esc(p.rotulo))}
+  </li>`
       )
       .join("\n") +
-    "\n</div>"
+    "\n</ul>"
   );
 }
 
@@ -367,12 +301,7 @@ function renderGlossarioLista(portaisData) {
   return (
     '<dl class="glossary-list">\n' +
     portaisData.glossario
-      .map(
-        (g) => `  <div class="glossary-item" data-filter-item>
-    <dt>${esc(g.sigla)}</dt>
-    <dd>${esc(g.significado)}</dd>
-  </div>`
-      )
+      .map((g) => `  <div class="glossary-item" data-filter-item><dt>${esc(g.sigla)}</dt><dd>${esc(g.significado)}</dd></div>`)
       .join("\n") +
     "\n</dl>"
   );

@@ -6,7 +6,6 @@
   <title>Assistência Estudantil, Casa de Estudantes e Mais Futuro — Guia do Calouro UNEB</title>
   <meta name="description" content="Saiba como funciona a Casa de Estudantes do Campus II, qual a renda máxima (per capita), regras e valores do Mais Futuro, Auxílio Parental, AFIRMATIVA e SISBA.">
   <link rel="icon" type="image/webp" href="assets/img/favicon.webp">
-  <script>try{var d=sessionStorage.getItem('guia-nav-dir');if(d==='forward'||d==='backward'){document.documentElement.dataset.pageEnter=d;sessionStorage.removeItem('guia-nav-dir');}}catch(e){}</script>
   <link rel="stylesheet" href="assets/css/tokens.css">
   <link rel="stylesheet" href="assets/css/base.css">
   <link rel="stylesheet" href="assets/css/layout.css">
@@ -18,6 +17,13 @@
 <div class="skip-links">
   <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo principal</a>
   <a class="skip-link" href="#menu-principal">Ir para o menu</a>
+</div>
+
+<div class="gov-bar">
+  <div class="container">
+    <span>Universidade do Estado da Bahia — Campus II, Alagoinhas</span>
+    <a href="https://portal.uneb.br/" target="_blank" rel="noopener noreferrer">Portal oficial da UNEB</a>
+  </div>
 </div>
 
 <header class="site-header">
@@ -32,8 +38,8 @@
         alt="Logo oficial da Universidade do Estado da Bahia (UNEB)"
       >
       <span class="site-brand__text">
-        <span class="site-brand__title">Guia do Calouro — UNEB Campus II</span>
-        <span class="site-brand__sub">Alagoinhas · DCET II · DEDC II · DLLARTES II</span>
+        <span class="site-brand__title">Guia do Calouro</span>
+        <span class="site-brand__sub">DCET II · DEDC II · DLLARTES II</span>
       </span>
     </a>
     <button
@@ -51,361 +57,291 @@
       <span>Menu</span>
     </button>
   </div>
+</header>
 
-  <nav class="primary-nav container" id="menu-principal" aria-label="Navegação principal">
+<nav class="primary-nav" id="menu-principal" aria-label="Navegação principal">
+  <div class="container">
     <ul class="primary-nav__list" id="menu-principal-lista">
       <li><a class="primary-nav__link" href="index.html">Início</a></li>
-      <li><a class="primary-nav__link" href="campus-ii.html">Campus II</a></li>
-      <li><a class="primary-nav__link" href="vida-academica.html">Vida Acadêmica</a></li>
-      <li><a class="primary-nav__link" href="aulas-online.html">Aulas Online</a></li>
-      <li><a class="primary-nav__link" href="nupe.html" title="Núcleo de Pesquisa e Extensão">NUPE</a></li>
-      <li><a class="primary-nav__link" href="nais-inclusao.html" title="Núcleos de Acessibilidade e Inclusão, Saúde Mental e Ouvidoria">NAIs</a></li>
-      <li><a class="primary-nav__link" href="beneficios.html">Benefícios</a></li>
-      <li><a class="primary-nav__link" href="assistencia-estudantil.html" aria-current="page">Assistência</a></li>
-      <li><a class="primary-nav__link" href="pos-graduacao.html">Pós-Graduação</a></li>
-      <li><a class="primary-nav__link" href="portais-e-contatos.html">Portais</a></li>
+      <li class="primary-nav__group">
+        <button type="button" class="primary-nav__label" aria-expanded="false">Primeiros passos</button>
+        <ul class="primary-nav__sub">
+          <li><a class="primary-nav__link" href="campus-ii.html">Campus II e cursos</a></li>
+          <li><a class="primary-nav__link" href="vida-academica.html">Vida acadêmica</a></li>
+          <li><a class="primary-nav__link" href="aulas-online.html">Aulas online</a></li>
+        </ul>
+      </li>
+      <li class="primary-nav__group">
+        <button type="button" class="primary-nav__label" aria-expanded="false">Apoio ao estudante</button>
+        <ul class="primary-nav__sub">
+          <li><a class="primary-nav__link" href="assistencia-estudantil.html" aria-current="page">Assistência estudantil</a></li>
+          <li><a class="primary-nav__link" href="beneficios.html">Benefícios do vínculo</a></li>
+          <li><a class="primary-nav__link" href="nais-inclusao.html">Inclusão e acolhimento</a></li>
+        </ul>
+      </li>
+      <li class="primary-nav__group">
+        <button type="button" class="primary-nav__label" aria-expanded="false">Pesquisa e pós</button>
+        <ul class="primary-nav__sub">
+          <li><a class="primary-nav__link" href="nupe.html">Pesquisa e extensão (NUPE)</a></li>
+          <li><a class="primary-nav__link" href="pos-graduacao.html">Pós-graduação</a></li>
+        </ul>
+      </li>
+      <li><a class="primary-nav__link" href="portais-e-contatos.html">Portais e contatos</a></li>
     </ul>
-  </nav>
-</header>
+  </div>
+</nav>
 <!-- @partial:header:end -->
 
-  <nav class="breadcrumb container" aria-label="Caminho da página">
+  <nav class="breadcrumb container" aria-label="Você está aqui">
     <ol>
       <li><a href="index.html">Início</a></li>
-      <li aria-current="page">Assistência, Moradia e Mais Futuro</li>
+      <li>Apoio ao estudante</li>
+      <li aria-current="page">Assistência estudantil</li>
     </ol>
   </nav>
 
   <main id="conteudo-principal" class="main-content container">
-    <section class="section">
-      <h1>Assistência Estudantil, Moradia e Mais Futuro</h1>
-      <p class="section__lead">
-        A UNEB é pública e gratuita, mas estudar envolve custos reais de moradia, transporte e alimentação — por isso, permanecer na universidade também é um direito.
-        A Pró-Reitoria de Assistência Estudantil (<abbr title="Pró-Reitoria de Assistência Estudantil">PRAES</abbr>),
-        a Pró-Reitoria de Ações Afirmativas (<abbr title="Pró-Reitoria de Ações Afirmativas">PROAF</abbr>) e o Governo da Bahia mantêm moradias e auxílios financeiros — explicados aqui com números reais de 2026.
-      </p>
+    <header class="page-head">
+      <h1>Assistência estudantil, moradia e Mais Futuro</h1>
+      <p class="page-head__lead">A UNEB é pública e gratuita, mas estudar envolve custos reais de moradia, transporte e alimentação — permanecer na universidade também é um direito. A Pró-Reitoria de Assistência Estudantil (<abbr title="Pró-Reitoria de Assistência Estudantil">PRAES</abbr>), a Pró-Reitoria de Ações Afirmativas (<abbr title="Pró-Reitoria de Ações Afirmativas">PROAF</abbr>) e o Governo da Bahia mantêm programas com valores de referência de 2026.</p>
+    </header>
 
-      <nav class="toc-box" aria-label="Nesta página">
-        <strong>Nesta página:</strong>
-        <ul class="toc-box__list">
-          <li><a href="#como-calcular-renda">Como calcular sua renda por pessoa</a></li>
-          <li><a href="#programas-auxilios">Moradia, Mais Futuro e Bolsas</a></li>
-          <li><a href="#matriz-acumulo">O que pode acumular</a></li>
-        </ul>
-      </nav>
-    </section>
+    <div class="page-layout">
+      <article>
+        <section class="section" id="como-calcular-renda" aria-labelledby="titulo-renda">
+          <h2 id="titulo-renda">Como calcular a renda por pessoa (per capita)</h2>
+          <p>Nos editais de 2026 (Salário Mínimo de R$ 1.621,00), valem dois limites de renda familiar bruta por pessoa:</p>
+          <ul>
+            <li><strong>Até 1/2 Salário Mínimo por pessoa (R$ 810,50):</strong> exigido pelo Programa Mais Futuro (com renda total da casa de até 3 salários mínimos = R$ 4.863,00) e pelo Auxílio Parental.</li>
+            <li><strong>Até 1,5 Salário Mínimo por pessoa (R$ 2.431,50):</strong> limite máximo para concorrer à Casa de Estudantes / Residência Universitária, com prioridade para menor renda e maior distância.</li>
+          </ul>
 
-    <section class="section" id="como-calcular-renda">
-      <h2>Qual é a renda máxima? Aprenda a calcular sem dúvida</h2>
-      <p>Nos editais de 2026 (baseados no Salário Mínimo de <strong>R$ 1.621,00</strong>), há duas faixas principais de <strong>renda familiar bruta por pessoa (per capita)</strong>:</p>
-      <ul>
-        <li><strong>Até 1/2 Salário Mínimo por pessoa (até R$ 810,50):</strong> exigido pelo <strong>Programa Mais Futuro</strong> (junto com renda total familiar de até 3 salários mínimos = R$ 4.863,00) e pelo <strong>Auxílio Parental</strong>.</li>
-        <li><strong>Até 1,5 Salário Mínimo por pessoa (até R$ 2.431,50):</strong> teto máximo para concorrer a vaga na <strong>Casa de Estudantes / Residência Universitária</strong> da UNEB (com prioridade para menor renda e maior distância).</li>
-      </ul>
+          <figure class="figure">
+            <img
+              src="assets/img/diagramas/calculo-renda-per-capita.webp"
+              srcset="assets/img/diagramas/calculo-renda-per-capita-480.webp 480w, assets/img/diagramas/calculo-renda-per-capita.webp 960w"
+              sizes="(max-width: 46rem) 100vw, 736px"
+              width="960"
+              height="460"
+              loading="lazy"
+              decoding="async"
+              alt="Diagrama em três passos explicando como calcular a renda familiar por pessoa: somar rendas brutas da casa, dividir pelo número de moradores e comparar com os limites de R$ 810,50 e R$ 2.431,50."
+            >
+            <figcaption>Referência com base no Salário Mínimo de 2026 (R$ 1.621,00). Confira o valor vigente no edital do semestre.</figcaption>
+          </figure>
 
-      <figure class="figure-box">
-        <img
-          src="assets/img/diagramas/calculo-renda-per-capita.webp"
-          srcset="assets/img/diagramas/calculo-renda-per-capita-480.webp 480w, assets/img/diagramas/calculo-renda-per-capita.webp 960w"
-          sizes="(max-width: 54rem) 100vw, 880px"
-          width="960"
-          height="460"
-          loading="lazy"
-          decoding="async"
-          alt="Diagrama em três passos explicando como calcular a renda familiar por pessoa: somar rendas brutas da casa, dividir pelo número de moradores e comparar com os limites de R$ 810,50 (Mais Futuro e Parental) e R$ 2.431,50 (Casa de Estudantes)."
-        >
-        <figcaption>Referência de cálculo com base no Salário Mínimo de 2026 (R$ 1.621,00). Confira sempre o valor vigente no edital do semestre.</figcaption>
-      </figure>
-
-      <div class="renda-calc" aria-labelledby="titulo-calc-renda">
-        <h3 id="titulo-calc-renda">Simulador Educativo de Renda por Pessoa (Offline)</h3>
-        <p class="card__meta">Digite dois números abaixo apenas para você ter uma ideia rápida. Nenhum dado é gravado nem enviado pela internet.</p>
-        <form id="renda-calc-form" data-sm-valor="1621">
-          <div class="renda-calc__fields">
-            <div class="form-field">
-              <label for="renda-total-input">1. Soma da renda bruta mensal de todos da casa (R$)</label>
-              <input id="renda-total-input" type="number" class="form-input" min="0" step="10" placeholder="Ex.: 2000">
-            </div>
-            <div class="form-field">
-              <label for="renda-pessoas-input">2. Quantas pessoas moram na casa (contando com você)?</label>
-              <input id="renda-pessoas-input" type="number" class="form-input" min="1" step="1" placeholder="Ex.: 4">
+          <div class="calc-box" aria-labelledby="titulo-calc-renda">
+            <h3 id="titulo-calc-renda">Simulador educativo de renda por pessoa</h3>
+            <p class="meta">Simulação local no navegador; nenhum dado é enviado pela internet.</p>
+            <form id="renda-calc-form" data-sm-valor="1621">
+              <div class="form-row">
+                <div>
+                  <label for="renda-total-input">Soma da renda bruta da casa (R$)</label>
+                  <input id="renda-total-input" type="number" class="form-input" min="0" step="10" placeholder="Ex.: 2000">
+                </div>
+                <div>
+                  <label for="renda-pessoas-input">Moradores na casa (com você)</label>
+                  <input id="renda-pessoas-input" type="number" class="form-input" min="1" step="1" placeholder="Ex.: 4">
+                </div>
+              </div>
+              <button type="submit" class="btn btn--primary">Calcular renda por pessoa</button>
+            </form>
+            <div id="renda-calc-output" class="calc-result" aria-live="polite">
+              <p>Preencha os campos acima para comparar com as faixas de 2026.</p>
             </div>
           </div>
-          <button type="submit" class="btn btn--primary">Calcular minha renda por pessoa</button>
-        </form>
-        <div id="renda-calc-output" class="renda-calc__result" aria-live="polite">
-          <p>Preencha os dois campos acima para ver a simulação educativa comparada às faixas de 2026.</p>
-        </div>
-      </div>
-    </section>
+        </section>
 
-    <section class="section" id="programas-auxilios">
-      <h2>Programas de Moradia, Mais Futuro e Outros Auxílios</h2>
-      <div class="section-logo-row">
-        <img class="official-logo official-logo--compact" src="assets/img/logos/logo-ba-sec.webp" width="228" height="62" loading="lazy" decoding="async" alt="Logo oficial da Secretaria da Educação do Estado da Bahia (SEC), responsável pelo Programa Mais Futuro">
-        <img class="official-logo official-logo--compact" src="assets/img/logos/logo-uneb.webp" width="192" height="104" loading="lazy" decoding="async" alt="Logo oficial da Universidade do Estado da Bahia (UNEB), responsável pela PRAES">
-      </div>
-      <!-- @data:assistencia-programas:start -->
+        <section class="section" id="programas-auxilios" aria-labelledby="titulo-programas">
+          <h2 id="titulo-programas">Programas de moradia, bolsas e auxílios</h2>
+          <!-- @data:assistencia-programas:start -->
 <div class="callout">
-  <p class="callout__title">Transparência antes de solicitar (Campus II — Alagoinhas)</p>
+  <p class="callout__title">Antes de solicitar</p>
   <ul>
     <li>O Campus II (Alagoinhas) NÃO possui Restaurante Universitário (RU) físico em operação (os RUs existentes da UNEB ficam apenas em Salvador) e não paga auxílio-alimentação nem auxílio-transporte mensal universal para quem mora fora das Casas de Estudantes.</li>
     <li>A antiga Bolsa Auxílio-Residência (BAR) foi extinta: hoje existe a Bolsa Auxílio Complementar (R$ 700,00/mês), paga exclusivamente a quem já mora nas Casas de Estudantes.</li>
     <li>O sistema oficial de inscrição de bolsas da PRAES chama-se Sistema de Inscrição de Bolsa-Auxílio — SISBA (www.sisba.uneb.br).</li>
   </ul>
 </div>
-<div class="grid-2">
-  <article class="card" id="casa-estudantes">
+<ul class="topic-list">
+  <li id="casa-estudantes">
     <h3>Casa de Estudantes (Residência Universitária — Campus II)</h3>
-    <p class="card__meta">PRAES / Núcleo Local Alagoinhas (corecampus2@uneb.br)</p>
-    <p><strong>Benefício / valor:</strong> Vaga em dormitório estudantil + cestas básicas (Alimenta UNEB)</p>
-    <p><strong>Critério de renda:</strong> Renda familiar bruta por pessoa de até 1,5 Salário Mínimo (até R$ 2.431,50/pessoa em 2026)</p>
+    <p class="meta">PRAES / Núcleo Local Alagoinhas (corecampus2@uneb.br)</p>
+    <p><strong>Valor:</strong> Vaga em dormitório estudantil + cestas básicas (Alimenta UNEB)<br><strong>Renda:</strong> Renda familiar bruta por pessoa de até 1,5 Salário Mínimo (até R$ 2.431,50/pessoa em 2026)</p>
     <details class="accordion">
-      <summary>Requisitos e como solicitar</summary>
+      <summary>Quem pode pedir e como</summary>
       <div class="accordion__body">
-        <p><strong>Critérios:</strong> 1ª graduação presencial, sem familiares de 1º grau em Alagoinhas, prioridade para menor renda e residência a mais de 100 km ou zona rural sem transporte coletivo. Veda permanência com criança na Casa.</p>
-        <p><strong>Como solicitar:</strong> Acompanhar edital semestral (ex.: Edital nº 080/2026) no Portal de Editais / SISBA; vagas dependem de vacância real.</p>
+        <p>1ª graduação presencial, sem familiares de 1º grau em Alagoinhas, prioridade para menor renda e residência a mais de 100 km ou zona rural sem transporte coletivo. Veda permanência com criança na Casa.</p>
+        <p>Acompanhar edital semestral (ex.: Edital nº 080/2026) no Portal de Editais / SISBA; vagas dependem de vacância real.</p>
       </div>
     </details>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://praes.uneb.br/casas-de-estudantes/" target="_blank" rel="noopener noreferrer">Ver Casas de Estudantes (PRAES) <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-  <article class="card" id="bolsa-complementar">
+    <a class="more-link" href="https://praes.uneb.br/casas-de-estudantes/" target="_blank" rel="noopener noreferrer">Ver Casas de Estudantes (PRAES) <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+  <li id="bolsa-complementar">
     <h3>Bolsa Auxílio Complementar (Substituta da antiga BAR)</h3>
-    <p class="card__meta">PRAES / SISBA</p>
-    <p><strong>Benefício / valor:</strong> R$ 700,00/mês (até 12 parcelas/ano)</p>
-    <p><strong>Critério de renda:</strong> Exclusiva para moradores(as) das Casas de Estudantes com Cadastro Único para Programas Sociais do Governo Federal (CadÚnico) atualizado (≤ 2 anos)</p>
+    <p class="meta">PRAES / SISBA</p>
+    <p><strong>Valor:</strong> R$ 700,00/mês (até 12 parcelas/ano)<br><strong>Renda:</strong> Exclusiva para moradores(as) das Casas de Estudantes com Cadastro Único para Programas Sociais do Governo Federal (CadÚnico) atualizado (≤ 2 anos)</p>
     <details class="accordion">
-      <summary>Requisitos e como solicitar</summary>
+      <summary>Quem pode pedir e como</summary>
       <div class="accordion__body">
-        <p><strong>Critérios:</strong> Não pode ter vínculo empregatício, Microempreendedor Individual (MEI) ou estágio remunerado; não acumula com Mais Futuro nem Partiu Estágio.</p>
-        <p><strong>Como solicitar:</strong> Inscrição pelo sistema SISBA (sisba.uneb.br) durante edital aberto (ex.: Editais nº 041 e 086/2026).</p>
+        <p>Não pode ter vínculo empregatício, Microempreendedor Individual (MEI) ou estágio remunerado; não acumula com Mais Futuro nem Partiu Estágio.</p>
+        <p>Inscrição pelo sistema SISBA (sisba.uneb.br) durante edital aberto (ex.: Editais nº 041 e 086/2026).</p>
       </div>
     </details>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://www.sisba.uneb.br/login/index" target="_blank" rel="noopener noreferrer">Acessar SISBA (PRAES) <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-  <article class="card" id="mais-futuro-basico">
+    <a class="more-link" href="https://www.sisba.uneb.br/login/index" target="_blank" rel="noopener noreferrer">Acessar SISBA (PRAES) <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+  <li id="mais-futuro-basico">
     <h3>Programa Mais Futuro — Perfil Básico (Até 100 km)</h3>
-    <p class="card__meta">Secretaria da Educação da Bahia (SEC) + UNEB</p>
-    <p><strong>Benefício / valor:</strong> R$ 400,00/mês (8 meses no ano civil)</p>
-    <p><strong>Critério de renda:</strong> Renda por pessoa ≤ 1/2 Salário Mínimo (R$ 810,50) E renda familiar total ≤ 3 Salários Mínimos (R$ 4.863,00) + CadÚnico ≤ 2 anos</p>
+    <p class="meta">Secretaria da Educação da Bahia (SEC) + UNEB</p>
+    <p><strong>Valor:</strong> R$ 400,00/mês (8 meses no ano civil)<br><strong>Renda:</strong> Renda por pessoa ≤ 1/2 Salário Mínimo (R$ 810,50) E renda familiar total ≤ 3 Salários Mínimos (R$ 4.863,00) + CadÚnico ≤ 2 anos</p>
     <details class="accordion">
-      <summary>Requisitos e como solicitar</summary>
+      <summary>Quem pode pedir e como</summary>
       <div class="accordion__body">
-        <p><strong>Critérios:</strong> 1ª graduação presencial, município de origem no CadÚnico a até 100 km de Alagoinhas, sem vínculo empregatício e sem ultrapassar 4 reprovações ou 4 trancamentos.</p>
-        <p><strong>Como solicitar:</strong> Quando abrir edital estadual (ex.: Edital SEC nº 15/2026), inscrever-se em maisfuturo2.educacao.ba.gov.br/acessoestudante.</p>
+        <p>1ª graduação presencial, município de origem no CadÚnico a até 100 km de Alagoinhas, sem vínculo empregatício e sem ultrapassar 4 reprovações ou 4 trancamentos.</p>
+        <p>Quando abrir edital estadual (ex.: Edital SEC nº 15/2026), inscrever-se em maisfuturo2.educacao.ba.gov.br/acessoestudante.</p>
       </div>
     </details>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://maisfuturo2.educacao.ba.gov.br/acessoestudante" target="_blank" rel="noopener noreferrer">Acessar Mais Futuro 2.0 <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-  <article class="card" id="mais-futuro-moradia">
+    <a class="more-link" href="https://maisfuturo2.educacao.ba.gov.br/acessoestudante" target="_blank" rel="noopener noreferrer">Acessar Mais Futuro 2.0 <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+  <li id="mais-futuro-moradia">
     <h3>Programa Mais Futuro — Perfil Moradia (Acima de 100 km)</h3>
-    <p class="card__meta">Secretaria da Educação da Bahia (SEC) + UNEB</p>
-    <p><strong>Benefício / valor:</strong> R$ 800,00/mês (12 meses no ano civil; sem parcela extra de 'Auxílio Mudança')</p>
-    <p><strong>Critério de renda:</strong> Renda por pessoa ≤ 1/2 Salário Mínimo (R$ 810,50) E renda familiar total ≤ 3 Salários Mínimos (R$ 4.863,00) + CadÚnico ≤ 2 anos</p>
+    <p class="meta">Secretaria da Educação da Bahia (SEC) + UNEB</p>
+    <p><strong>Valor:</strong> R$ 800,00/mês (12 meses no ano civil; sem parcela extra de 'Auxílio Mudança')<br><strong>Renda:</strong> Renda por pessoa ≤ 1/2 Salário Mínimo (R$ 810,50) E renda familiar total ≤ 3 Salários Mínimos (R$ 4.863,00) + CadÚnico ≤ 2 anos</p>
     <details class="accordion">
-      <summary>Requisitos e como solicitar</summary>
+      <summary>Quem pode pedir e como</summary>
       <div class="accordion__body">
-        <p><strong>Critérios:</strong> Residir originalmente a mais de 100 km do Campus II com mudança para Alagoinhas (quem ainda vai mudar usa o Anexo III e tem até 30 dias após o 1º pagamento para atualizar o endereço). Atenção: a conta bancária cadastrada no Mais Futuro não pode ser usada para receber bolsas da PRAES.</p>
-        <p><strong>Como solicitar:</strong> Inscrição pelo Mais Futuro 2.0 dentro do edital vigente; sacar parcelas em até 90 dias para evitar devolução ao fundo.</p>
+        <p>Residir originalmente a mais de 100 km do Campus II com mudança para Alagoinhas (quem ainda vai mudar usa o Anexo III e tem até 30 dias após o 1º pagamento para atualizar o endereço). Atenção: a conta bancária cadastrada no Mais Futuro não pode ser usada para receber bolsas da PRAES.</p>
+        <p>Inscrição pelo Mais Futuro 2.0 dentro do edital vigente; sacar parcelas em até 90 dias para evitar devolução ao fundo.</p>
       </div>
     </details>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://www.ba.gov.br/educacao/mais-futuro" target="_blank" rel="noopener noreferrer">Ver Regras do Mais Futuro (SEC) <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-  <article class="card" id="auxilio-parental">
+    <a class="more-link" href="https://www.ba.gov.br/educacao/mais-futuro" target="_blank" rel="noopener noreferrer">Ver Regras do Mais Futuro (SEC) <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+  <li id="auxilio-parental">
     <h3>Auxílio Parental (Mães e Pais Estudantes)</h3>
-    <p class="card__meta">PRAES / SISBA</p>
-    <p><strong>Benefício / valor:</strong> R$ 400,00/mês (conforme edital semestral; ex.: 5 parcelas em 2026.1)</p>
-    <p><strong>Critério de renda:</strong> Renda por pessoa ≤ 1/2 Salário Mínimo (R$ 810,50) + CadÚnico atualizado</p>
+    <p class="meta">PRAES / SISBA</p>
+    <p><strong>Valor:</strong> R$ 400,00/mês (conforme edital semestral; ex.: 5 parcelas em 2026.1)<br><strong>Renda:</strong> Renda por pessoa ≤ 1/2 Salário Mínimo (R$ 810,50) + CadÚnico atualizado</p>
     <details class="accordion">
-      <summary>Requisitos e como solicitar</summary>
+      <summary>Quem pode pedir e como</summary>
       <div class="accordion__body">
-        <p><strong>Critérios:</strong> Responsável legal por criança de até 11 anos, 11 meses e 29 dias; matrícula em pelo menos 3 componentes; calouros recebem +20 pontos. Pode acumular com Mais Futuro e bolsas acadêmicas.</p>
-        <p><strong>Como solicitar:</strong> Emitir comprovante vacinal no Meu SUS Digital e inscrever-se pelo SISBA durante o edital (ex.: Edital nº 027/2026).</p>
+        <p>Responsável legal por criança de até 11 anos, 11 meses e 29 dias; matrícula em pelo menos 3 componentes; calouros recebem +20 pontos. Pode acumular com Mais Futuro e bolsas acadêmicas.</p>
+        <p>Emitir comprovante vacinal no Meu SUS Digital e inscrever-se pelo SISBA durante o edital (ex.: Edital nº 027/2026).</p>
       </div>
     </details>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://praes.uneb.br/auxilio-parental/" target="_blank" rel="noopener noreferrer">Ver Auxílio Parental (PRAES) <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-  <article class="card" id="afirmativa-proaf">
+    <a class="more-link" href="https://praes.uneb.br/auxilio-parental/" target="_blank" rel="noopener noreferrer">Ver Auxílio Parental (PRAES) <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+  <li id="afirmativa-proaf">
     <h3>Programa AFIRMATIVA (Cotas e Permanência Qualificada)</h3>
-    <p class="card__meta">PROAF (Pró-Reitoria de Ações Afirmativas)</p>
-    <p><strong>Benefício / valor:</strong> R$ 700,00/mês (12 meses · 20h semanais)</p>
-    <p><strong>Critério de renda:</strong> Exclusivo para ingressantes por reserva de vagas ou sobrevagas de cotas, desde o 1º semestre</p>
+    <p class="meta">PROAF (Pró-Reitoria de Ações Afirmativas)</p>
+    <p><strong>Valor:</strong> R$ 700,00/mês (12 meses · 20h semanais)<br><strong>Renda:</strong> Exclusivo para ingressantes por reserva de vagas ou sobrevagas de cotas, desde o 1º semestre</p>
     <details class="accordion">
-      <summary>Requisitos e como solicitar</summary>
+      <summary>Quem pode pedir e como</summary>
       <div class="accordion__body">
-        <p><strong>Critérios:</strong> 300 bolsas na UNEB (Edital nº 012/2026). Vincula o cotista a projeto de pesquisa, extensão ou inovação e PODE acumular com Mais Futuro e Bolsa Auxílio PRAES.</p>
-        <p><strong>Como solicitar:</strong> Acompanhar editais da PROAF em editais.uneb.br e inscrever-se via sistema Afirmativa.</p>
+        <p>300 bolsas na UNEB (Edital nº 012/2026). Vincula o cotista a projeto de pesquisa, extensão ou inovação e PODE acumular com Mais Futuro e Bolsa Auxílio PRAES.</p>
+        <p>Acompanhar editais da PROAF em editais.uneb.br e inscrever-se via sistema Afirmativa.</p>
       </div>
     </details>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://www.afirma.uneb.br/" target="_blank" rel="noopener noreferrer">Acessar Programa AFIRMATIVA <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-  <article class="card" id="emergencial-viagens">
+    <a class="more-link" href="https://www.afirma.uneb.br/" target="_blank" rel="noopener noreferrer">Acessar Programa AFIRMATIVA <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+  <li id="emergencial-viagens">
     <h3>Auxílio Emergencial e Apoio a Viagens e Eventos</h3>
-    <p class="card__meta">PRAES / Sistema Eletrônico de Informações (SEI Bahia) / BA.GOV.BR</p>
-    <p><strong>Benefício / valor:</strong> Conforme análise socioeconômica e orçamento do pedido</p>
-    <p><strong>Critério de renda:</strong> Situação imprevista de vulnerabilidade súbita ou apresentação de trabalho científico</p>
+    <p class="meta">PRAES / Sistema Eletrônico de Informações (SEI Bahia) / BA.GOV.BR</p>
+    <p><strong>Valor:</strong> Conforme análise socioeconômica e orçamento do pedido<br><strong>Renda:</strong> Situação imprevista de vulnerabilidade súbita ou apresentação de trabalho científico</p>
     <details class="accordion">
-      <summary>Requisitos e como solicitar</summary>
+      <summary>Quem pode pedir e como</summary>
       <div class="accordion__body">
-        <p><strong>Critérios:</strong> Fluxo contínuo via SEI Bahia (usuário externo) e Portal BA.GOV.BR.</p>
-        <p><strong>Como solicitar:</strong> Habilitar usuário externo no SEI Bahia e protocolar pedido instruído conforme o portal oficial.</p>
+        <p>Fluxo contínuo via SEI Bahia (usuário externo) e Portal BA.GOV.BR.</p>
+        <p>Habilitar usuário externo no SEI Bahia e protocolar pedido instruído conforme o portal oficial.</p>
       </div>
     </details>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://www.ba.gov.br/servico/uneb/solicitar-auxilio-emergencial-uneb" target="_blank" rel="noopener noreferrer">Solicitar Auxílio Emergencial <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-  <article class="card" id="bolsas-academicas-estagio">
+    <a class="more-link" href="https://www.ba.gov.br/servico/uneb/solicitar-auxilio-emergencial-uneb" target="_blank" rel="noopener noreferrer">Solicitar Auxílio Emergencial <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+  <li id="bolsas-academicas-estagio">
     <h3>Monitoria de Ensino, Programa Institucional de Bolsas de Iniciação à Docência (PIBID), Monitor NAI (Programa Institucional da Secretaria de Acessibilidade e Inclusão — PROSAIN) e Partiu Estágio</h3>
-    <p class="card__meta">Pró-Reitoria de Ensino de Graduação (PROGRAD) / Secretaria de Acessibilidade e Inclusão (SAIN) / Secretaria da Administração do Estado da Bahia (SAEB)</p>
-    <p><strong>Benefício / valor:</strong> Monitoria, PIBID e Monitor do Núcleo de Acessibilidade e Inclusão (NAI): R$ 700,00/mês · Partiu Estágio: R$ 607,00 + auxílio-transporte</p>
-    <p><strong>Critério de renda:</strong> Mérito acadêmico / atuação em escola, departamento ou órgão estadual</p>
+    <p class="meta">Pró-Reitoria de Ensino de Graduação (PROGRAD) / Secretaria de Acessibilidade e Inclusão (SAIN) / Secretaria da Administração do Estado da Bahia (SAEB)</p>
+    <p><strong>Valor:</strong> Monitoria, PIBID e Monitor do Núcleo de Acessibilidade e Inclusão (NAI): R$ 700,00/mês · Partiu Estágio: R$ 607,00 + auxílio-transporte<br><strong>Renda:</strong> Mérito acadêmico / atuação em escola, departamento ou órgão estadual</p>
     <details class="accordion">
-      <summary>Requisitos e como solicitar</summary>
+      <summary>Quem pode pedir e como</summary>
       <div class="accordion__body">
-        <p><strong>Critérios:</strong> Monitoria exige já ter cursado a disciplina (≥ 7,0). PIBID atua em Biologia (Departamento de Ciências Exatas e da Terra II — DCET II), Ed. Física (Departamento de Educação II — DEDC II) e Letras Português (Departamento de Linguística, Literatura e Artes II — DLLARTES II). Partiu Estágio exige ≥ 50% do curso concluído e NÃO acumula com Mais Futuro.</p>
-        <p><strong>Como solicitar:</strong> Monitorar editais do departamento, PROGRAD, SAIN (Edital 015/2026) e SAEB Bahia.</p>
+        <p>Monitoria exige já ter cursado a disciplina (≥ 7,0). PIBID atua em Biologia (Departamento de Ciências Exatas e da Terra II — DCET II), Ed. Física (Departamento de Educação II — DEDC II) e Letras Português (Departamento de Linguística, Literatura e Artes II — DLLARTES II). Partiu Estágio exige ≥ 50% do curso concluído e NÃO acumula com Mais Futuro.</p>
+        <p>Monitorar editais do departamento, PROGRAD, SAIN (Edital 015/2026) e SAEB Bahia.</p>
       </div>
     </details>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://editais.uneb.br/" target="_blank" rel="noopener noreferrer">Consultar Editais UNEB <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-</div>
-<section class="section" id="matriz-acumulo">
-  <h2>O que pode acumular com o quê?</h2>
+    <a class="more-link" href="https://editais.uneb.br/" target="_blank" rel="noopener noreferrer">Consultar Editais UNEB <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+</ul>
+<section class="section" id="matriz-acumulo" aria-labelledby="titulo-matriz">
+  <h2 id="titulo-matriz">O que pode acumular com o quê</h2>
   <div class="table-wrap">
     <table>
-      <thead>
-        <tr>
-          <th scope="col">Auxílio / Bolsa Principal</th>
-          <th scope="col">Outro Auxílio ou Bolsa</th>
-          <th scope="col">Situação</th>
-        </tr>
-      </thead>
+      <thead><tr><th scope="col">Auxílio ou bolsa</th><th scope="col">Outro auxílio ou bolsa</th><th scope="col">Situação</th></tr></thead>
       <tbody>
-      <tr>
-        <td>Mais Futuro (R$ 400 ou R$ 800)</td>
-        <td>Auxílio Parental (R$ 400)</td>
-        <td><strong>Pode acumular</strong></td>
-      </tr>
-      <tr>
-        <td>Mais Futuro (R$ 400 ou R$ 800)</td>
-        <td>Programa AFIRMATIVA / PROAF (R$ 700)</td>
-        <td><strong>Pode acumular</strong></td>
-      </tr>
-      <tr>
-        <td>Mais Futuro (R$ 400 ou R$ 800)</td>
-        <td>Iniciação Científica (IC), Extensão (Programa de Iniciação à Extensão Universitária — PROIEX), Monitoria ou PIBID</td>
-        <td><strong>Pode acumular</strong></td>
-      </tr>
-      <tr>
-        <td>Mais Futuro (R$ 400 ou R$ 800)</td>
-        <td>Bolsa Auxílio Complementar (PRAES) ou Partiu Estágio</td>
-        <td><strong>Não pode acumular</strong></td>
-      </tr>
-      <tr>
-        <td>Bolsa Auxílio Complementar (R$ 700)</td>
-        <td>Programa AFIRMATIVA (R$ 700)</td>
-        <td><strong>Pode acumular</strong></td>
-      </tr>
+      <tr><td>Mais Futuro (R$ 400 ou R$ 800)</td><td>Auxílio Parental (R$ 400)</td><td><strong>Pode acumular</strong></td></tr>
+      <tr><td>Mais Futuro (R$ 400 ou R$ 800)</td><td>Programa AFIRMATIVA / PROAF (R$ 700)</td><td><strong>Pode acumular</strong></td></tr>
+      <tr><td>Mais Futuro (R$ 400 ou R$ 800)</td><td>Iniciação Científica (IC), Extensão (Programa de Iniciação à Extensão Universitária — PROIEX), Monitoria ou PIBID</td><td><strong>Pode acumular</strong></td></tr>
+      <tr><td>Mais Futuro (R$ 400 ou R$ 800)</td><td>Bolsa Auxílio Complementar (PRAES) ou Partiu Estágio</td><td><strong>Não pode acumular</strong></td></tr>
+      <tr><td>Bolsa Auxílio Complementar (R$ 700)</td><td>Programa AFIRMATIVA (R$ 700)</td><td><strong>Pode acumular</strong></td></tr>
       </tbody>
     </table>
   </div>
 </section>
 <!-- @data:assistencia-programas:end -->
+        </section>
 
-      <div class="grid-2">
-        <article class="official-access-card">
-          <span class="official-access-card__eyebrow">CadÚnico e Saúde</span>
-          <h3>Documentos mais pedidos nos editais</h3>
-          <p>Mantenha seu <strong>Cadastro Único (CadÚnico)</strong> atualizado no Centro de Referência de Assistência Social (<strong>CRAS</strong>) da sua cidade (validade máxima de 2 anos). Para Auxílio Parental, emita vacinas no Meu SUS Digital.</p>
-          <div class="card__actions">
-            <a class="btn btn--outline" href="https://cadunico.dataprev.gov.br/#/home" target="_blank" rel="noopener noreferrer">Consultar CadÚnico <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-            <a class="btn btn--outline" href="https://meususdigital.saude.gov.br/" target="_blank" rel="noopener noreferrer">Meu SUS Digital <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-          </div>
-        </article>
-        <article class="official-access-card">
-          <span class="official-access-card__eyebrow">Editais e PRAES</span>
-          <h3>Onde acompanhar resultados e novas chamadas</h3>
-          <p>Sempre confira os editais abertos antes de reunir e enviar documentos.</p>
-          <div class="card__actions">
-            <a class="btn btn--primary" href="https://praes.uneb.br/" target="_blank" rel="noopener noreferrer">Portal da PRAES <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-            <a class="btn btn--outline" href="https://editais.uneb.br/" target="_blank" rel="noopener noreferrer">Editais UNEB <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-          </div>
-        </article>
-      </div>
-    </section>
+        <section class="section" id="documentos-editais" aria-labelledby="titulo-docs">
+          <h2 id="titulo-docs">Documentos e portais de referência</h2>
+          <ul>
+            <li><strong>Cadastro Único (<abbr title="Cadastro Único para Programas Sociais do Governo Federal">CadÚnico</abbr>):</strong> mantenha atualizado no Centro de Referência de Assistência Social (<abbr title="Centro de Referência de Assistência Social">CRAS</abbr>) a cada 2 anos. <a href="https://cadunico.dataprev.gov.br/#/home" target="_blank" rel="noopener noreferrer">Consultar situação no CadÚnico <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a></li>
+            <li><strong>Comprovante vacinal (Auxílio Parental):</strong> emita pelo aplicativo ou site oficial. <a href="https://meususdigital.saude.gov.br/" target="_blank" rel="noopener noreferrer">Acessar Meu SUS Digital <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a></li>
+            <li><strong>Normas e núcleos da PRAES:</strong> <a href="https://praes.uneb.br/" target="_blank" rel="noopener noreferrer">Ler mais no portal da PRAES <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a></li>
+          </ul>
+        </section>
 
-    <aside class="next-steps" aria-labelledby="prox-passo-ass">
-      <h2 id="prox-passo-ass">Qual é o próximo passo?</h2>
-      <p>Conheça agora os 6 programas de Pós-Graduação sediados no Campus II ou acesse a Central de Portais e Glossário.</p>
-      <div class="next-steps__actions">
-        <a class="btn btn--primary" href="pos-graduacao.html">Ver Pós-Graduação no Campus II</a>
-        <a class="btn btn--outline" href="portais-e-contatos.html">Central de Portais e Siglas</a>
-      </div>
-    </aside>
+        <div class="next-step">
+          <p>Próximo passo</p>
+          <a href="beneficios.html">Benefícios do vínculo: programas e descontos para estudantes</a>
+        </div>
+      </article>
+
+      <aside class="page-aside">
+        <nav class="toc" aria-label="Nesta página">
+          <h2>Nesta página</h2>
+          <ul>
+            <li><a href="#como-calcular-renda">Renda por pessoa</a></li>
+            <li><a href="#programas-auxilios">Moradia e auxílios</a></li>
+            <li><a href="#matriz-acumulo">O que pode acumular</a></li>
+            <li><a href="#documentos-editais">Documentos e portais</a></li>
+          </ul>
+        </nav>
+      </aside>
+    </div>
   </main>
 
   <!-- @partial:footer:start -->
 <footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
+      <img class="brand-logo" src="assets/img/logos/logo-uneb.webp" width="192" height="104" loading="lazy" decoding="async" alt="Logo oficial da Universidade do Estado da Bahia (UNEB)">
       <div>
-        <img class="brand-logo" src="assets/img/logos/logo-uneb.webp" width="192" height="104" loading="lazy" decoding="async" alt="Logo oficial da Universidade do Estado da Bahia (UNEB)">
-        <h2>Guia do Calouro UNEB</h2>
-        <p>Guia independente feito para orientar ingressantes da Universidade do Estado da Bahia no Campus II (Alagoinhas), em linguagem simples e acessível.</p>
-        <p><strong>Endereço do Campus II:</strong><br>Av. Governador Landulfo Alves / Rodovia BR-110, Km 03 (Km 342), Bairro Riacho do Mel — Alagoinhas/BA.</p>
+        <h2>Guia do Calouro — UNEB Campus II</h2>
+        <p>Guia independente, em linguagem simples, para quem entra na Universidade do Estado da Bahia (UNEB) em Alagoinhas.</p>
       </div>
-
       <div>
-        <h2>Seções do Guia</h2>
-        <ul class="footer-list">
-          <li><a href="index.html">Início e Primeiros 5 Passos</a></li>
-          <li><a href="campus-ii.html">Campus II, Departamentos e Biblioteca</a></li>
-          <li><a href="vida-academica.html">Vida Acadêmica, Sagres e Grade</a></li>
-          <li><a href="aulas-online.html">Aulas Online (UNEAD, AVA e Teams)</a></li>
-          <li><a href="nupe.html">NUPE (Pesquisa e Extensão)</a></li>
-        </ul>
-      </div>
-
-      <div>
-        <h2>Direitos e Apoio</h2>
-        <ul class="footer-list">
-          <li><a href="nais-inclusao.html">NAIs, SAIN e Apoio Psicossocial</a></li>
-          <li><a href="beneficios.html">Benefícios Estudantis e Acesso UNEB</a></li>
-          <li><a href="assistencia-estudantil.html">Moradia, Mais Futuro e Auxílios</a></li>
-          <li><a href="pos-graduacao.html">Pós-Graduação no Campus II</a></li>
-          <li><a href="portais-e-contatos.html">Central de Portais e Glossário</a></li>
-        </ul>
+        <h2>Endereço do Campus II</h2>
+        <p>Av. Governador Landulfo Alves / Rodovia BR-110, Km 03 (Km 342), Bairro Riacho do Mel — Alagoinhas/BA.</p>
       </div>
     </div>
-
     <div class="footer-meta">
       <p>
-        <strong>Aviso de transparência:</strong> Este projeto é um guia informativo independente e não substitui editais, portarias ou atos oficiais da UNEB.
-        Valores e prazos podem mudar conforme o edital vigente. <strong>Última verificação:</strong> Semestre 2026.2 / 2027.1 (Dezembro/2026).
-        <a href="https://github.com/Gabrieljacob512/guia-calouro/issues" target="_blank" rel="noopener noreferrer">Informar correção ou atualização no GitHub</a> ·
-        <a href="https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/vlibras" target="_blank" rel="noopener noreferrer">Acessibilidade em Libras (extensão VLibras)</a>
+        Este guia não substitui editais, portarias ou atos oficiais da UNEB. Valores e prazos podem mudar.
+        Última verificação: dezembro de 2026.
+        <a href="https://github.com/Gabrieljacob512/guia-calouro/issues" target="_blank" rel="noopener noreferrer">Informar correção no GitHub</a> ·
+        <a href="https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/vlibras" target="_blank" rel="noopener noreferrer">Acessibilidade em Libras (VLibras)</a>
       </p>
     </div>
   </div>
 </footer>
 <!-- @partial:footer:end -->
 
-  <script defer src="assets/js/transitions.js"></script>
   <script defer src="assets/js/navigation.js"></script>
   <script defer src="assets/js/renda-helper.js"></script>
 </body>

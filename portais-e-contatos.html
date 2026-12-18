@@ -6,7 +6,6 @@
   <title>Central de Portais Oficiais e Glossário de Siglas — Guia do Calouro UNEB</title>
   <meta name="description" content="Todos os links diretos verificados da UNEB Campus II (Sagres, UNEAD, NUPE, NAIs, PRAES, SISBA, Mais Futuro, SSPPG) e dicionário completo de siglas em linguagem simples.">
   <link rel="icon" type="image/webp" href="assets/img/favicon.webp">
-  <script>try{var d=sessionStorage.getItem('guia-nav-dir');if(d==='forward'||d==='backward'){document.documentElement.dataset.pageEnter=d;sessionStorage.removeItem('guia-nav-dir');}}catch(e){}</script>
   <link rel="stylesheet" href="assets/css/tokens.css">
   <link rel="stylesheet" href="assets/css/base.css">
   <link rel="stylesheet" href="assets/css/layout.css">
@@ -18,6 +17,13 @@
 <div class="skip-links">
   <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo principal</a>
   <a class="skip-link" href="#menu-principal">Ir para o menu</a>
+</div>
+
+<div class="gov-bar">
+  <div class="container">
+    <span>Universidade do Estado da Bahia — Campus II, Alagoinhas</span>
+    <a href="https://portal.uneb.br/" target="_blank" rel="noopener noreferrer">Portal oficial da UNEB</a>
+  </div>
 </div>
 
 <header class="site-header">
@@ -32,8 +38,8 @@
         alt="Logo oficial da Universidade do Estado da Bahia (UNEB)"
       >
       <span class="site-brand__text">
-        <span class="site-brand__title">Guia do Calouro — UNEB Campus II</span>
-        <span class="site-brand__sub">Alagoinhas · DCET II · DEDC II · DLLARTES II</span>
+        <span class="site-brand__title">Guia do Calouro</span>
+        <span class="site-brand__sub">DCET II · DEDC II · DLLARTES II</span>
       </span>
     </a>
     <button
@@ -51,682 +57,423 @@
       <span>Menu</span>
     </button>
   </div>
+</header>
 
-  <nav class="primary-nav container" id="menu-principal" aria-label="Navegação principal">
+<nav class="primary-nav" id="menu-principal" aria-label="Navegação principal">
+  <div class="container">
     <ul class="primary-nav__list" id="menu-principal-lista">
       <li><a class="primary-nav__link" href="index.html">Início</a></li>
-      <li><a class="primary-nav__link" href="campus-ii.html">Campus II</a></li>
-      <li><a class="primary-nav__link" href="vida-academica.html">Vida Acadêmica</a></li>
-      <li><a class="primary-nav__link" href="aulas-online.html">Aulas Online</a></li>
-      <li><a class="primary-nav__link" href="nupe.html" title="Núcleo de Pesquisa e Extensão">NUPE</a></li>
-      <li><a class="primary-nav__link" href="nais-inclusao.html" title="Núcleos de Acessibilidade e Inclusão, Saúde Mental e Ouvidoria">NAIs</a></li>
-      <li><a class="primary-nav__link" href="beneficios.html">Benefícios</a></li>
-      <li><a class="primary-nav__link" href="assistencia-estudantil.html">Assistência</a></li>
-      <li><a class="primary-nav__link" href="pos-graduacao.html">Pós-Graduação</a></li>
-      <li><a class="primary-nav__link" href="portais-e-contatos.html" aria-current="page">Portais</a></li>
+      <li class="primary-nav__group">
+        <button type="button" class="primary-nav__label" aria-expanded="false">Primeiros passos</button>
+        <ul class="primary-nav__sub">
+          <li><a class="primary-nav__link" href="campus-ii.html">Campus II e cursos</a></li>
+          <li><a class="primary-nav__link" href="vida-academica.html">Vida acadêmica</a></li>
+          <li><a class="primary-nav__link" href="aulas-online.html">Aulas online</a></li>
+        </ul>
+      </li>
+      <li class="primary-nav__group">
+        <button type="button" class="primary-nav__label" aria-expanded="false">Apoio ao estudante</button>
+        <ul class="primary-nav__sub">
+          <li><a class="primary-nav__link" href="assistencia-estudantil.html">Assistência estudantil</a></li>
+          <li><a class="primary-nav__link" href="beneficios.html">Benefícios do vínculo</a></li>
+          <li><a class="primary-nav__link" href="nais-inclusao.html">Inclusão e acolhimento</a></li>
+        </ul>
+      </li>
+      <li class="primary-nav__group">
+        <button type="button" class="primary-nav__label" aria-expanded="false">Pesquisa e pós</button>
+        <ul class="primary-nav__sub">
+          <li><a class="primary-nav__link" href="nupe.html">Pesquisa e extensão (NUPE)</a></li>
+          <li><a class="primary-nav__link" href="pos-graduacao.html">Pós-graduação</a></li>
+        </ul>
+      </li>
+      <li><a class="primary-nav__link" href="portais-e-contatos.html" aria-current="page">Portais e contatos</a></li>
     </ul>
-  </nav>
-</header>
+  </div>
+</nav>
 <!-- @partial:header:end -->
 
-  <nav class="breadcrumb container" aria-label="Caminho da página">
+  <nav class="breadcrumb container" aria-label="Você está aqui">
     <ol>
       <li><a href="index.html">Início</a></li>
-      <li aria-current="page">Central de Portais e Glossário</li>
+      <li aria-current="page">Portais e contatos</li>
     </ol>
   </nav>
 
   <main id="conteudo-principal" class="main-content container">
-    <section class="section">
-      <h1>Central de Portais Oficiais e Glossário de Siglas</h1>
-      <p class="section__lead">
-        Acesse diretamente os sistemas verificados da UNEB e consulte o significado de todas as siglas universitárias em linguagem simples.
-      </p>
+    <header class="page-head">
+      <h1>Portais oficiais e glossário de siglas</h1>
+      <p class="page-head__lead">Todos os sistemas verificados da Universidade do Estado da Bahia (UNEB) no Campus II e o significado das siglas usadas na universidade.</p>
+    </header>
 
-      <nav class="toc-box" aria-label="Nesta página">
-        <strong>Nesta página:</strong>
-        <ul class="toc-box__list">
-          <li><a href="#diretorio-portais">Diretório de Portais Oficiais</a></li>
-          <li><a href="#glossario">Glossário Completo de Siglas</a></li>
-        </ul>
-      </nav>
-    </section>
-
-    <section class="section" id="diretorio-portais">
-      <h2>Diretório Filtrável de Portais Oficiais</h2>
-      <div data-filter-group="portais">
-        <div class="search-box">
-          <label for="portais-search"><strong>Filtrar portais por nome ou palavra-chave</strong></label>
-          <div class="search-box__row">
-            <input id="portais-search" type="search" class="form-input" data-filter-search="portais" placeholder="Ex.: Sagres, SISBA, Pergamum, VPN, PPGMSB...">
+    <div class="page-layout">
+      <article>
+        <section class="section" id="diretorio-portais" aria-labelledby="titulo-portais">
+          <h2 id="titulo-portais">Diretório de portais oficiais</h2>
+          <div data-filter-group="portais">
+            <div class="search-box">
+              <label for="portais-search"><strong>Filtrar portais por nome ou palavra-chave</strong></label>
+              <input id="portais-search" type="search" class="form-input" data-filter-search="portais" placeholder="Ex.: Sagres, SISBA, Pergamum">
+            </div>
+            <div class="filter-bar" role="group" aria-label="Filtrar portais por área">
+              <button type="button" class="filter-chip" data-filter-dim="cat" data-filter-val="all" aria-pressed="true">Todos</button>
+              <button type="button" class="filter-chip" data-filter-dim="cat" data-filter-val="identidade-ti" aria-pressed="false">Acesso e TI</button>
+              <button type="button" class="filter-chip" data-filter-dim="cat" data-filter-val="vida-academica" aria-pressed="false">Vida Acadêmica</button>
+              <button type="button" class="filter-chip" data-filter-dim="cat" data-filter-val="aulas-online" aria-pressed="false">Aulas Online</button>
+              <button type="button" class="filter-chip" data-filter-dim="cat" data-filter-val="campus-biblioteca" aria-pressed="false">Campus II e Biblioteca</button>
+              <button type="button" class="filter-chip" data-filter-dim="cat" data-filter-val="nupe-extensao" aria-pressed="false">NUPE</button>
+              <button type="button" class="filter-chip" data-filter-dim="cat" data-filter-val="nais-apoio" aria-pressed="false">NAIs e Apoio</button>
+              <button type="button" class="filter-chip" data-filter-dim="cat" data-filter-val="pos-graduacao" aria-pressed="false">Pós-Graduação</button>
+              <button type="button" class="filter-chip" data-filter-dim="cat" data-filter-val="assistencia-beneficios" aria-pressed="false">Assistência e Editais</button>
+            </div>
           </div>
-        </div>
-        <div class="filter-bar" role="group" aria-label="Filtrar portais por área">
-          <button type="button" class="filter-chip" data-filter-dim="cat" data-filter-val="all" aria-pressed="true">Todos</button>
-          <button type="button" class="filter-chip" data-filter-dim="cat" data-filter-val="identidade-ti" aria-pressed="false">Acesso e TI</button>
-          <button type="button" class="filter-chip" data-filter-dim="cat" data-filter-val="vida-academica" aria-pressed="false">Vida Acadêmica</button>
-          <button type="button" class="filter-chip" data-filter-dim="cat" data-filter-val="aulas-online" aria-pressed="false">Aulas Online</button>
-          <button type="button" class="filter-chip" data-filter-dim="cat" data-filter-val="campus-biblioteca" aria-pressed="false">Campus II e Biblioteca</button>
-          <button type="button" class="filter-chip" data-filter-dim="cat" data-filter-val="nupe-extensao" aria-pressed="false">NUPE</button>
-          <button type="button" class="filter-chip" data-filter-dim="cat" data-filter-val="nais-apoio" aria-pressed="false">NAIs e Apoio</button>
-          <button type="button" class="filter-chip" data-filter-dim="cat" data-filter-val="pos-graduacao" aria-pressed="false">Pós-Graduação</button>
-          <button type="button" class="filter-chip" data-filter-dim="cat" data-filter-val="assistencia-beneficios" aria-pressed="false">Assistência e Editais</button>
-        </div>
-      </div>
 
-      <p class="card__meta" data-filter-status="portais" aria-live="polite"></p>
-      <div data-filter-target="portais">
-        <!-- @data:portais-lista:start -->
-<div class="grid-2">
-  <article class="official-access-card" id="portal-sagres" data-filter-item data-cat="vida-academica">
-    <span class="official-access-card__eyebrow">Vida Acadêmica</span>
+          <p class="meta" data-filter-status="portais" aria-live="polite"></p>
+          <div data-filter-target="portais">
+            <!-- @data:portais-lista:start -->
+<ul class="topic-list">
+  <li id="portal-sagres" data-filter-item data-cat="vida-academica">
     <h3>Portal Acadêmico Sagres</h3>
     <p>Notas, faltas, Matrícula WEB semestral, histórico e Comprovante de Matrícula.</p>
-    <p class="card__meta"><strong>Acesso / login:</strong> Matrícula + senha (1º acesso: Aa@1234567)</p>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://www.portalacademico.uneb.br/" target="_blank" rel="noopener noreferrer">Entrar no Sagres <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-  <article class="official-access-card" id="portal-sagres-mobile" data-filter-item data-cat="vida-academica">
-    <span class="official-access-card__eyebrow">Vida Acadêmica</span>
+    <p class="meta">Vida Acadêmica · Login: Matrícula + senha (1º acesso: Aa@1234567)</p>
+    <a class="more-link" href="https://www.portalacademico.uneb.br/" target="_blank" rel="noopener noreferrer">Entrar no Sagres <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+  <li id="portal-sagres-mobile" data-filter-item data-cat="vida-academica">
     <h3>Sagres Mobile (ProxyServer)</h3>
     <p>Versão adaptada para telas de celular.</p>
-    <p class="card__meta"><strong>Acesso / login:</strong> Matrícula + senha Sagres</p>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://portalacademico.uneb.br/ProxyServer" target="_blank" rel="noopener noreferrer">Sagres no Celular <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-  <article class="official-access-card" id="portal-acesso-uneb" data-filter-item data-cat="identidade-ti">
-    <span class="official-access-card__eyebrow">Acesso e TI</span>
+    <p class="meta">Vida Acadêmica · Login: Matrícula + senha Sagres</p>
+    <a class="more-link" href="https://portalacademico.uneb.br/ProxyServer" target="_blank" rel="noopener noreferrer">Sagres no Celular <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+  <li id="portal-acesso-uneb" data-filter-item data-cat="identidade-ti">
     <h3>Acesso UNEB (Trocar / Recuperar Senha)</h3>
     <p>Atualiza e recupera a senha unificada da rede UNEB.</p>
-    <p class="card__meta"><strong>Acesso / login:</strong> [matrícula]@uneb.br</p>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://acesso.uneb.br/" target="_blank" rel="noopener noreferrer">Gerenciar Senha UNEB <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-  <article class="official-access-card" id="portal-portal-365" data-filter-item data-cat="identidade-ti">
-    <span class="official-access-card__eyebrow">Acesso e TI</span>
+    <p class="meta">Acesso e TI · Login: [matrícula]@uneb.br</p>
+    <a class="more-link" href="https://acesso.uneb.br/" target="_blank" rel="noopener noreferrer">Gerenciar Senha UNEB <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+  <li id="portal-portal-365" data-filter-item data-cat="identidade-ti">
     <h3>Portal 365 UNEB (Teams, Office Web e OneDrive)</h3>
     <p>Pacote Office Web, Microsoft Teams e 100 GB no OneDrive (sem caixa UnebMail padrão).</p>
-    <p class="card__meta"><strong>Acesso / login:</strong> [matrícula]@uneb.br + senha Sagres</p>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://portal365.uneb.br/" target="_blank" rel="noopener noreferrer">Abrir Portal 365 <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-  <article class="official-access-card" id="portal-gerinf" data-filter-item data-cat="identidade-ti">
-    <span class="official-access-card__eyebrow">Acesso e TI</span>
+    <p class="meta">Acesso e TI · Login: [matrícula]@uneb.br + senha Sagres</p>
+    <a class="more-link" href="https://portal365.uneb.br/" target="_blank" rel="noopener noreferrer">Abrir Portal 365 <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+  <li id="portal-gerinf" data-filter-item data-cat="identidade-ti">
     <h3>GERINF (Gerência de Informática UNEB)</h3>
     <p>Suporte central de TI da UNEB e manuais de acesso.</p>
-    <p class="card__meta"><strong>Acesso / login:</strong> Público / Service Desk sd@uneb.br</p>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://gerinf.uneb.br/" target="_blank" rel="noopener noreferrer">Portal da GERINF <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-  <article class="official-access-card" id="portal-csuneb-vpn" data-filter-item data-cat="identidade-ti">
-    <span class="official-access-card__eyebrow">Acesso e TI</span>
+    <p class="meta">Acesso e TI · Login: Público / Service Desk sd@uneb.br</p>
+    <a class="more-link" href="https://gerinf.uneb.br/" target="_blank" rel="noopener noreferrer">Portal da GERINF <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+  <li id="portal-csuneb-vpn" data-filter-item data-cat="identidade-ti">
     <h3>CSUneb (Central de Serviços) + VPN UNEB</h3>
     <p>Abertura de chamados técnicos; fora do campus exige conectar antes em acessovpn.uneb.br.</p>
-    <p class="card__meta"><strong>Acesso / login:</strong> Rede do campus ou VPN + matrícula</p>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://acessovpn.uneb.br" target="_blank" rel="noopener noreferrer">Conectar à VPN UNEB <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-  <article class="official-access-card" id="portal-prograd" data-filter-item data-cat="vida-academica">
-    <span class="official-access-card__eyebrow">Vida Acadêmica</span>
+    <p class="meta">Acesso e TI · Login: Rede do campus ou VPN + matrícula</p>
+    <a class="more-link" href="https://acessovpn.uneb.br" target="_blank" rel="noopener noreferrer">Conectar à VPN UNEB <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+  <li id="portal-prograd" data-filter-item data-cat="vida-academica">
     <h3>PROGRAD (Ensino de Graduação)</h3>
     <p>Normas de graduação, monitoria, PIBID, Guia Estudantil e vagas remanescentes.</p>
-    <p class="card__meta"><strong>Acesso / login:</strong> Acesso público</p>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://prograd.uneb.br/" target="_blank" rel="noopener noreferrer">Portal da PROGRAD <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-  <article class="official-access-card" id="portal-calendario-ascom" data-filter-item data-cat="vida-academica">
-    <span class="official-access-card__eyebrow">Vida Acadêmica</span>
+    <p class="meta">Vida Acadêmica · Login: Acesso público</p>
+    <a class="more-link" href="https://prograd.uneb.br/" target="_blank" rel="noopener noreferrer">Portal da PROGRAD <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+  <li id="portal-calendario-ascom" data-filter-item data-cat="vida-academica">
     <h3>Calendário Acadêmico Oficial UNEB</h3>
     <p>Publicações atualizadas de datas letivas de 2026 e 2027.</p>
-    <p class="card__meta"><strong>Acesso / login:</strong> Acesso público</p>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://agenciadecomunicacao.uneb.br/tag/calendario-academico/" target="_blank" rel="noopener noreferrer">Ver Calendário Acadêmico <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-  <article class="official-access-card" id="portal-vestibular-cps" data-filter-item data-cat="vida-academica">
-    <span class="official-access-card__eyebrow">Vida Acadêmica</span>
+    <p class="meta">Vida Acadêmica · Login: Acesso público</p>
+    <a class="more-link" href="https://agenciadecomunicacao.uneb.br/tag/calendario-academico/" target="_blank" rel="noopener noreferrer">Ver Calendário Acadêmico <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+  <li id="portal-vestibular-cps" data-filter-item data-cat="vida-academica">
     <h3>CPS — Portal do Vestibular UNEB</h3>
     <p>Editais de ingresso, convocações e quadros de cursos e vagas (Vestibular 2027).</p>
-    <p class="card__meta"><strong>Acesso / login:</strong> Acesso público</p>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://www.vestibular.uneb.br/" target="_blank" rel="noopener noreferrer">Portal do Vestibular (CPS) <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-  <article class="official-access-card" id="portal-sei-bahia" data-filter-item data-cat="vida-academica">
-    <span class="official-access-card__eyebrow">Vida Acadêmica</span>
+    <p class="meta">Vida Acadêmica · Login: Acesso público</p>
+    <a class="more-link" href="https://www.vestibular.uneb.br/" target="_blank" rel="noopener noreferrer">Portal do Vestibular (CPS) <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+  <li id="portal-sei-bahia" data-filter-item data-cat="vida-academica">
     <h3>Portal SEI Bahia (Usuário Externo)</h3>
     <p>Protocolo digital oficial para requerimentos acadêmicos e recursos.</p>
-    <p class="card__meta"><strong>Acesso / login:</strong> CPF e senha após habilitação externa</p>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://www.portalseibahia.saeb.ba.gov.br" target="_blank" rel="noopener noreferrer">Acessar SEI Bahia <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-  <article class="official-access-card" id="portal-lattes-cnpq" data-filter-item data-cat="vida-academica">
-    <span class="official-access-card__eyebrow">Vida Acadêmica</span>
+    <p class="meta">Vida Acadêmica · Login: CPF e senha após habilitação externa</p>
+    <a class="more-link" href="https://www.portalseibahia.saeb.ba.gov.br" target="_blank" rel="noopener noreferrer">Acessar SEI Bahia <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+  <li id="portal-lattes-cnpq" data-filter-item data-cat="vida-academica">
     <h3>Plataforma Lattes (Currículo Acadêmico — CNPq)</h3>
     <p>Currículo acadêmico nacional gratuito exigido em bolsas de pesquisa (NUPE/SonIC), extensão e seleções de pós-graduação.</p>
-    <p class="card__meta"><strong>Acesso / login:</strong> CPF e senha cadastrados no CNPq</p>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://lattes.cnpq.br/" target="_blank" rel="noopener noreferrer">Acessar Plataforma Lattes <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-  <article class="official-access-card" id="portal-salas-unead" data-filter-item data-cat="aulas-online">
-    <span class="official-access-card__eyebrow">Aulas Online</span>
+    <p class="meta">Vida Acadêmica · Login: CPF e senha cadastrados no CNPq</p>
+    <a class="more-link" href="https://lattes.cnpq.br/" target="_blank" rel="noopener noreferrer">Acessar Plataforma Lattes <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+  <li id="portal-salas-unead" data-filter-item data-cat="aulas-online">
     <h3>Salas de Suporte Pedagógico (UNEAD / UNEB Digital)</h3>
     <p>Entrada oficial recomendada e segura para disciplinas virtuais e ambientes AVA.</p>
-    <p class="card__meta"><strong>Acesso / login:</strong> Acesso público até o Moodle da sala</p>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://unead.uneb.br/salas-suporte-pedagogico/" target="_blank" rel="noopener noreferrer">Entrar nas Salas UNEAD <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-  <article class="official-access-card" id="portal-unead-portal" data-filter-item data-cat="aulas-online">
-    <span class="official-access-card__eyebrow">Aulas Online</span>
+    <p class="meta">Aulas Online · Login: Acesso público até o Moodle da sala</p>
+    <a class="more-link" href="https://unead.uneb.br/salas-suporte-pedagogico/" target="_blank" rel="noopener noreferrer">Entrar nas Salas UNEAD <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+  <li id="portal-unead-portal" data-filter-item data-cat="aulas-online">
     <h3>Portal UNEAD (Educação a Distância e Digital)</h3>
     <p>Comunicados, tutoriais discentes e curso de Letramento Digital para calouros.</p>
-    <p class="card__meta"><strong>Acesso / login:</strong> Acesso público</p>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://unead.uneb.br/" target="_blank" rel="noopener noreferrer">Portal UNEAD <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-  <article class="official-access-card" id="portal-clon-unead" data-filter-item data-cat="aulas-online">
-    <span class="official-access-card__eyebrow">Aulas Online</span>
+    <p class="meta">Aulas Online · Login: Acesso público</p>
+    <a class="more-link" href="https://unead.uneb.br/" target="_blank" rel="noopener noreferrer">Portal UNEAD <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+  <li id="portal-clon-unead" data-filter-item data-cat="aulas-online">
     <h3>CLOn — Cursos Livres Online UNEAD</h3>
     <p>Cursos abertos online gratuitos com certificado válido para horas de ACC.</p>
-    <p class="card__meta"><strong>Acesso / login:</strong> Cadastro próprio no Moodle CLOn</p>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://extensaounead.uneb.br/" target="_blank" rel="noopener noreferrer">Acessar Cursos Livres (CLOn) <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-  <article class="official-access-card" id="portal-avate-alerta" data-filter-item data-cat="aulas-online">
-    <span class="official-access-card__eyebrow">Aulas Online</span>
+    <p class="meta">Aulas Online · Login: Cadastro próprio no Moodle CLOn</p>
+    <a class="more-link" href="https://extensaounead.uneb.br/" target="_blank" rel="noopener noreferrer">Acessar Cursos Livres (CLOn) <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+  <li id="portal-avate-alerta" data-filter-item data-cat="aulas-online">
     <h3>AVA Moodle Campus II (avate.uneb.br — Ver Alerta)</h3>
     <p>ATENÇÃO: em 17/12/2026 a capa exibiu spam de apostas injetado; prefira acessar pelo link da sala informado pelo professor ou via UNEAD.</p>
-    <p class="card__meta"><strong>Acesso / login:</strong> Usuário: matrícula (sem @uneb.br) · Senha inicial: 12345</p>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://avate.uneb.br/" target="_blank" rel="noopener noreferrer">AVA Moodle (Com Alerta) <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-  <article class="official-access-card" id="portal-dcet-portal" data-filter-item data-cat="campus-biblioteca">
-    <span class="official-access-card__eyebrow">Campus II e Biblioteca</span>
+    <p class="meta">Aulas Online · Login: Usuário: matrícula (sem @uneb.br) · Senha inicial: 12345</p>
+    <a class="more-link" href="https://avate.uneb.br/" target="_blank" rel="noopener noreferrer">AVA Moodle (Com Alerta) <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+  <li id="portal-dcet-portal" data-filter-item data-cat="campus-biblioteca">
     <h3>DCET II — Exatas e da Terra (Alagoinhas)</h3>
     <p>Biologia, Matemática, Engenharia de Software e Engenharia Ambiental e Sanitária.</p>
-    <p class="card__meta"><strong>Acesso / login:</strong> Acesso público</p>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://dcet.alagoinhas.uneb.br/" target="_blank" rel="noopener noreferrer">Portal DCET II <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-  <article class="official-access-card" id="portal-dedc-portal" data-filter-item data-cat="campus-biblioteca">
-    <span class="official-access-card__eyebrow">Campus II e Biblioteca</span>
+    <p class="meta">Campus II e Biblioteca · Login: Acesso público</p>
+    <a class="more-link" href="https://dcet.alagoinhas.uneb.br/" target="_blank" rel="noopener noreferrer">Portal DCET II <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+  <li id="portal-dedc-portal" data-filter-item data-cat="campus-biblioteca">
     <h3>DEDC II — Educação (Alagoinhas)</h3>
     <p>Educação Física (Lic./Bach.), História e Pedagogia.</p>
-    <p class="card__meta"><strong>Acesso / login:</strong> Acesso público</p>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://dedc.alagoinhas.uneb.br/" target="_blank" rel="noopener noreferrer">Portal DEDC II <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-  <article class="official-access-card" id="portal-dllartes-portal" data-filter-item data-cat="campus-biblioteca">
-    <span class="official-access-card__eyebrow">Campus II e Biblioteca</span>
+    <p class="meta">Campus II e Biblioteca · Login: Acesso público</p>
+    <a class="more-link" href="https://dedc.alagoinhas.uneb.br/" target="_blank" rel="noopener noreferrer">Portal DEDC II <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+  <li id="portal-dllartes-portal" data-filter-item data-cat="campus-biblioteca">
     <h3>DLLARTES II — Linguística, Literatura e Artes</h3>
     <p>Letras (Vernáculas, Inglês, Francês e Língua Chinesa) e Pós-Crítica. Ver alertas sobre páginas internas desatualizadas.</p>
-    <p class="card__meta"><strong>Acesso / login:</strong> Acesso público</p>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://www.dllartes2.uneb.br/" target="_blank" rel="noopener noreferrer">Portal DLLARTES II <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-  <article class="official-access-card" id="portal-biblioteca-campus2" data-filter-item data-cat="campus-biblioteca">
-    <span class="official-access-card__eyebrow">Campus II e Biblioteca</span>
+    <p class="meta">Campus II e Biblioteca · Login: Acesso público</p>
+    <a class="more-link" href="https://www.dllartes2.uneb.br/" target="_blank" rel="noopener noreferrer">Portal DLLARTES II <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+  <li id="portal-biblioteca-campus2" data-filter-item data-cat="campus-biblioteca">
     <h3>Biblioteca Carlos Drummond de Andrade (Campus II)</h3>
     <p>Cadastro inicial de empréstimo no Campus II (seg–sex 8h–21h).</p>
-    <p class="card__meta"><strong>Acesso / login:</strong> Acesso público + quiz de cadastro</p>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://bibliotecacampus2.uneb.br/" target="_blank" rel="noopener noreferrer">Cadastro da Biblioteca <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-  <article class="official-access-card" id="portal-pergamum" data-filter-item data-cat="campus-biblioteca">
-    <span class="official-access-card__eyebrow">Campus II e Biblioteca</span>
+    <p class="meta">Campus II e Biblioteca · Login: Acesso público + quiz de cadastro</p>
+    <a class="more-link" href="https://bibliotecacampus2.uneb.br/" target="_blank" rel="noopener noreferrer">Cadastro da Biblioteca <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+  <li id="portal-pergamum" data-filter-item data-cat="campus-biblioteca">
     <h3>Pergamum Web (Acervo Físico e Renovações)</h3>
     <p>Consulta de livros físicos de BIB - ALAGOINHAS e renovação online.</p>
-    <p class="card__meta"><strong>Acesso / login:</strong> Matrícula + senha da rede (Meu Pergamum)</p>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://pergamum.uneb.br/pergamumweb/" target="_blank" rel="noopener noreferrer">Consultar Pergamum <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-  <article class="official-access-card" id="portal-minha-biblioteca" data-filter-item data-cat="campus-biblioteca">
-    <span class="official-access-card__eyebrow">Campus II e Biblioteca</span>
+    <p class="meta">Campus II e Biblioteca · Login: Matrícula + senha da rede (Meu Pergamum)</p>
+    <a class="more-link" href="https://pergamum.uneb.br/pergamumweb/" target="_blank" rel="noopener noreferrer">Consultar Pergamum <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+  <li id="portal-minha-biblioteca" data-filter-item data-cat="campus-biblioteca">
     <h3>Minha Biblioteca (E-books Universitários)</h3>
     <p>Milhares de livros digitais técnicos e acadêmicos gratuitos.</p>
-    <p class="card__meta"><strong>Acesso / login:</strong> Matrícula + senha da rede UNEB</p>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://dliportal.zbra.com.br/" target="_blank" rel="noopener noreferrer">Ler na Minha Biblioteca <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-  <article class="official-access-card" id="portal-capes-cafe" data-filter-item data-cat="campus-biblioteca">
-    <span class="official-access-card__eyebrow">Campus II e Biblioteca</span>
+    <p class="meta">Campus II e Biblioteca · Login: Matrícula + senha da rede UNEB</p>
+    <a class="more-link" href="https://dliportal.zbra.com.br/" target="_blank" rel="noopener noreferrer">Ler na Minha Biblioteca <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+  <li id="portal-capes-cafe" data-filter-item data-cat="campus-biblioteca">
     <h3>Portal de Periódicos da CAPES (Rede CAFe)</h3>
     <p>Base científica nacional e internacional liberada remotamente via UNEB.</p>
-    <p class="card__meta"><strong>Acesso / login:</strong> Acesso CAFe -&gt; UNEB -&gt; login de rede</p>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://www.periodicos.capes.gov.br/" target="_blank" rel="noopener noreferrer">Periódicos CAPES <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-  <article class="official-access-card" id="portal-nupe-dcet" data-filter-item data-cat="nupe-extensao">
-    <span class="official-access-card__eyebrow">NUPE, Pesquisa e Extensão</span>
+    <p class="meta">Campus II e Biblioteca · Login: Acesso CAFe -&gt; UNEB -&gt; login de rede</p>
+    <a class="more-link" href="https://www.periodicos.capes.gov.br/" target="_blank" rel="noopener noreferrer">Periódicos CAPES <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+  <li id="portal-nupe-dcet" data-filter-item data-cat="nupe-extensao">
     <h3>NUPE DCET II</h3>
     <p>Núcleo de Pesquisa e Extensão das Exatas e da Terra (nupedcet2@uneb.br).</p>
-    <p class="card__meta"><strong>Acesso / login:</strong> Acesso público</p>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://dcet.alagoinhas.uneb.br/nucleo-de-pesquisa-e-extensao/" target="_blank" rel="noopener noreferrer">NUPE DCET II <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-  <article class="official-access-card" id="portal-nupe-dedc" data-filter-item data-cat="nupe-extensao">
-    <span class="official-access-card__eyebrow">NUPE, Pesquisa e Extensão</span>
+    <p class="meta">NUPE, Pesquisa e Extensão · Login: Acesso público</p>
+    <a class="more-link" href="https://dcet.alagoinhas.uneb.br/nucleo-de-pesquisa-e-extensao/" target="_blank" rel="noopener noreferrer">NUPE DCET II <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+  <li id="portal-nupe-dedc" data-filter-item data-cat="nupe-extensao">
     <h3>NUPE DEDC II</h3>
     <p>Núcleo de Pesquisa e Extensão da Educação (rlestrela@uneb.br).</p>
-    <p class="card__meta"><strong>Acesso / login:</strong> Acesso público</p>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://dedc.alagoinhas.uneb.br/nucleo-de-pesquisa-e-extensao/" target="_blank" rel="noopener noreferrer">NUPE DEDC II <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-  <article class="official-access-card" id="portal-nupe-dllartes" data-filter-item data-cat="nupe-extensao">
-    <span class="official-access-card__eyebrow">NUPE, Pesquisa e Extensão</span>
+    <p class="meta">NUPE, Pesquisa e Extensão · Login: Acesso público</p>
+    <a class="more-link" href="https://dedc.alagoinhas.uneb.br/nucleo-de-pesquisa-e-extensao/" target="_blank" rel="noopener noreferrer">NUPE DEDC II <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+  <li id="portal-nupe-dllartes" data-filter-item data-cat="nupe-extensao">
     <h3>Estrutura DLLARTES II (Contatos Reais do NUPE)</h3>
     <p>Página oficial com os contatos reais (evita a página /nucleo-de-pesquisa-e-extensao/ que contém placeholders).</p>
-    <p class="card__meta"><strong>Acesso / login:</strong> Acesso público</p>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://www.dllartes2.uneb.br/estrutura/" target="_blank" rel="noopener noreferrer">Contatos Reais DLLARTES II <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-  <article class="official-access-card" id="portal-sonic" data-filter-item data-cat="nupe-extensao">
-    <span class="official-access-card__eyebrow">NUPE, Pesquisa e Extensão</span>
+    <p class="meta">NUPE, Pesquisa e Extensão · Login: Acesso público</p>
+    <a class="more-link" href="https://www.dllartes2.uneb.br/estrutura/" target="_blank" rel="noopener noreferrer">Contatos Reais DLLARTES II <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+  <li id="portal-sonic" data-filter-item data-cat="nupe-extensao">
     <h3>SonIC — Iniciação Científica UNEB</h3>
     <p>Editais PICIN/PIBIC/FAPESB, submissão de relatórios e certificados de IC.</p>
-    <p class="card__meta"><strong>Acesso / login:</strong> Matrícula / cadastro UNEB</p>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://www.sonic.uneb.br/" target="_blank" rel="noopener noreferrer">Acessar SonIC <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-  <article class="official-access-card" id="portal-sisproex" data-filter-item data-cat="nupe-extensao">
-    <span class="official-access-card__eyebrow">NUPE, Pesquisa e Extensão</span>
+    <p class="meta">NUPE, Pesquisa e Extensão · Login: Matrícula / cadastro UNEB</p>
+    <a class="more-link" href="https://www.sonic.uneb.br/" target="_blank" rel="noopener noreferrer">Acessar SonIC <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+  <li id="portal-sisproex" data-filter-item data-cat="nupe-extensao">
     <h3>SISPROEX — Sistema de Extensão UNEB</h3>
     <p>Projetos de extensão (PROIEX, PROAPEX) e emissão de certificados.</p>
-    <p class="card__meta"><strong>Acesso / login:</strong> Login e senha da rede UNEB</p>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://www.sisproex.uneb.br/" target="_blank" rel="noopener noreferrer">Acessar SISPROEX <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-  <article class="official-access-card" id="portal-sge" data-filter-item data-cat="nupe-extensao">
-    <span class="official-access-card__eyebrow">NUPE, Pesquisa e Extensão</span>
+    <p class="meta">NUPE, Pesquisa e Extensão · Login: Login e senha da rede UNEB</p>
+    <a class="more-link" href="https://www.sisproex.uneb.br/" target="_blank" rel="noopener noreferrer">Acessar SISPROEX <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+  <li id="portal-sge" data-filter-item data-cat="nupe-extensao">
     <h3>SGE — Sistema de Gestão de Eventos UNEB</h3>
     <p>Inscrições gratuitas em semanas acadêmicas e emissão de certificados para ACC.</p>
-    <p class="card__meta"><strong>Acesso / login:</strong> Cadastro SGE / conta UNEB</p>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://sge.uneb.br/" target="_blank" rel="noopener noreferrer">Eventos e Certificados (SGE) <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-  <article class="official-access-card" id="portal-sain" data-filter-item data-cat="nais-apoio">
-    <span class="official-access-card__eyebrow">NAIs e Apoio</span>
+    <p class="meta">NUPE, Pesquisa e Extensão · Login: Cadastro SGE / conta UNEB</p>
+    <a class="more-link" href="https://sge.uneb.br/" target="_blank" rel="noopener noreferrer">Eventos e Certificados (SGE) <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+  <li id="portal-sain" data-filter-item data-cat="nais-apoio">
     <h3>SAIN — Secretaria de Acessibilidade e Inclusão</h3>
     <p>Política de inclusão (Res. 1.700/2025), Monitor Apoiador e guias acessíveis.</p>
-    <p class="card__meta"><strong>Acesso / login:</strong> Acesso público / sain@uneb.br</p>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://sain.uneb.br/" target="_blank" rel="noopener noreferrer">Portal da SAIN <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-  <article class="official-access-card" id="portal-ouvidoria" data-filter-item data-cat="nais-apoio">
-    <span class="official-access-card__eyebrow">NAIs e Apoio</span>
+    <p class="meta">NAIs e Apoio · Login: Acesso público / sain@uneb.br</p>
+    <a class="more-link" href="https://sain.uneb.br/" target="_blank" rel="noopener noreferrer">Portal da SAIN <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+  <li id="portal-ouvidoria" data-filter-item data-cat="nais-apoio">
     <h3>Ouvidoria da UNEB e Sistema TAG (OGE-BA)</h3>
     <p>Elogios, sugestões, reclamações e denúncias (ouvidoria@uneb.br).</p>
-    <p class="card__meta"><strong>Acesso / login:</strong> Acesso público ou Gov.br</p>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://ouvidoria.uneb.br/" target="_blank" rel="noopener noreferrer">Ouvidoria UNEB <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-  <article class="official-access-card" id="portal-ssppg" data-filter-item data-cat="pos-graduacao">
-    <span class="official-access-card__eyebrow">Pós-Graduação</span>
+    <p class="meta">NAIs e Apoio · Login: Acesso público ou Gov.br</p>
+    <a class="more-link" href="https://ouvidoria.uneb.br/" target="_blank" rel="noopener noreferrer">Ouvidoria UNEB <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+  <li id="portal-ssppg" data-filter-item data-cat="pos-graduacao">
     <h3>SSPPG — Inscrições Pós-Graduação UNEB</h3>
     <p>Sistema unificado de inscrição para mestrado, doutorado e especialização.</p>
-    <p class="card__meta"><strong>Acesso / login:</strong> Cadastro no SSPPG</p>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://www.ssppg.uneb.br/" target="_blank" rel="noopener noreferrer">Acessar SSPPG <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-  <article class="official-access-card" id="portal-ppgmsb" data-filter-item data-cat="pos-graduacao">
-    <span class="official-access-card__eyebrow">Pós-Graduação</span>
+    <p class="meta">Pós-Graduação · Login: Cadastro no SSPPG</p>
+    <a class="more-link" href="https://www.ssppg.uneb.br/" target="_blank" rel="noopener noreferrer">Acessar SSPPG <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+  <li id="portal-ppgmsb" data-filter-item data-cat="pos-graduacao">
     <h3>PPGMSB — Mestrado em Modelagem e Simulação de Biossistemas</h3>
     <p>Mestrado acadêmico do DCET II (sem doutorado).</p>
-    <p class="card__meta"><strong>Acesso / login:</strong> Acesso público</p>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://ppgmsb.uneb.br/" target="_blank" rel="noopener noreferrer">Portal PPGMSB <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-  <article class="official-access-card" id="portal-pos-critica" data-filter-item data-cat="pos-graduacao">
-    <span class="official-access-card__eyebrow">Pós-Graduação</span>
+    <p class="meta">Pós-Graduação · Login: Acesso público</p>
+    <a class="more-link" href="https://ppgmsb.uneb.br/" target="_blank" rel="noopener noreferrer">Portal PPGMSB <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+  <li id="portal-pos-critica" data-filter-item data-cat="pos-graduacao">
     <h3>Pós-Crítica (PPGCC) — Mestrado e Doutorado</h3>
     <p>Único programa com Doutorado sediado no Campus II (DLLARTES II).</p>
-    <p class="card__meta"><strong>Acesso / login:</strong> Acesso público</p>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://www.poscritica.uneb.br/" target="_blank" rel="noopener noreferrer">Portal Pós-Crítica <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-  <article class="official-access-card" id="portal-praes" data-filter-item data-cat="assistencia-beneficios">
-    <span class="official-access-card__eyebrow">Assistência e Benefícios</span>
+    <p class="meta">Pós-Graduação · Login: Acesso público</p>
+    <a class="more-link" href="https://www.poscritica.uneb.br/" target="_blank" rel="noopener noreferrer">Portal Pós-Crítica <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+  <li id="portal-praes" data-filter-item data-cat="assistencia-beneficios">
     <h3>PRAES — Pró-Reitoria de Assistência Estudantil</h3>
     <p>Casas de Estudantes, Bolsa Auxílio Complementar, Auxílio Parental e EMAE.</p>
-    <p class="card__meta"><strong>Acesso / login:</strong> Acesso público</p>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://praes.uneb.br/" target="_blank" rel="noopener noreferrer">Portal da PRAES <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-  <article class="official-access-card" id="portal-sisba" data-filter-item data-cat="assistencia-beneficios">
-    <span class="official-access-card__eyebrow">Assistência e Benefícios</span>
+    <p class="meta">Assistência e Benefícios · Login: Acesso público</p>
+    <a class="more-link" href="https://praes.uneb.br/" target="_blank" rel="noopener noreferrer">Portal da PRAES <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+  <li id="portal-sisba" data-filter-item data-cat="assistencia-beneficios">
     <h3>SISBA — Inscrição em Bolsas-Auxílio UNEB</h3>
     <p>Sistema oficial para solicitar auxílios e moradia da PRAES.</p>
-    <p class="card__meta"><strong>Acesso / login:</strong> Matrícula / CPF e senha</p>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://www.sisba.uneb.br/login/index" target="_blank" rel="noopener noreferrer">Entrar no SISBA <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-  <article class="official-access-card" id="portal-mais-futuro" data-filter-item data-cat="assistencia-beneficios">
-    <span class="official-access-card__eyebrow">Assistência e Benefícios</span>
+    <p class="meta">Assistência e Benefícios · Login: Matrícula / CPF e senha</p>
+    <a class="more-link" href="https://www.sisba.uneb.br/login/index" target="_blank" rel="noopener noreferrer">Entrar no SISBA <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+  <li id="portal-mais-futuro" data-filter-item data-cat="assistencia-beneficios">
     <h3>Programa Mais Futuro (SEC-BA)</h3>
     <p>Auxílio estadual (Perfil Básico R$ 400 e Moradia R$ 800) via CadÚnico.</p>
-    <p class="card__meta"><strong>Acesso / login:</strong> CPF e senha no Mais Futuro 2.0</p>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://maisfuturo2.educacao.ba.gov.br/acessoestudante" target="_blank" rel="noopener noreferrer">Mais Futuro 2.0 <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-  <article class="official-access-card" id="portal-afirmativa" data-filter-item data-cat="assistencia-beneficios">
-    <span class="official-access-card__eyebrow">Assistência e Benefícios</span>
+    <p class="meta">Assistência e Benefícios · Login: CPF e senha no Mais Futuro 2.0</p>
+    <a class="more-link" href="https://maisfuturo2.educacao.ba.gov.br/acessoestudante" target="_blank" rel="noopener noreferrer">Mais Futuro 2.0 <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+  <li id="portal-afirmativa" data-filter-item data-cat="assistencia-beneficios">
     <h3>Programa AFIRMATIVA / PROAF</h3>
     <p>Bolsas de R$ 700/mês para cotistas desde o 1º semestre.</p>
-    <p class="card__meta"><strong>Acesso / login:</strong> Inscrição em editais PROAF</p>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://www.afirma.uneb.br/" target="_blank" rel="noopener noreferrer">Portal AFIRMATIVA <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-  <article class="official-access-card" id="portal-editais-uneb" data-filter-item data-cat="assistencia-beneficios">
-    <span class="official-access-card__eyebrow">Assistência e Benefícios</span>
+    <p class="meta">Assistência e Benefícios · Login: Inscrição em editais PROAF</p>
+    <a class="more-link" href="https://www.afirma.uneb.br/" target="_blank" rel="noopener noreferrer">Portal AFIRMATIVA <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+  <li id="portal-editais-uneb" data-filter-item data-cat="assistencia-beneficios">
     <h3>Portal Unificado de Editais da UNEB</h3>
     <p>Todos os editais oficiais de bolsas, moradia, IC, extensão e seleção.</p>
-    <p class="card__meta"><strong>Acesso / login:</strong> Acesso público</p>
-    <div class="card__actions">
-      <a class="btn btn--primary" href="https://editais.uneb.br/" target="_blank" rel="noopener noreferrer">Consultar Editais UNEB <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    </div>
-  </article>
-</div>
+    <p class="meta">Assistência e Benefícios · Login: Acesso público</p>
+    <a class="more-link" href="https://editais.uneb.br/" target="_blank" rel="noopener noreferrer">Consultar Editais UNEB <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+  </li>
+</ul>
 <!-- @data:portais-lista:end -->
-      </div>
-    </section>
+          </div>
+        </section>
 
-    <section class="section" id="glossario">
-      <h2>Glossário Completo de Siglas da UNEB</h2>
-      <div class="search-box" data-filter-group="glossario">
-        <label for="glossario-search"><strong>Buscar uma sigla</strong></label>
-        <div class="search-box__row">
-          <input id="glossario-search" type="search" class="form-input" data-filter-search="glossario" placeholder="Ex.: ACC, NAI, NUPE, PRAES, SISBA, GERINF...">
-        </div>
-        <p class="card__meta" data-filter-status="glossario" aria-live="polite"></p>
-      </div>
-
-      <div data-filter-target="glossario">
-        <!-- @data:glossario-lista:start -->
+        <section class="section" id="glossario" aria-labelledby="titulo-glossario">
+          <h2 id="titulo-glossario">Glossário de siglas da UNEB</h2>
+          <div data-filter-group="glossario">
+            <div class="search-box">
+              <label for="glossario-search"><strong>Buscar sigla no glossário</strong></label>
+              <input id="glossario-search" type="search" class="form-input" data-filter-search="glossario" placeholder="Ex.: GERINF, PRAES, ACC">
+            </div>
+          </div>
+          <p class="meta" data-filter-status="glossario" aria-live="polite"></p>
+          <div data-filter-target="glossario">
+            <!-- @data:glossario-lista:start -->
 <dl class="glossary-list">
-  <div class="glossary-item" data-filter-item>
-    <dt>ACC / AACC</dt>
-    <dd>Atividades Acadêmico-Científico-Culturais: horas complementares obrigatórias fora da sala de aula (eventos, cursos livres, monitoria, IC, extensão) comprovadas para colar grau.</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>AFIRMATIVA</dt>
-    <dd>Programa da PROAF que concede bolsas de permanência qualificada (R$ 700/mês) a estudantes cotistas desde o 1º semestre em projetos de pesquisa, extensão ou inovação.</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>APEAL</dt>
-    <dd>Atenção Pedagógica Especializada para Apoio à Aprendizagem, ligada à SAIN/NAIs para acompanhar necessidades específicas de aprendizagem.</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>AVA</dt>
-    <dd>Ambiente Virtual de Aprendizagem (Moodle) onde ficam materiais, atividades e fóruns de disciplinas semipresenciais, digitais ou de apoio.</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>CadÚnico</dt>
-    <dd>Cadastro Único para Programas Sociais do Governo Federal (feito no CRAS). Exigido e atualizado (até 2 anos) para Mais Futuro, Auxílio Parental, Bolsa Complementar e ID Jovem.</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>CAPES / CAFe</dt>
-    <dd>Portal de Periódicos da CAPES acessível gratuitamente fora do campus pela Comunidade Acadêmica Federada (CAFe) usando seu login da UNEB.</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>CLOn</dt>
-    <dd>Cursos Livres Online da UNEAD (extensaounead.uneb.br), com cursos abertos e certificados úteis para ACC.</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>CONSEPE</dt>
-    <dd>Conselho Superior de Ensino, Pesquisa e Extensão da UNEB — aprova calendários acadêmicos, matrizes e regras de graduação e pós-graduação.</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>CONSU</dt>
-    <dd>Conselho Universitário — instância máxima normativa da UNEB (aprova regimentos de residências, assistência estudantil, cotas e inclusão).</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>CPS</dt>
-    <dd>Centro de Processos Seletivos da UNEB — órgão responsável pelo Vestibular e seleções institucionais.</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>CSUneb</dt>
-    <dd>Central de Serviços da UNEB (sistema de chamados técnicos acessível apenas na rede interna dos campi ou via VPN UNEB).</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>DCET II</dt>
-    <dd>Departamento de Ciências Exatas e da Terra II (Alagoinhas): Biologia, Matemática, Engenharia de Software, Engenharia Ambiental e Sanitária, PPGMSB, PPGBVeg e PPGEM.</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>DEDC II</dt>
-    <dd>Departamento de Educação II (Alagoinhas): Educação Física (Lic. e Bach.), História, Pedagogia e PPGH.</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>DLLARTES II</dt>
-    <dd>Departamento de Linguística, Literatura e Artes II (Alagoinhas): Letras (Vernáculas, Inglês, Francês, Língua Chinesa), Pós-Crítica (PPGCC) e PGMEALE.</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>DNE / CIE</dt>
-    <dd>Documento Nacional do Estudante / Carteira de Identificação Estudantil oficial para meia-entrada cultural.</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>EMAE</dt>
-    <dd>Equipe Multiprofissional de Assistência Estudantil (PRAES) com psicologia, psicopedagogia e serviço social para estudantes de todos os campi.</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>GERINF</dt>
-    <dd>Gerência de Informática — setor central oficial de Tecnologia da Informação da UNEB vinculado à UDO.</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>ID Jovem</dt>
-    <dd>Identidade Jovem federal gratuita para pessoas de 15 a 29 anos no CadÚnico (renda familiar até 2 SM), dando passagens interestaduais e meia-entrada.</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>Lattes (CNPq)</dt>
-    <dd>Currículo acadêmico nacional mantido pelo Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq), usado em bolsas de Iniciação Científica, extensão, monitoria e seleções de pós-graduação.</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>NAI / NAIs</dt>
-    <dd>Núcleo(s) de Acessibilidade e Inclusão vinculados à SAIN para atender estudantes com deficiência, TEA, TGD, neurodivergências (TDAH, dislexia etc.), altas habilidades ou necessidades temporárias.</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>NUPE</dt>
-    <dd>Núcleo de Pesquisa e Extensão presente em cada departamento para articular Iniciação Científica, projetos de extensão, eventos e grupos de pesquisa.</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>PEI</dt>
-    <dd>Plano Educacional Individualizado elaborado junto ao NAI e docentes para garantir adaptações e acessibilidade nas disciplinas.</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>PGMEALE</dt>
-    <dd>Especialização Lato Sensu em Metodologia do Ensino-Aprendizagem de Línguas Estrangeiras (DLLARTES II).</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>PIBID</dt>
-    <dd>Programa Institucional de Bolsas de Iniciação à Docência (R$ 700/mês) para licenciaturas atuarem em escolas públicas.</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>Pós-Crítica (PPGCC)</dt>
-    <dd>Programa de Pós-Graduação em Crítica Cultural (DLLARTES II) — único programa com Mestrado e Doutorado no Campus II.</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>PPG</dt>
-    <dd>Pró-Reitoria de Pesquisa e Ensino de Pós-Graduação da UNEB.</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>PPGBVeg</dt>
-    <dd>Mestrado Acadêmico em Biodiversidade Vegetal ofertado em consórcio com participação do DCET II (sem doutorado).</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>PPGEM</dt>
-    <dd>Pós-Graduação Lato Sensu (Especialização) em Educação Matemática no DCET II (site oficial requer www.).</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>PPGH</dt>
-    <dd>Programa de Pós-Graduação em História (apenas Mestrado Acadêmico) do DEDC II em Alagoinhas (distinto do PPGHIS de Santo Antônio de Jesus).</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>PPGMSB</dt>
-    <dd>Programa de Pós-Graduação em Modelagem e Simulação de Biossistemas (apenas Mestrado Acadêmico) do DCET II em Alagoinhas.</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>PRAES</dt>
-    <dd>Pró-Reitoria de Assistência Estudantil — gerencia Casas de Estudantes, bolsas auxílio, Auxílio Parental, Emergencial e EMAE.</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>PROAF</dt>
-    <dd>Pró-Reitoria de Ações Afirmativas da UNEB — coordena políticas de cotas e o Programa AFIRMATIVA.</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>PROEX</dt>
-    <dd>Pró-Reitoria de Extensão da UNEB — coordena projetos extensionistas como PROIEX, PROAPEX e certificados via SISPROEX.</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>PROGRAD</dt>
-    <dd>Pró-Reitoria de Ensino de Graduação — coordena normas acadêmicas, matrícula institucional, monitoria e PIBID.</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>PROIEX</dt>
-    <dd>Programa de Iniciação à Extensão Universitária da PROEX (bolsas de R$ 700/mês para estudantes de graduação).</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>PROSAIN / PRONAI</dt>
-    <dd>Programas institucionais da SAIN que estruturam os NAIs e selecionam Monitores(as) Apoiadores(as) bolsistas (R$ 700/mês).</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>Sagres</dt>
-    <dd>Portal Acadêmico oficial da UNEB (portalacademico.uneb.br) onde o aluno faz Matrícula WEB, vê notas/faltas e emite Comprovante de Matrícula.</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>SAIN</dt>
-    <dd>Secretaria de Acessibilidade e Inclusão da UNEB, responsável pela Política de Acessibilidade (Res. CONSU nº 1.700/2025) e pelos NAIs.</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>SEI Bahia</dt>
-    <dd>Sistema Eletrônico de Informações do Governo da Bahia, usado por estudantes (como usuários externos) para protocolar documentos e requerimentos.</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>SGE</dt>
-    <dd>Sistema de Gestão de Eventos da UNEB (sge.uneb.br), usado para inscrições e certificados de eventos válidos para ACC.</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>SISB</dt>
-    <dd>Sistema de Bibliotecas da UNEB que coordena as bibliotecas dos campi, Pergamum, Minha Biblioteca e SaberAberto.</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>SISBA</dt>
-    <dd>Sistema oficial de Inscrição de Bolsa-Auxílio da PRAES (sisba.uneb.br).</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>SISPROEX</dt>
-    <dd>Sistema de Programas e Projetos de Extensão da UNEB onde planos, participantes e certificados de extensão são registrados.</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>SMTT</dt>
-    <dd>Superintendência Municipal de Transporte e Trânsito de Alagoinhas, responsável pelo cartão estudantil All Card / KIM+ e Tarifa Zero.</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>SonIC</dt>
-    <dd>Sistema Online de Iniciação Científica da UNEB para cadastro discente, envio de planos de IC e certificados.</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>SPGU</dt>
-    <dd>Sistema de Pesquisa e Grupos da UNEB vinculado à PPG.</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>SSPPG</dt>
-    <dd>Sistema de Seleção Discente de Pós-Graduação da UNEB (ssppg.uneb.br).</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>UDO</dt>
-    <dd>Unidade de Desenvolvimento Organizacional da UNEB à qual a GERINF está vinculada.</dd>
-  </div>
-  <div class="glossary-item" data-filter-item>
-    <dt>UNEAD</dt>
-    <dd>Unidade Acadêmica de Educação a Distância da UNEB — coordena salas virtuais, cursos livres (CLOn), tutoriais e Letramento Digital.</dd>
-  </div>
+  <div class="glossary-item" data-filter-item><dt>ACC / AACC</dt><dd>Atividades Acadêmico-Científico-Culturais: horas complementares obrigatórias fora da sala de aula (eventos, cursos livres, monitoria, IC, extensão) comprovadas para colar grau.</dd></div>
+  <div class="glossary-item" data-filter-item><dt>AFIRMATIVA</dt><dd>Programa da PROAF que concede bolsas de permanência qualificada (R$ 700/mês) a estudantes cotistas desde o 1º semestre em projetos de pesquisa, extensão ou inovação.</dd></div>
+  <div class="glossary-item" data-filter-item><dt>APEAL</dt><dd>Atenção Pedagógica Especializada para Apoio à Aprendizagem, ligada à SAIN/NAIs para acompanhar necessidades específicas de aprendizagem.</dd></div>
+  <div class="glossary-item" data-filter-item><dt>AVA</dt><dd>Ambiente Virtual de Aprendizagem (Moodle) onde ficam materiais, atividades e fóruns de disciplinas semipresenciais, digitais ou de apoio.</dd></div>
+  <div class="glossary-item" data-filter-item><dt>CadÚnico</dt><dd>Cadastro Único para Programas Sociais do Governo Federal (feito no CRAS). Exigido e atualizado (até 2 anos) para Mais Futuro, Auxílio Parental, Bolsa Complementar e ID Jovem.</dd></div>
+  <div class="glossary-item" data-filter-item><dt>CAPES / CAFe</dt><dd>Portal de Periódicos da CAPES acessível gratuitamente fora do campus pela Comunidade Acadêmica Federada (CAFe) usando seu login da UNEB.</dd></div>
+  <div class="glossary-item" data-filter-item><dt>CLOn</dt><dd>Cursos Livres Online da UNEAD (extensaounead.uneb.br), com cursos abertos e certificados úteis para ACC.</dd></div>
+  <div class="glossary-item" data-filter-item><dt>CONSEPE</dt><dd>Conselho Superior de Ensino, Pesquisa e Extensão da UNEB — aprova calendários acadêmicos, matrizes e regras de graduação e pós-graduação.</dd></div>
+  <div class="glossary-item" data-filter-item><dt>CONSU</dt><dd>Conselho Universitário — instância máxima normativa da UNEB (aprova regimentos de residências, assistência estudantil, cotas e inclusão).</dd></div>
+  <div class="glossary-item" data-filter-item><dt>CPS</dt><dd>Centro de Processos Seletivos da UNEB — órgão responsável pelo Vestibular e seleções institucionais.</dd></div>
+  <div class="glossary-item" data-filter-item><dt>CSUneb</dt><dd>Central de Serviços da UNEB (sistema de chamados técnicos acessível apenas na rede interna dos campi ou via VPN UNEB).</dd></div>
+  <div class="glossary-item" data-filter-item><dt>DCET II</dt><dd>Departamento de Ciências Exatas e da Terra II (Alagoinhas): Biologia, Matemática, Engenharia de Software, Engenharia Ambiental e Sanitária, PPGMSB, PPGBVeg e PPGEM.</dd></div>
+  <div class="glossary-item" data-filter-item><dt>DEDC II</dt><dd>Departamento de Educação II (Alagoinhas): Educação Física (Lic. e Bach.), História, Pedagogia e PPGH.</dd></div>
+  <div class="glossary-item" data-filter-item><dt>DLLARTES II</dt><dd>Departamento de Linguística, Literatura e Artes II (Alagoinhas): Letras (Vernáculas, Inglês, Francês, Língua Chinesa), Pós-Crítica (PPGCC) e PGMEALE.</dd></div>
+  <div class="glossary-item" data-filter-item><dt>DNE / CIE</dt><dd>Documento Nacional do Estudante / Carteira de Identificação Estudantil oficial para meia-entrada cultural.</dd></div>
+  <div class="glossary-item" data-filter-item><dt>EMAE</dt><dd>Equipe Multiprofissional de Assistência Estudantil (PRAES) com psicologia, psicopedagogia e serviço social para estudantes de todos os campi.</dd></div>
+  <div class="glossary-item" data-filter-item><dt>GERINF</dt><dd>Gerência de Informática — setor central oficial de Tecnologia da Informação da UNEB vinculado à UDO.</dd></div>
+  <div class="glossary-item" data-filter-item><dt>ID Jovem</dt><dd>Identidade Jovem federal gratuita para pessoas de 15 a 29 anos no CadÚnico (renda familiar até 2 SM), dando passagens interestaduais e meia-entrada.</dd></div>
+  <div class="glossary-item" data-filter-item><dt>Lattes (CNPq)</dt><dd>Currículo acadêmico nacional mantido pelo Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq), usado em bolsas de Iniciação Científica, extensão, monitoria e seleções de pós-graduação.</dd></div>
+  <div class="glossary-item" data-filter-item><dt>NAI / NAIs</dt><dd>Núcleo(s) de Acessibilidade e Inclusão vinculados à SAIN para atender estudantes com deficiência, TEA, TGD, neurodivergências (TDAH, dislexia etc.), altas habilidades ou necessidades temporárias.</dd></div>
+  <div class="glossary-item" data-filter-item><dt>NUPE</dt><dd>Núcleo de Pesquisa e Extensão presente em cada departamento para articular Iniciação Científica, projetos de extensão, eventos e grupos de pesquisa.</dd></div>
+  <div class="glossary-item" data-filter-item><dt>PEI</dt><dd>Plano Educacional Individualizado elaborado junto ao NAI e docentes para garantir adaptações e acessibilidade nas disciplinas.</dd></div>
+  <div class="glossary-item" data-filter-item><dt>PGMEALE</dt><dd>Especialização Lato Sensu em Metodologia do Ensino-Aprendizagem de Línguas Estrangeiras (DLLARTES II).</dd></div>
+  <div class="glossary-item" data-filter-item><dt>PIBID</dt><dd>Programa Institucional de Bolsas de Iniciação à Docência (R$ 700/mês) para licenciaturas atuarem em escolas públicas.</dd></div>
+  <div class="glossary-item" data-filter-item><dt>Pós-Crítica (PPGCC)</dt><dd>Programa de Pós-Graduação em Crítica Cultural (DLLARTES II) — único programa com Mestrado e Doutorado no Campus II.</dd></div>
+  <div class="glossary-item" data-filter-item><dt>PPG</dt><dd>Pró-Reitoria de Pesquisa e Ensino de Pós-Graduação da UNEB.</dd></div>
+  <div class="glossary-item" data-filter-item><dt>PPGBVeg</dt><dd>Mestrado Acadêmico em Biodiversidade Vegetal ofertado em consórcio com participação do DCET II (sem doutorado).</dd></div>
+  <div class="glossary-item" data-filter-item><dt>PPGEM</dt><dd>Pós-Graduação Lato Sensu (Especialização) em Educação Matemática no DCET II (site oficial requer www.).</dd></div>
+  <div class="glossary-item" data-filter-item><dt>PPGH</dt><dd>Programa de Pós-Graduação em História (apenas Mestrado Acadêmico) do DEDC II em Alagoinhas (distinto do PPGHIS de Santo Antônio de Jesus).</dd></div>
+  <div class="glossary-item" data-filter-item><dt>PPGMSB</dt><dd>Programa de Pós-Graduação em Modelagem e Simulação de Biossistemas (apenas Mestrado Acadêmico) do DCET II em Alagoinhas.</dd></div>
+  <div class="glossary-item" data-filter-item><dt>PRAES</dt><dd>Pró-Reitoria de Assistência Estudantil — gerencia Casas de Estudantes, bolsas auxílio, Auxílio Parental, Emergencial e EMAE.</dd></div>
+  <div class="glossary-item" data-filter-item><dt>PROAF</dt><dd>Pró-Reitoria de Ações Afirmativas da UNEB — coordena políticas de cotas e o Programa AFIRMATIVA.</dd></div>
+  <div class="glossary-item" data-filter-item><dt>PROEX</dt><dd>Pró-Reitoria de Extensão da UNEB — coordena projetos extensionistas como PROIEX, PROAPEX e certificados via SISPROEX.</dd></div>
+  <div class="glossary-item" data-filter-item><dt>PROGRAD</dt><dd>Pró-Reitoria de Ensino de Graduação — coordena normas acadêmicas, matrícula institucional, monitoria e PIBID.</dd></div>
+  <div class="glossary-item" data-filter-item><dt>PROIEX</dt><dd>Programa de Iniciação à Extensão Universitária da PROEX (bolsas de R$ 700/mês para estudantes de graduação).</dd></div>
+  <div class="glossary-item" data-filter-item><dt>PROSAIN / PRONAI</dt><dd>Programas institucionais da SAIN que estruturam os NAIs e selecionam Monitores(as) Apoiadores(as) bolsistas (R$ 700/mês).</dd></div>
+  <div class="glossary-item" data-filter-item><dt>Sagres</dt><dd>Portal Acadêmico oficial da UNEB (portalacademico.uneb.br) onde o aluno faz Matrícula WEB, vê notas/faltas e emite Comprovante de Matrícula.</dd></div>
+  <div class="glossary-item" data-filter-item><dt>SAIN</dt><dd>Secretaria de Acessibilidade e Inclusão da UNEB, responsável pela Política de Acessibilidade (Res. CONSU nº 1.700/2025) e pelos NAIs.</dd></div>
+  <div class="glossary-item" data-filter-item><dt>SEI Bahia</dt><dd>Sistema Eletrônico de Informações do Governo da Bahia, usado por estudantes (como usuários externos) para protocolar documentos e requerimentos.</dd></div>
+  <div class="glossary-item" data-filter-item><dt>SGE</dt><dd>Sistema de Gestão de Eventos da UNEB (sge.uneb.br), usado para inscrições e certificados de eventos válidos para ACC.</dd></div>
+  <div class="glossary-item" data-filter-item><dt>SISB</dt><dd>Sistema de Bibliotecas da UNEB que coordena as bibliotecas dos campi, Pergamum, Minha Biblioteca e SaberAberto.</dd></div>
+  <div class="glossary-item" data-filter-item><dt>SISBA</dt><dd>Sistema oficial de Inscrição de Bolsa-Auxílio da PRAES (sisba.uneb.br).</dd></div>
+  <div class="glossary-item" data-filter-item><dt>SISPROEX</dt><dd>Sistema de Programas e Projetos de Extensão da UNEB onde planos, participantes e certificados de extensão são registrados.</dd></div>
+  <div class="glossary-item" data-filter-item><dt>SMTT</dt><dd>Superintendência Municipal de Transporte e Trânsito de Alagoinhas, responsável pelo cartão estudantil All Card / KIM+ e Tarifa Zero.</dd></div>
+  <div class="glossary-item" data-filter-item><dt>SonIC</dt><dd>Sistema Online de Iniciação Científica da UNEB para cadastro discente, envio de planos de IC e certificados.</dd></div>
+  <div class="glossary-item" data-filter-item><dt>SPGU</dt><dd>Sistema de Pesquisa e Grupos da UNEB vinculado à PPG.</dd></div>
+  <div class="glossary-item" data-filter-item><dt>SSPPG</dt><dd>Sistema de Seleção Discente de Pós-Graduação da UNEB (ssppg.uneb.br).</dd></div>
+  <div class="glossary-item" data-filter-item><dt>UDO</dt><dd>Unidade de Desenvolvimento Organizacional da UNEB à qual a GERINF está vinculada.</dd></div>
+  <div class="glossary-item" data-filter-item><dt>UNEAD</dt><dd>Unidade Acadêmica de Educação a Distância da UNEB — coordena salas virtuais, cursos livres (CLOn), tutoriais e Letramento Digital.</dd></div>
 </dl>
 <!-- @data:glossario-lista:end -->
-      </div>
-    </section>
+          </div>
+        </section>
+
+        <div class="next-step">
+          <p>Voltar ao início</p>
+          <a href="index.html">Página inicial do Guia do Calouro e primeiros 5 passos</a>
+        </div>
+      </article>
+
+      <aside class="page-aside">
+        <nav class="toc" aria-label="Nesta página">
+          <h2>Nesta página</h2>
+          <ul>
+            <li><a href="#diretorio-portais">Diretório de portais</a></li>
+            <li><a href="#glossario">Glossário de siglas</a></li>
+          </ul>
+        </nav>
+      </aside>
+    </div>
   </main>
 
   <!-- @partial:footer:start -->
 <footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
+      <img class="brand-logo" src="assets/img/logos/logo-uneb.webp" width="192" height="104" loading="lazy" decoding="async" alt="Logo oficial da Universidade do Estado da Bahia (UNEB)">
       <div>
-        <img class="brand-logo" src="assets/img/logos/logo-uneb.webp" width="192" height="104" loading="lazy" decoding="async" alt="Logo oficial da Universidade do Estado da Bahia (UNEB)">
-        <h2>Guia do Calouro UNEB</h2>
-        <p>Guia independente feito para orientar ingressantes da Universidade do Estado da Bahia no Campus II (Alagoinhas), em linguagem simples e acessível.</p>
-        <p><strong>Endereço do Campus II:</strong><br>Av. Governador Landulfo Alves / Rodovia BR-110, Km 03 (Km 342), Bairro Riacho do Mel — Alagoinhas/BA.</p>
+        <h2>Guia do Calouro — UNEB Campus II</h2>
+        <p>Guia independente, em linguagem simples, para quem entra na Universidade do Estado da Bahia (UNEB) em Alagoinhas.</p>
       </div>
-
       <div>
-        <h2>Seções do Guia</h2>
-        <ul class="footer-list">
-          <li><a href="index.html">Início e Primeiros 5 Passos</a></li>
-          <li><a href="campus-ii.html">Campus II, Departamentos e Biblioteca</a></li>
-          <li><a href="vida-academica.html">Vida Acadêmica, Sagres e Grade</a></li>
-          <li><a href="aulas-online.html">Aulas Online (UNEAD, AVA e Teams)</a></li>
-          <li><a href="nupe.html">NUPE (Pesquisa e Extensão)</a></li>
-        </ul>
-      </div>
-
-      <div>
-        <h2>Direitos e Apoio</h2>
-        <ul class="footer-list">
-          <li><a href="nais-inclusao.html">NAIs, SAIN e Apoio Psicossocial</a></li>
-          <li><a href="beneficios.html">Benefícios Estudantis e Acesso UNEB</a></li>
-          <li><a href="assistencia-estudantil.html">Moradia, Mais Futuro e Auxílios</a></li>
-          <li><a href="pos-graduacao.html">Pós-Graduação no Campus II</a></li>
-          <li><a href="portais-e-contatos.html">Central de Portais e Glossário</a></li>
-        </ul>
+        <h2>Endereço do Campus II</h2>
+        <p>Av. Governador Landulfo Alves / Rodovia BR-110, Km 03 (Km 342), Bairro Riacho do Mel — Alagoinhas/BA.</p>
       </div>
     </div>
-
     <div class="footer-meta">
       <p>
-        <strong>Aviso de transparência:</strong> Este projeto é um guia informativo independente e não substitui editais, portarias ou atos oficiais da UNEB.
-        Valores e prazos podem mudar conforme o edital vigente. <strong>Última verificação:</strong> Semestre 2026.2 / 2027.1 (Dezembro/2026).
-        <a href="https://github.com/Gabrieljacob512/guia-calouro/issues" target="_blank" rel="noopener noreferrer">Informar correção ou atualização no GitHub</a> ·
-        <a href="https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/vlibras" target="_blank" rel="noopener noreferrer">Acessibilidade em Libras (extensão VLibras)</a>
+        Este guia não substitui editais, portarias ou atos oficiais da UNEB. Valores e prazos podem mudar.
+        Última verificação: dezembro de 2026.
+        <a href="https://github.com/Gabrieljacob512/guia-calouro/issues" target="_blank" rel="noopener noreferrer">Informar correção no GitHub</a> ·
+        <a href="https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/vlibras" target="_blank" rel="noopener noreferrer">Acessibilidade em Libras (VLibras)</a>
       </p>
     </div>
   </div>
 </footer>
 <!-- @partial:footer:end -->
 
-  <script defer src="assets/js/transitions.js"></script>
   <script defer src="assets/js/navigation.js"></script>
   <script defer src="assets/js/filters.js"></script>
 </body>

@@ -3,6 +3,13 @@
   <a class="skip-link" href="#menu-principal">Ir para o menu</a>
 </div>
 
+<div class="gov-bar">
+  <div class="container">
+    <span>Universidade do Estado da Bahia — Campus II, Alagoinhas</span>
+    <a href="https://portal.uneb.br/" target="_blank" rel="noopener noreferrer">Portal oficial da UNEB</a>
+  </div>
+</div>
+
 <header class="site-header">
   <div class="container site-header__top">
     <a class="site-brand" href="index.html">
@@ -15,8 +22,8 @@
         alt="Logo oficial da Universidade do Estado da Bahia (UNEB)"
       >
       <span class="site-brand__text">
-        <span class="site-brand__title">Guia do Calouro — UNEB Campus II</span>
-        <span class="site-brand__sub">Alagoinhas · DCET II · DEDC II · DLLARTES II</span>
+        <span class="site-brand__title">Guia do Calouro</span>
+        <span class="site-brand__sub">DCET II · DEDC II · DLLARTES II</span>
       </span>
     </a>
     <button
@@ -34,19 +41,36 @@
       <span>Menu</span>
     </button>
   </div>
+</header>
 
-  <nav class="primary-nav container" id="menu-principal" aria-label="Navegação principal">
+<nav class="primary-nav" id="menu-principal" aria-label="Navegação principal">
+  <div class="container">
     <ul class="primary-nav__list" id="menu-principal-lista">
       <li><a class="primary-nav__link" href="index.html">Início</a></li>
-      <li><a class="primary-nav__link" href="campus-ii.html">Campus II</a></li>
-      <li><a class="primary-nav__link" href="vida-academica.html">Vida Acadêmica</a></li>
-      <li><a class="primary-nav__link" href="aulas-online.html">Aulas Online</a></li>
-      <li><a class="primary-nav__link" href="nupe.html" title="Núcleo de Pesquisa e Extensão">NUPE</a></li>
-      <li><a class="primary-nav__link" href="nais-inclusao.html" title="Núcleos de Acessibilidade e Inclusão, Saúde Mental e Ouvidoria">NAIs</a></li>
-      <li><a class="primary-nav__link" href="beneficios.html">Benefícios</a></li>
-      <li><a class="primary-nav__link" href="assistencia-estudantil.html">Assistência</a></li>
-      <li><a class="primary-nav__link" href="pos-graduacao.html">Pós-Graduação</a></li>
-      <li><a class="primary-nav__link" href="portais-e-contatos.html">Portais</a></li>
+      <li class="primary-nav__group">
+        <button type="button" class="primary-nav__label" aria-expanded="false">Primeiros passos</button>
+        <ul class="primary-nav__sub">
+          <li><a class="primary-nav__link" href="campus-ii.html">Campus II e cursos</a></li>
+          <li><a class="primary-nav__link" href="vida-academica.html">Vida acadêmica</a></li>
+          <li><a class="primary-nav__link" href="aulas-online.html">Aulas online</a></li>
+        </ul>
+      </li>
+      <li class="primary-nav__group">
+        <button type="button" class="primary-nav__label" aria-expanded="false">Apoio ao estudante</button>
+        <ul class="primary-nav__sub">
+          <li><a class="primary-nav__link" href="assistencia-estudantil.html">Assistência estudantil</a></li>
+          <li><a class="primary-nav__link" href="beneficios.html">Benefícios do vínculo</a></li>
+          <li><a class="primary-nav__link" href="nais-inclusao.html">Inclusão e acolhimento</a></li>
+        </ul>
+      </li>
+      <li class="primary-nav__group">
+        <button type="button" class="primary-nav__label" aria-expanded="false">Pesquisa e pós</button>
+        <ul class="primary-nav__sub">
+          <li><a class="primary-nav__link" href="nupe.html">Pesquisa e extensão (NUPE)</a></li>
+          <li><a class="primary-nav__link" href="pos-graduacao.html">Pós-graduação</a></li>
+        </ul>
+      </li>
+      <li><a class="primary-nav__link" href="portais-e-contatos.html">Portais e contatos</a></li>
     </ul>
-  </nav>
-</header>
+  </div>
+</nav>

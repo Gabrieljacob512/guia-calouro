@@ -4,57 +4,39 @@
 @font-face { font-family: "Poppins"; src: url("../fonts/poppins-600.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
 @font-face { font-family: "Poppins"; src: url("../fonts/poppins-700.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
 
+/* Padrão editorial institucional (portal UNEB + guias UFU/UFRB/USP) */
 @layer tokens {
   :root {
     --font-sans: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-    --font-heading: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 
-    /* Superfícies e bordas (Identidade Portal UNEB) */
-    --color-bg-canvas: #FFFFFF;
-    --color-bg-surface: #F7FAFF;
-    --color-bg-hero: #EEF4FC;
-    --color-bg-card: #FFFFFF;
-    --color-border-subtle: #DCE4F0;
-    --color-border-strong: #9FB2CC;
+    --c-bg: #FFFFFF;
+    --c-on-brand: #FFFFFF;
+    --c-surface: #F4F6F9;      /* faixas e rodapé (portal UNEB) */
+    --c-line: #D9DEE5;
+    --c-line-hc: #6B7685;
+    --c-line-strong: #A9B3C1;
+    --c-ink: #1F2933;
+    --c-muted: #4A5563;
+    --c-muted-hc: #2E3742;
+    --c-brand: #0961A4;        /* azul primário do portal UNEB */
+    --c-brand-dark: #073F6B;   /* barra institucional */
+    --c-brand-soft: #E7F0F9;
+    --c-link: #0A5794;
+    --c-link-hover: #073F6B;
+    --c-alert: #BA1B1B;
+    --c-alert-soft: #FCEDED;
+    --c-note-soft: #FFF8E1;
+    --c-note-line: #C79100;
+    --c-warn-ink: #7A4B00;
+    --c-ok: #00695C;
+    --c-focus: #BA1B1B;
 
-    /* Tipografia e cores institucionais (WCAG AA/AAA) */
-    --color-ink-primary: #263038;
-    --color-ink-muted: #4F5655;
-    --color-heading: #2A4993;
-    --color-heading-deep: #0D4D99;
-    --color-link: #1D4FA8;
-    --color-link-hover: #143B80;
-    --color-accent-blue: #2156B8;
-    --color-accent-red: #CF2E2E;
-    --color-accent-gold: #F5B731;
-    --color-focus-ring: #CF2E2E;
+    --container: 72rem;
+    --measure: 46rem;
+    --radius: 4px;
+    --tap: 3rem;
 
-    /* Botões separados dos tokens de link */
-    --color-btn-primary-bg: #1D4FA8;
-    --color-btn-primary-fg: #FFFFFF;
-    --color-btn-primary-hover: #143B80;
-    --color-btn-secondary-bg: #B51A24;
-    --color-btn-secondary-fg: #FFFFFF;
-    --color-btn-secondary-hover: #8F131B;
-
-    /* Selos e callouts */
-    --color-badge-official-bg: #E8F7F1; --color-badge-official-fg: #0E6245; --color-badge-official-border: #0E6245;
-    --color-badge-eligible-bg: #EAF2FD; --color-badge-eligible-fg: #1D4FA8; --color-badge-eligible-border: #1D4FA8;
-    --color-badge-comprovante-bg: #FFF7E0; --color-badge-comprovante-fg: #7A4B00; --color-badge-comprovante-border: #7A4B00;
-    --color-badge-restrito-bg: #FDEEEF; --color-badge-restrito-fg: #9B1C24; --color-badge-restrito-border: #9B1C24;
-    --color-warning-bg: #FFF9E8; --color-warning-border: #D98A00;
-    --color-info-bg: #F0F6FF; --color-info-border: #2156B8;
-
-    /* Dimensões, raios e sombras */
-    --container-max: 72rem;
-    --measure-max: 66ch;
-    --radius-sm: 0.5rem;
-    --radius-md: 0.75rem;
-    --radius-lg: 1rem;
-    --shadow-card: 0 4px 16px rgba(13, 77, 153, 0.07);
-    --shadow-header: 0 2px 10px rgba(13, 77, 153, 0.06);
-    --space-1: 0.25rem; --space-2: 0.45rem; --space-3: 0.7rem;
-    --space-4: 0.95rem; --space-5: 1.25rem; --space-6: 1.75rem; --space-7: 2.25rem;
-    --tap-min: 3rem;
+    --s-1: 0.25rem; --s-2: 0.5rem; --s-3: 0.75rem; --s-4: 1rem;
+    --s-5: 1.5rem; --s-6: 2rem; --s-7: 3rem;
   }
 }

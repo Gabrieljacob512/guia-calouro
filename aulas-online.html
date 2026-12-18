@@ -6,7 +6,6 @@
   <title>Aulas Online da UNEB (UNEAD, AVA Moodle, CLOn e Teams) — Guia do Calouro</title>
   <meta name="description" content="Direcionamento direto para todos os ambientes de aulas online da UNEB: Salas UNEAD, AVA Moodle, Cursos Livres (CLOn), Microsoft Teams e Letramento Digital.">
   <link rel="icon" type="image/webp" href="assets/img/favicon.webp">
-  <script>try{var d=sessionStorage.getItem('guia-nav-dir');if(d==='forward'||d==='backward'){document.documentElement.dataset.pageEnter=d;sessionStorage.removeItem('guia-nav-dir');}}catch(e){}</script>
   <link rel="stylesheet" href="assets/css/tokens.css">
   <link rel="stylesheet" href="assets/css/base.css">
   <link rel="stylesheet" href="assets/css/layout.css">
@@ -18,6 +17,13 @@
 <div class="skip-links">
   <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo principal</a>
   <a class="skip-link" href="#menu-principal">Ir para o menu</a>
+</div>
+
+<div class="gov-bar">
+  <div class="container">
+    <span>Universidade do Estado da Bahia — Campus II, Alagoinhas</span>
+    <a href="https://portal.uneb.br/" target="_blank" rel="noopener noreferrer">Portal oficial da UNEB</a>
+  </div>
 </div>
 
 <header class="site-header">
@@ -32,8 +38,8 @@
         alt="Logo oficial da Universidade do Estado da Bahia (UNEB)"
       >
       <span class="site-brand__text">
-        <span class="site-brand__title">Guia do Calouro — UNEB Campus II</span>
-        <span class="site-brand__sub">Alagoinhas · DCET II · DEDC II · DLLARTES II</span>
+        <span class="site-brand__title">Guia do Calouro</span>
+        <span class="site-brand__sub">DCET II · DEDC II · DLLARTES II</span>
       </span>
     </a>
     <button
@@ -51,189 +57,182 @@
       <span>Menu</span>
     </button>
   </div>
+</header>
 
-  <nav class="primary-nav container" id="menu-principal" aria-label="Navegação principal">
+<nav class="primary-nav" id="menu-principal" aria-label="Navegação principal">
+  <div class="container">
     <ul class="primary-nav__list" id="menu-principal-lista">
       <li><a class="primary-nav__link" href="index.html">Início</a></li>
-      <li><a class="primary-nav__link" href="campus-ii.html">Campus II</a></li>
-      <li><a class="primary-nav__link" href="vida-academica.html">Vida Acadêmica</a></li>
-      <li><a class="primary-nav__link" href="aulas-online.html" aria-current="page">Aulas Online</a></li>
-      <li><a class="primary-nav__link" href="nupe.html" title="Núcleo de Pesquisa e Extensão">NUPE</a></li>
-      <li><a class="primary-nav__link" href="nais-inclusao.html" title="Núcleos de Acessibilidade e Inclusão, Saúde Mental e Ouvidoria">NAIs</a></li>
-      <li><a class="primary-nav__link" href="beneficios.html">Benefícios</a></li>
-      <li><a class="primary-nav__link" href="assistencia-estudantil.html">Assistência</a></li>
-      <li><a class="primary-nav__link" href="pos-graduacao.html">Pós-Graduação</a></li>
-      <li><a class="primary-nav__link" href="portais-e-contatos.html">Portais</a></li>
+      <li class="primary-nav__group">
+        <button type="button" class="primary-nav__label" aria-expanded="false">Primeiros passos</button>
+        <ul class="primary-nav__sub">
+          <li><a class="primary-nav__link" href="campus-ii.html">Campus II e cursos</a></li>
+          <li><a class="primary-nav__link" href="vida-academica.html">Vida acadêmica</a></li>
+          <li><a class="primary-nav__link" href="aulas-online.html" aria-current="page">Aulas online</a></li>
+        </ul>
+      </li>
+      <li class="primary-nav__group">
+        <button type="button" class="primary-nav__label" aria-expanded="false">Apoio ao estudante</button>
+        <ul class="primary-nav__sub">
+          <li><a class="primary-nav__link" href="assistencia-estudantil.html">Assistência estudantil</a></li>
+          <li><a class="primary-nav__link" href="beneficios.html">Benefícios do vínculo</a></li>
+          <li><a class="primary-nav__link" href="nais-inclusao.html">Inclusão e acolhimento</a></li>
+        </ul>
+      </li>
+      <li class="primary-nav__group">
+        <button type="button" class="primary-nav__label" aria-expanded="false">Pesquisa e pós</button>
+        <ul class="primary-nav__sub">
+          <li><a class="primary-nav__link" href="nupe.html">Pesquisa e extensão (NUPE)</a></li>
+          <li><a class="primary-nav__link" href="pos-graduacao.html">Pós-graduação</a></li>
+        </ul>
+      </li>
+      <li><a class="primary-nav__link" href="portais-e-contatos.html">Portais e contatos</a></li>
     </ul>
-  </nav>
-</header>
+  </div>
+</nav>
 <!-- @partial:header:end -->
 
-  <nav class="breadcrumb container" aria-label="Caminho da página">
+  <nav class="breadcrumb container" aria-label="Você está aqui">
     <ol>
       <li><a href="index.html">Início</a></li>
-      <li aria-current="page">Aulas Online</li>
+      <li>Primeiros passos</li>
+      <li aria-current="page">Aulas online</li>
     </ol>
   </nav>
 
   <main id="conteudo-principal" class="main-content container">
-    <section class="section">
-      <h1>Aulas Online da UNEB — Acessos Oficiais Diretos</h1>
-      <p class="section__lead">
-        A UNEB usa mais de uma plataforma para aulas virtuais, atividades à distância e aulas síncronas ao vivo.
-        Abaixo você entra direto no ambiente certo e confere o usuário e a senha de cada um sem errar o login.
-      </p>
+    <header class="page-head">
+      <h1>Aulas online da UNEB</h1>
+      <p class="page-head__lead">A UNEB usa ambientes diferentes para atividades a distância, aulas ao vivo e cursos livres. Confira qual usuário e senha usar em cada plataforma antes de entrar.</p>
+    </header>
 
-      <div class="callout">
-        <p class="callout__title">Alerta importante de segurança sobre o Ambiente Virtual de Aprendizagem (AVA Moodle — avate.uneb.br)</p>
-        <p>
-          Durante verificação em dezembro de 2026, a página inicial de <code>avate.uneb.br</code> exibiu palavras de spam injetadas no topo do texto da capa.
-          <strong>Recomendação:</strong> entre preferencialmente pelo hub oficial das <strong>Salas de Suporte Pedagógico da Unidade Acadêmica de Educação a Distância (UNEAD)</strong> ou pelo link direto da sala enviado pelo seu professor/Colegiado, e avise a Gerência de Informática (<abbr title="Gerência de Informática">GERINF</abbr>, <code>sd@uneb.br</code>) se notar links suspeitos.
-        </p>
-      </div>
-    </section>
-
-    <section class="section" aria-labelledby="titulo-credenciais">
-      <h2 id="titulo-credenciais">Não confunda o usuário e a senha de cada plataforma</h2>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th scope="col">Sistema</th>
-              <th scope="col">Qual usuário usar?</th>
-              <th scope="col">Qual é a senha inicial?</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <th scope="row">Salas UNEAD / AVA Moodle (<code>avate.uneb.br</code>)</th>
-              <td>Apenas o <strong>número de matrícula</strong> (<strong>sem</strong> <code>@uneb.br</code>)</td>
-              <td><strong><code>12345</code></strong> no Campus II (ou <code>123456</code> / <code>1234567</code>; e <code>1234</code> em salas de Educação a Distância — EaD — da UNEAD)</td>
-            </tr>
-            <tr>
-              <th scope="row">Portal 365 e Microsoft Teams</th>
-              <td><strong><code>[matrícula]@uneb.br</code></strong> (com <code>@uneb.br</code>)</td>
-              <td>Mesma senha do Sagres (inicial: <code>Aa@1234567</code>, alterada em <code>acesso.uneb.br</code>)</td>
-            </tr>
-            <tr>
-              <th scope="row">Sagres e Minha Biblioteca</th>
-              <td>Apenas o <strong>número de matrícula</strong></td>
-              <td>Inicial <code>Aa@1234567</code> (1ª maiúscula + 2ª minúscula + <code>@</code> + 7 primeiros dígitos do CPF)</td>
-            </tr>
-            <tr>
-              <th scope="row">Cursos Livres Online (CLOn)</th>
-              <td>Cadastro próprio criado na plataforma</td>
-              <td>Senha definida por você ao criar sua conta no CLOn</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-
-    <section class="section" aria-labelledby="titulo-ambientes">
-      <h2 id="titulo-ambientes">Ambientes Oficiais de Ensino Virtual</h2>
-      <div class="grid-2">
-        <article class="official-access-card">
-          <span class="official-access-card__eyebrow">Entrada Principal Recomendada</span>
-          <h3>1. Salas de Suporte Pedagógico (UNEAD / UNEB Digital)</h3>
-          <p>Centraliza os links oficiais para salas virtuais de graduação presencial, EaD, pós-graduação e suporte pedagógico coordenados pela UNEAD.</p>
-          <div class="card__actions">
-            <a class="btn btn--primary" href="https://unead.uneb.br/salas-suporte-pedagogico/" target="_blank" rel="noopener noreferrer">Entrar nas Salas UNEAD <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-            <a class="btn btn--outline" href="https://unead.uneb.br/" target="_blank" rel="noopener noreferrer">Portal UNEAD <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+    <div class="page-layout">
+      <article>
+        <section class="section" id="alerta-ava" aria-labelledby="titulo-alerta-ava">
+          <h2 id="titulo-alerta-ava">Aviso de segurança sobre o AVA Moodle</h2>
+          <div class="callout callout--alert">
+            <p class="callout__title">Cuidado na capa de avate.uneb.br</p>
+            <p>Na verificação de dezembro de 2026, a capa do Ambiente Virtual de Aprendizagem (<abbr title="Ambiente Virtual de Aprendizagem">AVA</abbr> Moodle, <code>avate.uneb.br</code>) exibiu termos de spam injetados no topo. Entre preferencialmente pelas Salas de Suporte Pedagógico da Unidade Acadêmica de Educação a Distância (<abbr title="Unidade Acadêmica de Educação a Distância">UNEAD</abbr>) ou pelo link direto da sala enviado pelo docente; comunique links suspeitos à Gerência de Informática (<abbr title="Gerência de Informática">GERINF</abbr>, <code>sd@uneb.br</code>).</p>
           </div>
-        </article>
+        </section>
 
-        <article class="official-access-card">
-          <span class="official-access-card__eyebrow">Aulas ao Vivo (Síncronas)</span>
-          <h3>2. Microsoft Teams e Portal 365</h3>
-          <p>Usado por professores para aulas ao vivo por vídeo, reuniões de orientação e compartilhamento de arquivos no OneDrive (100 GB gratuitos). Entre com <code>[matrícula]@uneb.br</code>.</p>
-          <div class="card__actions">
-            <a class="btn btn--primary" href="https://portal365.uneb.br/" target="_blank" rel="noopener noreferrer">Abrir Teams e Portal 365 <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+        <section class="section" id="credenciais" aria-labelledby="titulo-credenciais">
+          <h2 id="titulo-credenciais">Usuário e senha de cada plataforma</h2>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">Sistema</th>
+                  <th scope="col">Usuário</th>
+                  <th scope="col">Senha inicial</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Salas UNEAD / AVA Moodle</th>
+                  <td>Apenas o número de matrícula (sem <code>@uneb.br</code>)</td>
+                  <td><code>12345</code> no Campus II (ou <code>123456</code> / <code>1234567</code>; <code>1234</code> em Educação a Distância — EaD)</td>
+                </tr>
+                <tr>
+                  <th scope="row">Portal 365 e Microsoft Teams</th>
+                  <td><code>[matrícula]@uneb.br</code></td>
+                  <td>Mesma senha do Sagres (inicial: <code>Aa@1234567</code>, alterada no Acesso UNEB)</td>
+                </tr>
+                <tr>
+                  <th scope="row">Sagres e Minha Biblioteca</th>
+                  <td>Apenas o número de matrícula</td>
+                  <td><code>Aa@1234567</code> (1ª maiúscula + 2ª minúscula + <code>@</code> + 7 primeiros dígitos do CPF)</td>
+                </tr>
+                <tr>
+                  <th scope="row">Cursos Livres Online (CLOn)</th>
+                  <td>Cadastro próprio criado na plataforma</td>
+                  <td>Senha definida por você ao se cadastrar</td>
+                </tr>
+              </tbody>
+            </table>
           </div>
-        </article>
+        </section>
 
-        <article class="official-access-card">
-          <div class="section-logo-row">
-            <img class="official-logo official-logo--compact" src="assets/img/logos/logo-unead-clon.webp" width="268" height="83" loading="lazy" decoding="async" alt="Logo oficial da UNEAD e Cursos Livres Online (CLOn) da UNEB">
-          </div>
-          <span class="official-access-card__eyebrow">Certificados para Atividades Complementares</span>
-          <h3>3. Cursos Livres Online (CLOn — UNEAD)</h3>
-          <p>Plataforma aberta e gratuita com cursos rápidos de tecnologia, pesquisa e temas gerais. Os certificados podem ser aproveitados como horas de Atividades Acadêmico-Científico-Culturais (<abbr title="Atividades Acadêmico-Científico-Culturais">ACC</abbr>).</p>
-          <div class="card__actions">
-            <a class="btn btn--primary" href="https://extensaounead.uneb.br/" target="_blank" rel="noopener noreferrer">Acessar Cursos Livres (CLOn) <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-          </div>
-        </article>
+        <section class="section" id="ambientes" aria-labelledby="titulo-ambientes">
+          <h2 id="titulo-ambientes">Ambientes oficiais de ensino virtual</h2>
+          <ul class="topic-list">
+            <li>
+              <h3>Salas de Suporte Pedagógico (UNEAD)</h3>
+              <p>Hub oficial com links seguros para salas virtuais de graduação presencial, EaD e pós-graduação.</p>
+              <a class="more-link" href="https://unead.uneb.br/salas-suporte-pedagogico/" target="_blank" rel="noopener noreferrer">Entrar nas Salas UNEAD <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            </li>
+            <li>
+              <h3>Microsoft Teams e Portal 365</h3>
+              <p>Usado para aulas síncronas ao vivo por vídeo, reuniões e armazenamento de 100 GB no OneDrive.</p>
+              <a class="more-link" href="https://portal365.uneb.br/" target="_blank" rel="noopener noreferrer">Abrir Teams e Portal 365 <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            </li>
+            <li>
+              <h3>Cursos Livres Online (CLOn — UNEAD)</h3>
+              <p>Cursos abertos gratuitos com certificados que podem contar horas de Atividades Acadêmico-Científico-Culturais (<abbr title="Atividades Acadêmico-Científico-Culturais">ACC</abbr>).</p>
+              <a class="more-link" href="https://extensaounead.uneb.br/" target="_blank" rel="noopener noreferrer">Acessar o CLOn <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            </li>
+            <li>
+              <h3>Letramento Digital e tutoriais discentes</h3>
+              <p>Guias oficiais para ingressantes aprenderem a usar os ambientes virtuais (alguns tutoriais externos incluem vídeos explicativos).</p>
+              <p>
+                <a class="more-link" href="https://unead.uneb.br/curso-de-letramento-digital-para-ingressantes-do-vestibular/" target="_blank" rel="noopener noreferrer">Curso de Letramento Digital <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+                ·
+                <a class="more-link" href="https://unead.uneb.br/tutoriais-discentes/" target="_blank" rel="noopener noreferrer">Tutoriais discentes da UNEAD <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+              </p>
+            </li>
+            <li>
+              <h3>AVA Moodle Campus II (avate.uneb.br)</h3>
+              <p>Ambiente virtual tradicional de disciplinas; observe o alerta de segurança acima antes de acessar links na capa.</p>
+              <a class="more-link" href="https://avate.uneb.br/" target="_blank" rel="noopener noreferrer">Acessar AVA Moodle (avate.uneb.br) <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            </li>
+          </ul>
+        </section>
 
-        <article class="official-access-card">
-          <span class="official-access-card__eyebrow">Ambiente Moodle &amp; Letramento</span>
-          <h3>4. AVA Moodle, Letramento Digital e Tutoriais</h3>
-          <p>Além do curso de Letramento Digital para ingressantes, os tutoriais discentes externos da UNEAD trazem guias em texto/vídeo (mantemos este site sem vídeos para economizar seus dados).</p>
-          <div class="card__actions">
-            <a class="btn btn--outline" href="https://unead.uneb.br/curso-de-letramento-digital-para-ingressantes-do-vestibular/" target="_blank" rel="noopener noreferrer">Letramento Digital <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-            <a class="btn btn--outline" href="https://unead.uneb.br/tutoriais-discentes/" target="_blank" rel="noopener noreferrer">Tutoriais Discentes <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-            <a class="btn btn--secondary" href="https://avate.uneb.br/" target="_blank" rel="noopener noreferrer">AVA Moodle (Ver Alerta) <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-          </div>
-        </article>
-      </div>
-    </section>
+        <div class="next-step">
+          <p>Próximo passo</p>
+          <a href="assistencia-estudantil.html">Assistência estudantil: moradia, Mais Futuro e auxílios</a>
+        </div>
+      </article>
 
-    <aside class="next-steps" aria-labelledby="prox-passo-aulas">
-      <h2 id="prox-passo-aulas">Qual é o próximo passo?</h2>
-      <p>Veja o guia completo sobre o login <code>@uneb.br</code>, Comprovante do Sagres e todos os benefícios estudantis disponíveis.</p>
-      <div class="next-steps__actions">
-        <a class="btn btn--primary" href="beneficios.html">Ver Benefícios com Vínculo UNEB</a>
-        <a class="btn btn--outline" href="nupe.html">Conhecer o NUPE</a>
-      </div>
-    </aside>
+      <aside class="page-aside">
+        <nav class="toc" aria-label="Nesta página">
+          <h2>Nesta página</h2>
+          <ul>
+            <li><a href="#alerta-ava">Aviso de segurança</a></li>
+            <li><a href="#credenciais">Usuário e senha</a></li>
+            <li><a href="#ambientes">Ambientes oficiais</a></li>
+          </ul>
+        </nav>
+      </aside>
+    </div>
   </main>
 
   <!-- @partial:footer:start -->
 <footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
+      <img class="brand-logo" src="assets/img/logos/logo-uneb.webp" width="192" height="104" loading="lazy" decoding="async" alt="Logo oficial da Universidade do Estado da Bahia (UNEB)">
       <div>
-        <img class="brand-logo" src="assets/img/logos/logo-uneb.webp" width="192" height="104" loading="lazy" decoding="async" alt="Logo oficial da Universidade do Estado da Bahia (UNEB)">
-        <h2>Guia do Calouro UNEB</h2>
-        <p>Guia independente feito para orientar ingressantes da Universidade do Estado da Bahia no Campus II (Alagoinhas), em linguagem simples e acessível.</p>
-        <p><strong>Endereço do Campus II:</strong><br>Av. Governador Landulfo Alves / Rodovia BR-110, Km 03 (Km 342), Bairro Riacho do Mel — Alagoinhas/BA.</p>
+        <h2>Guia do Calouro — UNEB Campus II</h2>
+        <p>Guia independente, em linguagem simples, para quem entra na Universidade do Estado da Bahia (UNEB) em Alagoinhas.</p>
       </div>
-
       <div>
-        <h2>Seções do Guia</h2>
-        <ul class="footer-list">
-          <li><a href="index.html">Início e Primeiros 5 Passos</a></li>
-          <li><a href="campus-ii.html">Campus II, Departamentos e Biblioteca</a></li>
-          <li><a href="vida-academica.html">Vida Acadêmica, Sagres e Grade</a></li>
-          <li><a href="aulas-online.html">Aulas Online (UNEAD, AVA e Teams)</a></li>
-          <li><a href="nupe.html">NUPE (Pesquisa e Extensão)</a></li>
-        </ul>
-      </div>
-
-      <div>
-        <h2>Direitos e Apoio</h2>
-        <ul class="footer-list">
-          <li><a href="nais-inclusao.html">NAIs, SAIN e Apoio Psicossocial</a></li>
-          <li><a href="beneficios.html">Benefícios Estudantis e Acesso UNEB</a></li>
-          <li><a href="assistencia-estudantil.html">Moradia, Mais Futuro e Auxílios</a></li>
-          <li><a href="pos-graduacao.html">Pós-Graduação no Campus II</a></li>
-          <li><a href="portais-e-contatos.html">Central de Portais e Glossário</a></li>
-        </ul>
+        <h2>Endereço do Campus II</h2>
+        <p>Av. Governador Landulfo Alves / Rodovia BR-110, Km 03 (Km 342), Bairro Riacho do Mel — Alagoinhas/BA.</p>
       </div>
     </div>
-
     <div class="footer-meta">
       <p>
-        <strong>Aviso de transparência:</strong> Este projeto é um guia informativo independente e não substitui editais, portarias ou atos oficiais da UNEB.
-        Valores e prazos podem mudar conforme o edital vigente. <strong>Última verificação:</strong> Semestre 2026.2 / 2027.1 (Dezembro/2026).
-        <a href="https://github.com/Gabrieljacob512/guia-calouro/issues" target="_blank" rel="noopener noreferrer">Informar correção ou atualização no GitHub</a> ·
-        <a href="https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/vlibras" target="_blank" rel="noopener noreferrer">Acessibilidade em Libras (extensão VLibras)</a>
+        Este guia não substitui editais, portarias ou atos oficiais da UNEB. Valores e prazos podem mudar.
+        Última verificação: dezembro de 2026.
+        <a href="https://github.com/Gabrieljacob512/guia-calouro/issues" target="_blank" rel="noopener noreferrer">Informar correção no GitHub</a> ·
+        <a href="https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/vlibras" target="_blank" rel="noopener noreferrer">Acessibilidade em Libras (VLibras)</a>
       </p>
     </div>
   </div>
 </footer>
 <!-- @partial:footer:end -->
 
-  <script defer src="assets/js/transitions.js"></script>
   <script defer src="assets/js/navigation.js"></script>
 </body>
 </html>
