@@ -35,3 +35,8 @@ Estas regras governam qualquer alteração ou expansão futura neste repositóri
    node scripts/validate-assets.mjs
    ```
 3. Confirmar orçamento de 1ª carga fria `<= 265 KB` por página e zero erros de auditoria.
+
+## 6. Fluxo Automatizado de Commit, PR e Merge (Dois Agentes)
+Sempre que o usuário pedir para **commitar na `feat-gabriel-jacob`**, **subir alterações**, **abrir Pull Request** ou **publicar na `main`**, executar obrigatoriamente o fluxo em duas etapas com agentes separados:
+1. **Agente 1 (`committer-feat-gabriel`):** seguir [`.agents/skills/committer-feat-gabriel/SKILL.md`](./.agents/skills/committer-feat-gabriel/SKILL.md) — validar SSOT/ativos, revisar o diff, commitar e enviar para `origin/feat-gabriel-jacob`.
+2. **Agente 2 (`pr-revisor-merge-main`):** seguir [`.agents/skills/pr-revisor-merge-main/SKILL.md`](./.agents/skills/pr-revisor-merge-main/SKILL.md) — abrir/atualizar PR para `main`, avaliar conflitos e qualidade, resolver conflitos quando existirem, fazer merge na `main` (preservando a branch `feat-gabriel-jacob`) e sincronizar `main` e `feat-gabriel-jacob` localmente.
