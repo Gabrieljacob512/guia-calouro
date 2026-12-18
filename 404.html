@@ -6,78 +6,69 @@
   <title>Página não encontrada (404) — Guia do Calouro UNEB Campus II</title>
   <meta name="description" content="Página não encontrada no Guia do Calouro da UNEB Campus II. Volte para o início ou escolha uma das seções principais.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23123C69'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='bold' font-size='28' fill='%23FAF7F2'%3EGC%3C/text%3E%3C/svg%3E">
-  <script>try{var r=document.documentElement,c=localStorage.getItem('guia-contrast'),s=localStorage.getItem('guia-font-scale');if(c==='high')r.dataset.contrast='high';if(s==='sm'||s==='lg')r.dataset.fontScale=s;}catch(e){}</script>
+  <script>try{var d=sessionStorage.getItem('guia-nav-dir');if(d==='forward'||d==='backward'){document.documentElement.dataset.pageEnter=d;sessionStorage.removeItem('guia-nav-dir');}}catch(e){}</script>
   <style>
     :root {
       --bg: #FAF7F2; --surf: #F2ECE1; --card: #FFFFFF; --ink: #1A1E24;
-      --muted: #464E58; --link: #123C69; --terra: #8B3013; --border: #D8CFC2; --font-scale: 1;
-    }
-    [data-font-scale="sm"] { --font-scale: 0.89; }
-    [data-font-scale="lg"] { --font-scale: 1.22; }
-    [data-contrast="high"] {
-      --bg: #0B0D10; --surf: #14181F; --card: #0B0D10; --ink: #FFFFFF;
-      --muted: #E5E7EB; --link: #FFE600; --terra: #FFE600; --border: #FFFFFF;
+      --muted: #464E58; --link: #123C69; --terra: #8B3013; --border: #D8CFC2;
     }
     * { box-sizing: border-box; }
-    body { margin: 0; background: var(--bg); color: var(--ink); font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: calc(1.125rem * var(--font-scale)); line-height: 1.65; }
-    .container { max-width: 70rem; margin: 0 auto; padding: 1rem; }
-    .utility-bar { background: var(--surf); border-bottom: 1px solid var(--border); font-size: 0.94rem; }
-    .utility-bar__inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem; }
-    .utility-bar__links, .utility-bar__controls { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
-    .utility-bar__link, .a11y-btn { display: inline-flex; align-items: center; min-height: 3rem; padding: 0 0.75rem; font-weight: 700; text-decoration: none; border-radius: 0.375rem; }
-    .a11y-btn { background: var(--card); color: var(--ink); border: 1.5px solid var(--border); cursor: pointer; font: inherit; font-weight: 700; }
-    .a11y-btn[aria-pressed="true"] { background: var(--link); color: #FFFFFF; border-color: var(--link); }
-    [data-contrast="high"] .a11y-btn[aria-pressed="true"] { color: #0B0D10; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 0.9375rem; line-height: 1.6; overflow-x: clip; }
+    @keyframes pageInR { from { opacity: 0; transform: translate3d(2.5rem, 0, 0); } to { opacity: 1; transform: translate3d(0, 0, 0); } }
+    @keyframes pageInL { from { opacity: 0; transform: translate3d(-2.5rem, 0, 0); } to { opacity: 1; transform: translate3d(0, 0, 0); } }
+    @media (prefers-reduced-motion: no-preference) {
+      [data-page-enter="forward"] main { animation: pageInR 320ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+      [data-page-enter="backward"] main { animation: pageInL 320ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+      [data-page-leave="forward"] main { opacity: 0; transform: translate3d(-2rem, 0, 0); transition: opacity 200ms ease, transform 200ms ease; }
+      [data-page-leave="backward"] main { opacity: 0; transform: translate3d(2rem, 0, 0); transition: opacity 200ms ease, transform 200ms ease; }
+    }
+    .container { max-width: 70rem; margin: 0 auto; padding: 0.85rem 1rem; }
     .site-header { background: var(--card); border-bottom: 2px solid var(--border); }
-    .site-header__top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
-    .site-footer { border-top: 2px solid var(--border); margin-top: 3rem; background: var(--surf); padding-block: 1.5rem; }
-    .menu-toggle, .skip-links, .primary-nav__item--mobile-only { display: none; }
-    .primary-nav { border-top: 1px solid var(--border); padding-block: 0.5rem; }
-    .primary-nav__list, .footer-list { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.25rem 0.5rem; margin: 0; }
-    .primary-nav__link { display: inline-flex; align-items: center; min-height: 3rem; padding: 0.35rem 0.65rem; border-radius: 0.375rem; text-decoration: none; font-weight: 700; font-size: 0.96rem; color: var(--ink); }
-    .primary-nav__link:hover { background: var(--surf); color: var(--link); }
+    .site-header__top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 0.55rem; }
+    .site-footer { border-top: 2px solid var(--border); margin-top: 2.5rem; background: var(--surf); padding-block: 1.5rem; }
+    .menu-toggle, .skip-links { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
+    .primary-nav { border-top: 1px solid var(--border); padding-block: 0.3rem; }
+    .primary-nav__list, .footer-list { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.15rem 0.25rem; margin: 0; }
+    .primary-nav__link { position: relative; display: inline-flex; align-items: center; min-height: 3rem; padding: 0.3rem 0.52rem; border-radius: 0.375rem; text-decoration: none; font-weight: 700; font-size: 0.86rem; color: var(--ink); transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1), color 180ms ease, background-color 180ms ease; }
+    .primary-nav__link:hover { background: var(--surf); color: var(--link); transform: scale(1.11) translateY(-1px); }
     .footer-grid { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); }
-    .site-brand { text-decoration: none; color: var(--link); font-weight: 700; display: flex; flex-direction: column; }
-    .site-brand__sub { font-size: 0.9rem; color: var(--muted); font-weight: 400; }
+    .site-brand { text-decoration: none; color: var(--link); font-weight: 700; display: inline-flex; align-items: center; gap: 0.75rem; }
+    .site-brand__text { display: flex; flex-direction: column; }
+    .site-brand__title { font-size: 1.1rem; line-height: 1.2; }
+    .site-brand__sub { font-size: 0.82rem; color: var(--muted); font-weight: 400; }
+    .brand-logo { display: block; height: 2.35rem; width: auto; flex-shrink: 0; }
     a { color: var(--link); }
     h1, h2 { line-height: 1.25; }
+    h1 { font-size: clamp(1.5rem, 2.4vw, 2.05rem); }
     .card-404 { background: var(--card); border: 2px solid var(--border); border-left: 6px solid var(--terra); border-radius: 0.625rem; padding: 1.5rem; margin-block: 2rem; }
     .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.25rem; }
-    .btn { display: inline-flex; align-items: center; min-height: 3rem; padding: 0.65rem 1.2rem; border-radius: 0.375rem; font-weight: 700; text-decoration: none; border: 2px solid var(--link); }
+    .btn { display: inline-flex; align-items: center; min-height: 3rem; padding: 0.6rem 1.1rem; border-radius: 0.375rem; font-weight: 700; text-decoration: none; border: 2px solid var(--link); }
     .btn--primary { background: var(--link); color: #FFFFFF; }
-    [data-contrast="high"] .btn--primary { color: #0B0D10; }
     .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
   </style>
 </head>
 <body>
   <!-- @partial:header:start -->
 <div class="skip-links">
-  <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo principal [1]</a>
-  <a class="skip-link" href="#menu-principal">Ir para o menu [2]</a>
-</div>
-
-<div class="utility-bar" aria-label="Atalhos e ferramentas de acessibilidade">
-  <div class="container utility-bar__inner">
-    <div class="utility-bar__links">
-      <a class="utility-bar__link" href="#conteudo-principal">Conteúdo [1]</a>
-      <a class="utility-bar__link" href="#menu-principal">Menu [2]</a>
-      <a class="utility-bar__link" href="portais-e-contatos.html#glossario">Portais e Siglas [3]</a>
-    </div>
-    <div class="utility-bar__controls" role="group" aria-label="Ajustar leitura e contraste">
-      <button type="button" class="a11y-btn" data-font-action="sm" aria-pressed="false" aria-label="Diminuir tamanho da letra">A−</button>
-      <button type="button" class="a11y-btn" data-font-action="default" aria-pressed="true" aria-label="Tamanho padrão da letra">Padrão</button>
-      <button type="button" class="a11y-btn" data-font-action="lg" aria-pressed="false" aria-label="Aumentar tamanho da letra">A+</button>
-      <button type="button" class="a11y-btn" id="btn-high-contrast" aria-pressed="false">Alto Contraste</button>
-      <span id="a11y-live" class="sr-only" aria-live="polite"></span>
-    </div>
-  </div>
+  <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo principal</a>
+  <a class="skip-link" href="#menu-principal">Ir para o menu</a>
 </div>
 
 <header class="site-header">
   <div class="container site-header__top">
     <a class="site-brand" href="index.html">
-      <span class="site-brand__title">Guia do Calouro — UNEB Campus II</span>
-      <span class="site-brand__sub">Alagoinhas · DCET II · DEDC II · DLLARTES II</span>
+      <img
+        class="brand-logo"
+        src="assets/img/logos/logo-uneb.webp"
+        width="192"
+        height="104"
+        decoding="async"
+        alt="Logo oficial da Universidade do Estado da Bahia (UNEB)"
+      >
+      <span class="site-brand__text">
+        <span class="site-brand__title">Guia do Calouro — UNEB Campus II</span>
+        <span class="site-brand__sub">Alagoinhas · DCET II · DEDC II · DLLARTES II</span>
+      </span>
     </a>
     <button
       type="button"
@@ -101,12 +92,12 @@
       <li><a class="primary-nav__link" href="campus-ii.html">Campus II</a></li>
       <li><a class="primary-nav__link" href="vida-academica.html">Vida Acadêmica</a></li>
       <li><a class="primary-nav__link" href="aulas-online.html">Aulas Online</a></li>
-      <li><a class="primary-nav__link" href="nupe.html">NUPE e NAIs</a></li>
-      <li class="primary-nav__item--mobile-only"><a class="primary-nav__link" href="nais-inclusao.html">NAIs e Inclusão</a></li>
+      <li><a class="primary-nav__link" href="nupe.html">NUPE</a></li>
+      <li><a class="primary-nav__link" href="nais-inclusao.html">NAIs</a></li>
       <li><a class="primary-nav__link" href="beneficios.html">Benefícios</a></li>
       <li><a class="primary-nav__link" href="assistencia-estudantil.html">Assistência</a></li>
       <li><a class="primary-nav__link" href="pos-graduacao.html">Pós-Graduação</a></li>
-      <li class="primary-nav__item--mobile-only"><a class="primary-nav__link" href="portais-e-contatos.html">Portais e Siglas</a></li>
+      <li><a class="primary-nav__link" href="portais-e-contatos.html">Portais</a></li>
     </ul>
   </nav>
 </header>
@@ -182,29 +173,20 @@
         }
       });
     }
-    var r = document.documentElement;
-    var fBtns = document.querySelectorAll("[data-font-action]");
-    var hc = document.getElementById("btn-high-contrast");
-    function save(k, v) { try { if (v) localStorage.setItem(k, v); else localStorage.removeItem(k); } catch (e) {} }
-    function syncUI() {
-      var curScale = r.dataset.fontScale || "default";
-      fBtns.forEach(function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-font-action") === curScale)); });
-      if (hc) hc.setAttribute("aria-pressed", String(r.dataset.contrast === "high"));
-    }
-    fBtns.forEach(function (btn) {
-      btn.addEventListener("click", function () {
-        var sc = btn.getAttribute("data-font-action");
-        if (sc === "sm" || sc === "lg") { r.dataset.fontScale = sc; save("guia-font-scale", sc); }
-        else { delete r.dataset.fontScale; save("guia-font-scale", ""); }
-        syncUI();
+    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!reduce) {
+      document.addEventListener("click", function (ev) {
+        if (ev.defaultPrevented || ev.button !== 0 || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
+        var a = ev.target && ev.target.closest ? ev.target.closest("a[href]") : null;
+        if (!a || a.target === "_blank") return;
+        var href = a.getAttribute("href");
+        if (!href || href.charAt(0) === "#" || href.indexOf("http") === 0) return;
+        ev.preventDefault();
+        try { sessionStorage.setItem("guia-nav-dir", "backward"); } catch (e) {}
+        document.documentElement.dataset.pageLeave = "backward";
+        window.setTimeout(function () { window.location.href = href; }, 200);
       });
-    });
-    if (hc) hc.addEventListener("click", function () {
-      if (r.dataset.contrast === "high") { delete r.dataset.contrast; save("guia-contrast", ""); }
-      else { r.dataset.contrast = "high"; save("guia-contrast", "high"); }
-      syncUI();
-    });
-    syncUI();
+    }
   })();
   </script>
 </body>
