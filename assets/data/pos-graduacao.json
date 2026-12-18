@@ -19,7 +19,13 @@
       "contato": "ppgmsb@uneb.br · (71) 99907-7967",
       "alerta": "Oferta APENAS Mestrado Acadêmico (não possui Doutorado). A versão em inglês da homepage do programa contém erro de tradução ('750 credits' em vez de 750 horas / 50 créditos).",
       "url": "https://ppgmsb.uneb.br/",
-      "url_selecao": "https://ppgmsb.uneb.br/selecao/selecaoPPGMSB.html"
+      "url_selecao": "https://ppgmsb.uneb.br/selecao/selecaoPPGMSB.html",
+      "logo": {
+        "src": "assets/img/logos/logo-ppgmsb.webp",
+        "w": 128,
+        "h": 118,
+        "alt": "Logo oficial do Programa de Pós-Graduação em Modelagem e Simulação de Biossistemas (PPGMSB)"
+      }
     },
     {
       "id": "ppgbveg",
@@ -70,7 +76,13 @@
       "contato": "Consultar portal oficial do PPGH",
       "alerta": "Oferta apenas Mestrado Acadêmico (não possui Doutorado). Não confundir o PPGH (Campus II — Alagoinhas) com o PPGHIS (Campus V — Santo Antônio de Jesus).",
       "url": "https://www.poshistoria.uneb.br/",
-      "url_selecao": "https://www.ssppg.uneb.br/"
+      "url_selecao": "https://www.ssppg.uneb.br/",
+      "logo": {
+        "src": "assets/img/logos/logo-ppgh.webp",
+        "w": 204,
+        "h": 113,
+        "alt": "Logo oficial do Programa de Pós-Graduação em História (PPGH)"
+      }
     },
     {
       "id": "pos-critica",
@@ -87,7 +99,13 @@
       "contato": "Consultar portal oficial do Pós-Crítica",
       "alerta": "Possui laboratórios abertos também à iniciação científica e participação de estudantes da graduação.",
       "url": "https://www.poscritica.uneb.br/",
-      "url_selecao": "https://www.ssppg.uneb.br/"
+      "url_selecao": "https://www.ssppg.uneb.br/",
+      "logo": {
+        "src": "assets/img/logos/logo-poscritica.webp",
+        "w": 194,
+        "h": 83,
+        "alt": "Logo oficial do Programa de Pós-Graduação em Crítica Cultural (Pós-Crítica)"
+      }
     },
     {
       "id": "pgmeale",

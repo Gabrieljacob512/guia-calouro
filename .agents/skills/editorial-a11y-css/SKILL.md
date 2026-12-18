@@ -22,16 +22,11 @@ Todo CSS deve seguir a ordem declarada em `assets/css/tokens.css`:
   - `--color-ink-muted`: `#464E58` (7,17:1+ sobre `#F2ECE1`)
   - `--color-link` / `--color-btn-primary-bg`: `#123C69` (10,47:1+)
   - `--color-accent-terracotta` / `--color-btn-secondary-bg`: `#8B3013` (7,06:1+ sobre `#F2ECE1`)
-- **Modo Alto Contraste (`[data-contrast="high"]`):**
-  - Fundo `#0B0D10`, superfície `#14181F`, texto `#FFFFFF` (19,46:1)
-  - **Botão primário:** fundo `#FFE600` com texto `#0B0D10` (**15,35:1** — nunca texto branco sobre amarelo!)
-  - **Botão secundário:** fundo `#0B0D10` com texto `#FFFFFF` e borda `2px solid #FFFFFF`
-  - **Todos os 4 selos (`confirmado-uneb`, `elegivel-academico`, `requer-comprovante`, `indisponivel-restrito`):** fundo `#14181F`, texto `#FFFFFF` ou `#FFE600` e borda `2px solid` (>= 14:1).
-- Suportar `@media (prefers-contrast: more)` e `@media (forced-colors: active)`.
+- **Suporte nativo do sistema:** suportar `@media (prefers-contrast: more)` e `@media (forced-colors: active)` diretamente nos tokens em `assets/css/themes.css` (sem botões manuais de contraste ou escala de fonte na barra superior).
 
-## 3. Acessibilidade Intergeracional & Vetos Anti-Clichê
-- Tipografia: `Atkinson Hyperlegible` (400/700) e `Source Serif 4` (700 para `h1`/`h2`), base `18px` (`1.125rem`), `line-height: 1.65`, medida `<= 65ch`.
-- Controles padronizados na faixa utilitária: **`A−`**, **`Padrão`**, **`A+`** e **`Alto Contraste`**, aplicados por script síncrono anti-flash no `<head>`.
+## 3. Acessibilidade Intergeracional, Movimento e Logos Oficiais
+- Tipografia: `Atkinson Hyperlegible` (400/700) e `Source Serif 4` (700 para `h1`/`h2`), base compacta `15px` (`0.9375rem`), `line-height: 1.6`, medida `<= 65ch`.
 - Alvos clicáveis `>= 48×48px` e foco visível (`3px solid var(--color-focus-ring)` com `outline-offset: 3px`).
-- Navegação plana de nível único no cabeçalho (sem dropdowns ocultos no desktop); mobile `< 48rem` com botão único `Menu`.
+- Navegação plana de nível único no cabeçalho (sem dropdowns ocultos no desktop), exibindo logo oficial da UNEB (`assets/img/logos/logo-uneb.webp`), destaque suave no `:hover` (`scale(1.11) translateY(-1px)` + sublinhado animado); mobile `< 48rem` com botão único `Menu`.
+- Transições entre páginas em `assets/js/transitions.js` + CSS: deslize lateral horizontal suave (entrada/saída conforme ordem das páginas) funcionando tanto em `https://` quanto em `file://` (respeitando `prefers-reduced-motion: reduce`).
 - **Proibido:** dashboards SaaS, gradientes em títulos, roxo neon sobre escuro, *glassmorphism*, cartões super-aninhados, carrosséis automáticos e pop-ups.

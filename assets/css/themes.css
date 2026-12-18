@@ -1,73 +1,4 @@
 @layer themes {
-  [data-font-scale="sm"] {
-    --font-scale: 0.89;
-  }
-
-  [data-font-scale="lg"] {
-    --font-scale: 1.22;
-  }
-
-  [data-contrast="high"] {
-    --color-bg-canvas: #0B0D10;
-    --color-bg-surface: #14181F;
-    --color-bg-card: #0B0D10;
-    --color-border-subtle: #FFFFFF;
-    --color-border-strong: #FFFFFF;
-
-    --color-ink-primary: #FFFFFF;
-    --color-ink-muted: #E5E7EB;
-    --color-link: #FFE600;
-    --color-link-hover: #FFF275;
-    --color-accent-terracotta: #FFE600;
-    --color-focus-ring: #FFE600;
-
-    --color-btn-primary-bg: #FFE600;
-    --color-btn-primary-fg: #0B0D10;
-    --color-btn-primary-hover: #FFF275;
-    --color-btn-secondary-bg: #0B0D10;
-    --color-btn-secondary-fg: #FFFFFF;
-    --color-btn-secondary-hover: #1D232C;
-
-    --color-badge-official-bg: #14181F;
-    --color-badge-official-fg: #FFFFFF;
-    --color-badge-official-border: #FFFFFF;
-
-    --color-badge-eligible-bg: #14181F;
-    --color-badge-eligible-fg: #FFE600;
-    --color-badge-eligible-border: #FFE600;
-
-    --color-badge-comprovante-bg: #14181F;
-    --color-badge-comprovante-fg: #FFFFFF;
-    --color-badge-comprovante-border: #FFFFFF;
-
-    --color-badge-restrito-bg: #14181F;
-    --color-badge-restrito-fg: #FFE600;
-    --color-badge-restrito-border: #FFE600;
-
-    --color-warning-bg: #14181F;
-    --color-warning-border: #FFE600;
-    --color-info-bg: #14181F;
-    --color-info-border: #FFFFFF;
-  }
-
-  [data-contrast="high"] .btn--secondary,
-  [data-contrast="high"] .btn--outline,
-  [data-contrast="high"] .card {
-    border: 2px solid #FFFFFF;
-  }
-
-  [data-contrast="high"] .card--terracotta,
-  [data-contrast="high"] .official-access-card {
-    border-color: #FFE600;
-  }
-
-  [data-contrast="high"] .site-brand__title,
-  [data-contrast="high"] .official-access-card__eyebrow,
-  [data-contrast="high"] .accordion summary,
-  [data-contrast="high"] .glossary-item dt {
-    color: #FFE600;
-  }
-
   @media (prefers-contrast: more) {
     :root {
       --color-border-subtle: #464E58;
@@ -75,19 +6,19 @@
   }
 
   @media (forced-colors: active) {
-    .btn, .badge, .card, .official-access-card, .callout, .a11y-btn, .filter-chip {
+    .btn, .badge, .card, .official-access-card, .callout, .filter-chip {
       border: 1px solid CanvasText;
     }
   }
 
   @media print {
-    .utility-bar, .primary-nav, .menu-toggle, .search-box, .filter-bar, .renda-calc__fields {
+    .primary-nav, .menu-toggle, .search-box, .filter-bar, .renda-calc__fields {
       display: none !important;
     }
     body {
       background: #FFFFFF;
       color: #000000;
-      font-size: 12pt;
+      font-size: 11pt;
     }
     a[href^="http"]::after {
       content: " (" attr(href) ")";

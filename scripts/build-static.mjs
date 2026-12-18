@@ -318,7 +318,10 @@ ${rows}
           : p.departamento.toLowerCase().includes("dedc")
           ? "dedc-ii"
           : "dllartes-ii";
-        return `  <article class="card" id="${esc(p.id)}" data-filter-item data-depto="${deptoKey}" data-tipo="${esc(p.tipo)}">
+        const logoHtml = p.logo
+          ? `\n    <div class="section-logo-row"><img class="official-logo official-logo--compact" src="${esc(p.logo.src)}" width="${p.logo.w}" height="${p.logo.h}" loading="lazy" decoding="async" alt="${esc(p.logo.alt)}"></div>`
+          : "";
+        return `  <article class="card" id="${esc(p.id)}" data-filter-item data-depto="${deptoKey}" data-tipo="${esc(p.tipo)}">${logoHtml}
     <span class="badge ${p.tem_doutorado ? "badge--official" : "badge--eligible"}">${esc(p.nivel)}</span>
     <h3>${esc(p.sigla)} — ${esc(p.nome)}</h3>
     <p class="card__meta">${esc(p.departamento)} · ${esc(p.duracao_creditos)} · ${esc(p.capes)}</p>

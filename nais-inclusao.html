@@ -6,7 +6,7 @@
   <title>NAIs, SAIN e Apoio Psicossocial — Guia do Calouro UNEB Campus II</title>
   <meta name="description" content="O que são os NAIs (Núcleos de Acessibilidade e Inclusão) da UNEB, quem tem direito segundo a Resolução CONSU 1.700/2025, contatos no Campus II, EMAE e Ouvidoria.">
   <link rel="icon" type="image/webp" href="assets/img/favicon.webp">
-  <script>try{var r=document.documentElement,c=localStorage.getItem('guia-contrast'),s=localStorage.getItem('guia-font-scale');if(c==='high')r.dataset.contrast='high';if(s==='sm'||s==='lg')r.dataset.fontScale=s;}catch(e){}</script>
+  <script>try{var d=sessionStorage.getItem('guia-nav-dir');if(d==='forward'||d==='backward'){document.documentElement.dataset.pageEnter=d;sessionStorage.removeItem('guia-nav-dir');}}catch(e){}</script>
   <link rel="stylesheet" href="assets/css/tokens.css">
   <link rel="stylesheet" href="assets/css/base.css">
   <link rel="stylesheet" href="assets/css/layout.css">
@@ -16,32 +16,25 @@
 <body>
   <!-- @partial:header:start -->
 <div class="skip-links">
-  <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo principal [1]</a>
-  <a class="skip-link" href="#menu-principal">Ir para o menu [2]</a>
-</div>
-
-<div class="utility-bar" aria-label="Atalhos e ferramentas de acessibilidade">
-  <div class="container utility-bar__inner">
-    <div class="utility-bar__links">
-      <a class="utility-bar__link" href="#conteudo-principal">Conteúdo [1]</a>
-      <a class="utility-bar__link" href="#menu-principal">Menu [2]</a>
-      <a class="utility-bar__link" href="portais-e-contatos.html#glossario">Portais e Siglas [3]</a>
-    </div>
-    <div class="utility-bar__controls" role="group" aria-label="Ajustar leitura e contraste">
-      <button type="button" class="a11y-btn" data-font-action="sm" aria-pressed="false" aria-label="Diminuir tamanho da letra">A−</button>
-      <button type="button" class="a11y-btn" data-font-action="default" aria-pressed="true" aria-label="Tamanho padrão da letra">Padrão</button>
-      <button type="button" class="a11y-btn" data-font-action="lg" aria-pressed="false" aria-label="Aumentar tamanho da letra">A+</button>
-      <button type="button" class="a11y-btn" id="btn-high-contrast" aria-pressed="false">Alto Contraste</button>
-      <span id="a11y-live" class="sr-only" aria-live="polite"></span>
-    </div>
-  </div>
+  <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo principal</a>
+  <a class="skip-link" href="#menu-principal">Ir para o menu</a>
 </div>
 
 <header class="site-header">
   <div class="container site-header__top">
     <a class="site-brand" href="index.html">
-      <span class="site-brand__title">Guia do Calouro — UNEB Campus II</span>
-      <span class="site-brand__sub">Alagoinhas · DCET II · DEDC II · DLLARTES II</span>
+      <img
+        class="brand-logo"
+        src="assets/img/logos/logo-uneb.webp"
+        width="192"
+        height="104"
+        decoding="async"
+        alt="Logo oficial da Universidade do Estado da Bahia (UNEB)"
+      >
+      <span class="site-brand__text">
+        <span class="site-brand__title">Guia do Calouro — UNEB Campus II</span>
+        <span class="site-brand__sub">Alagoinhas · DCET II · DEDC II · DLLARTES II</span>
+      </span>
     </a>
     <button
       type="button"
@@ -65,12 +58,12 @@
       <li><a class="primary-nav__link" href="campus-ii.html">Campus II</a></li>
       <li><a class="primary-nav__link" href="vida-academica.html">Vida Acadêmica</a></li>
       <li><a class="primary-nav__link" href="aulas-online.html">Aulas Online</a></li>
-      <li><a class="primary-nav__link" href="nupe.html">NUPE e NAIs</a></li>
-      <li class="primary-nav__item--mobile-only"><a class="primary-nav__link" href="nais-inclusao.html" aria-current="page">NAIs e Inclusão</a></li>
+      <li><a class="primary-nav__link" href="nupe.html">NUPE</a></li>
+      <li><a class="primary-nav__link" href="nais-inclusao.html" aria-current="page">NAIs</a></li>
       <li><a class="primary-nav__link" href="beneficios.html">Benefícios</a></li>
       <li><a class="primary-nav__link" href="assistencia-estudantil.html">Assistência</a></li>
       <li><a class="primary-nav__link" href="pos-graduacao.html">Pós-Graduação</a></li>
-      <li class="primary-nav__item--mobile-only"><a class="primary-nav__link" href="portais-e-contatos.html">Portais e Siglas</a></li>
+      <li><a class="primary-nav__link" href="portais-e-contatos.html">Portais</a></li>
     </ul>
   </nav>
 </header>
@@ -90,6 +83,9 @@
     </div>
 
     <section class="section">
+      <div class="section-logo-row">
+        <img class="official-logo" src="assets/img/logos/logo-sain-nai.webp" width="97" height="132" loading="eager" decoding="async" alt="Logo oficial da Secretaria de Acessibilidade e Inclusão (SAIN / NAIs) da UNEB">
+      </div>
       <h1>NAIs (Núcleos de Acessibilidade e Inclusão) e Apoio Estudantil</h1>
       <p class="section__lead">
         Muita gente chama de "NAIS" por ser o plural de <strong>NAI — Núcleo de Acessibilidade e Inclusão</strong>.
@@ -229,7 +225,7 @@
 </footer>
 <!-- @partial:footer:end -->
 
-  <script defer src="assets/js/accessibility.js"></script>
+  <script defer src="assets/js/transitions.js"></script>
   <script defer src="assets/js/navigation.js"></script>
 </body>
 </html>
