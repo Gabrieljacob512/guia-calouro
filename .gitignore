@@ -1,0 +1,15 @@
+# Arquivos de sistema operacional (Windows / macOS)
+desktop.ini
+Desktop.ini
+Thumbs.db
+ehthumbs.db
+.DS_Store
+
+# Arquivos temporários, logs e ambiente local
+*.tmp
+*.bak
+*.swp
+*.swo
+*.log
+.env
+.env.local
