@@ -70,6 +70,13 @@
       });
     }
 
+    var printBtn = document.getElementById("print-steps-btn");
+    if (printBtn) {
+      printBtn.addEventListener("click", function () {
+        window.print();
+      });
+    }
+
     updateProgress();
   }
 })();

@@ -38,7 +38,7 @@ function externalIconSvg() {
 
 function renderHeader(headerTpl, filename) {
   if (filename === "404.html") return headerTpl.trim();
-  const re = new RegExp(`(<a\\s+class="primary-nav__link"\\s+href="${filename.replace(".", "\\.")}")(>)`, "g");
+  const re = new RegExp(`(<a\\s+class="primary-nav__link"\\s+href="${filename.replace(".", "\\.")}"[^>]*)(>)`, "g");
   return headerTpl.replace(re, '$1 aria-current="page"$2').trim();
 }
 
@@ -163,7 +163,7 @@ function renderNaisCards(deptData) {
       .map(
         (d) => `  <article class="card">
     <h3>NAI — ${esc(d.sigla)}</h3>
-    <p>Atendimento acessível para discentes de ${esc(d.nome)}.</p>
+    <p>Atendimento acessível para discentes do ${esc(d.nome)}.</p>
     <p><strong>E-mail oficial:</strong> <a href="mailto:${esc(d.nai_email)}">${esc(d.nai_email)}</a></p>
   </article>`
       )
@@ -380,14 +380,15 @@ function renderGlossarioLista(portaisData) {
 
 function buildSearchIndex(deptData, benData, assData, posData, portaisData) {
   const entries = [
-    { title: "Início e Primeiros 5 Passos", category: "Página principal", url: "index.html", keywords: "inicio guia calouro 5 passos busca", summary: "Roteiro inicial para começar na UNEB Campus II sem confusão." },
+    { title: "Início e Primeiros 5 Passos", category: "Página principal", url: "index.html", keywords: "inicio guia calouro 5 passos busca parabens boas-vindas vestibular sisu semana integracao imprimir checklist", summary: "Boas-vindas, parabenização e roteiro inicial de 5 passos para começar na UNEB Campus II sem confusão." },
     { title: "Campus II — Departamentos, Cursos, Biblioteca e Ônibus", category: "Campus II", url: "campus-ii.html", keywords: "alagoinhas br-110 dcet dedc dllartes biblioteca carlos drummond pergamum onibus 5135 06 all card kim tarifa zero", summary: "Os 3 departamentos, 11 cursos de graduação, biblioteca e transporte em Alagoinhas." },
     { title: "Vida Acadêmica, Sagres, Prova Final, Lattes e ACC", category: "Vida Acadêmica", url: "vida-academica.html", keywords: "sagres matricula grade curricular pre-requisito fluxograma acc extensao 10% trancamento frequencia 75 media 7 prova final exame final lattes cnpq certificados sei calendario 2027 cps", summary: "Como montar a grade, cálculo da Prova Final, dicas de certificados ACC, Currículo Lattes e calendário 2027." },
     { title: "Calculadora da Prova Final (Exame Final UNEB)", category: "Vida Acadêmica", url: "vida-academica.html#notas-faltas", keywords: "prova final exame final calculo calculadora nota media 5 7 formula mm ef mf quanto preciso tirar", summary: "Descubra quanto precisa tirar na prova final usando a fórmula oficial (7×Mm + 3×Ef)/10 ≥ 5." },
     { title: "Currículo Lattes (CNPq) e Dicas de Certificados ACC", category: "Vida Acadêmica", url: "vida-academica.html#curriculo-lattes", keywords: "curriculo lattes cnpq cadastro certificados acc guardar pasta onedrive colegiado", summary: "Passo a passo para criar o Lattes no 1º semestre e organizar certificados para entregar na ACC." },
     { title: "Aulas Online (Salas UNEAD, AVA Moodle, CLOn e Teams)", category: "Aulas Online", url: "aulas-online.html", keywords: "aulas online avate moodle unead clon cursos livres teams portal 365 letramento digital senha 12345 Aa", summary: "Todos os acessos oficiais de aulas virtuais, senhas iniciais e aviso de segurança do AVA." },
     { title: "NUPE — Núcleo de Pesquisa e Extensão", category: "Pesquisa e Extensão", url: "nupe.html", keywords: "nupe iniciacao cientifica picin pibic sonic sisproex proiex sge spgu ppg proex pesquisa extensao", summary: "O que é o NUPE, como conseguir bolsas e links diretos por departamento." },
-    { title: "NAIs, SAIN, Apoio Psicossocial e Ouvidoria", category: "Inclusão e Apoio", url: "nais-inclusao.html", keywords: "nai nais sain acessibilidade inclusao pcd tea tdah dislexia monitor apoiador prosain emae dois altos cvv 188 ouvidoria", summary: "Apoio à inclusão (Res. 1.700/2025), saúde mental (EMAE/Dois Altos) e ouvidoria." },
+    { title: "NAIs, SAIN, Apoio Psicossocial, Anti-Trote e Ouvidoria", category: "Inclusão e Apoio", url: "nais-inclusao.html", keywords: "nai nais sain acessibilidade inclusao pcd tea tdah dislexia monitor apoiador prosain emae dois altos cvv 188 ouvidoria trote denuncia assedio acolhimento nome social resolucao 1094 ouvidoria mulher", summary: "Apoio à inclusão (Res. 1.700/2025), saúde mental, combate ao trote, Nome Social e ouvidoria." },
+    { title: "Recepção Segura, Combate ao Trote, Nome Social e Ouvidoria", category: "Inclusão e Apoio", url: "nais-inclusao.html#apoio-psicossocial", keywords: "trote denuncia recepcao acolhimento nome social resolucao 1094 identidade genero ouvidoria mulher tag oge assedio", summary: "Canais oficiais contra trote abusivo e assédio, Ouvidoria e como solicitar o Nome Social na UNEB." },
     { title: "Benefícios com Vínculo UNEB (Microsoft, Azure, Dev, Design e Descontos)", category: "Benefícios", url: "beneficios.html", keywords: "email uneb portal 365 windows azure github student jetbrains gemini google ai figma notion autodesk capes cafe spotify youtube apple dne id jovem", summary: "Subcategorias de benefícios com 4 selos verificados e passo a passo via Sagres." },
     { title: "Assistência Estudantil, Casas de Estudantes e Mais Futuro", category: "Assistência e Moradia", url: "assistencia-estudantil.html", keywords: "praes sisba residencia casa de estudantes moradia renda per capita mais futuro 400 800 parental afirmativa proaf emergencial pibid monitoria ru bar", summary: "Critérios exatos de renda, Casas de Estudantes, Mais Futuro e matriz de acúmulo." },
     { title: "Pós-Graduação no Campus II (PPGMSB, Pós-Crítica e mais)", category: "Pós-Graduação", url: "pos-graduacao.html", keywords: "pos graduacao mestrado doutorado especializacao ppgmsb biossistemas ppgbveg ppgem ppgh historia pos critica ssppg", summary: "Todos os 6 programas do Campus II, diferenciando Mestrado, Doutorado e Especialização." },

@@ -6,7 +6,7 @@
   "selos": [
     { "id": "confirmado-uneb", "classe": "badge--official", "titulo": "Confirmado pela UNEB", "descricao": "Serviço institucional já garantido e ativo para discentes da UNEB." },
     { "id": "elegivel-academico", "classe": "badge--eligible", "titulo": "Elegível via conta ou vínculo acadêmico", "descricao": "Programa externo aberto a universitários; pode depender de validação adicional." },
-    { "id": "requer-comprovante", "classe": "badge--comprovante", "titulo": "Requer Comprovante do Sagres", "descricao": "Exige envio do Comprovante de Matrícula em PDF (assinatura eletrônica) ou DNE." },
+    { "id": "requer-comprovante", "classe": "badge--comprovante", "titulo": "Requer Comprovante do Sagres", "descricao": "Exige envio do Comprovante de Matrícula em PDF (assinatura eletrônica) ou Documento Nacional do Estudante (DNE)." },
     { "id": "indisponivel-restrito", "classe": "badge--restrito", "titulo": "Não disponível ou restrito", "descricao": "Benefício sem convênio confirmado, suspenso ou inexistente no Brasil para universitários." }
   ],
   "subcategorias": [
@@ -49,7 +49,7 @@
       "selo_label": "Sem convênio UNEB confirmado",
       "resumo": "O portal Azure Dev Tools oferece ferramentas de desenvolvimento e, onde há contrato institucional de licenciamento, chaves do Windows Education.",
       "como_ativar": "Você pode testar o acesso com [matrícula]@uneb.br em azureforeducation.microsoft.com/devtools para conferir se há softwares liberados para sua conta.",
-      "observacao": "Transparência: até dezembro de 2026, a UNEB/GERINF não divulga convênio ativo que garanta chaves gratuitas de Windows 10/11 desktop para todos os alunos.",
+      "observacao": "Transparência: até dezembro de 2026, a UNEB / Gerência de Informática (GERINF) não divulga convênio ativo que garanta chaves gratuitas de Windows 10/11 desktop para todos os alunos.",
       "url": "https://azureforeducation.microsoft.com/devtools/",
       "rotulo_botao": "Testar Azure Dev Tools"
     },
@@ -60,8 +60,8 @@
       "selo": "confirmado-uneb",
       "selo_label": "Confirmado UNEB",
       "resumo": "Central oficial para trocar ou recuperar a senha unificada usada no Sagres, Portal 365 e Rede CAFe.",
-      "como_ativar": "Entre em acesso.uneb.br com [matrícula]@uneb.br. Problemas técnicos devem ser reportados à GERINF (sd@uneb.br) ou à TI local do seu departamento no Campus II.",
-      "observacao": "Senha inicial padrão em sistemas da UNEB: 1ª letra do nome maiúscula + 2ª minúscula + @ + 7 primeiros dígitos do CPF (ex.: Al@1234567). A CSUneb exige rede do campus ou VPN.",
+      "como_ativar": "Entre em acesso.uneb.br com [matrícula]@uneb.br. Problemas técnicos devem ser reportados à GERINF (sd@uneb.br) ou à Tecnologia da Informação (TI) local do seu departamento no Campus II.",
+      "observacao": "Senha inicial padrão em sistemas da UNEB: 1ª letra do nome maiúscula + 2ª minúscula + @ + 7 primeiros dígitos do CPF (ex.: Al@1234567). A Central de Serviços da UNEB (CSUneb) exige rede do campus ou Rede Privada Virtual (VPN).",
       "url": "https://acesso.uneb.br/",
       "rotulo_botao": "Abrir Acesso UNEB"
     },
@@ -121,7 +121,7 @@
       "selo_label": "Confirmado UNEB",
       "resumo": "Acesso gratuito em casa a artigos científicos pagos (CAPES via Rede CAFe) e milhares de livros digitais universitários em português (Minha Biblioteca).",
       "como_ativar": "No Portal CAPES, clique em 'Acesso CAFe', selecione 'UNEB' e entre com seu login e senha de rede da UNEB. Na Minha Biblioteca (dliportal.zbra.com.br), use matrícula + senha de rede.",
-      "observacao": "A UNEB integra oficialmente a lista de clientes federados da Rede CAFe da RNP.",
+      "observacao": "A UNEB integra oficialmente a lista de clientes federados da Rede CAFe da Rede Nacional de Ensino e Pesquisa (RNP).",
       "url": "https://www.periodicos.capes.gov.br/",
       "rotulo_botao": "Abrir Periódicos CAPES"
     },
@@ -157,7 +157,7 @@
       "selo_label": "Requer Comprovante do Sagres",
       "resumo": "Licenças educacionais anuais renováveis dos softwares de engenharia e desenho técnico da Autodesk.",
       "como_ativar": "Cadastre-se em autodesk.com/education/home e envie seu Comprovante de Matrícula emitido no Sagres na validação SheerID.",
-      "observacao": "Muito útil para estudantes de Engenharia Ambiental e Sanitária do DCET II.",
+      "observacao": "Muito útil para estudantes de Engenharia Ambiental e Sanitária do Departamento de Ciências Exatas e da Terra II (DCET II).",
       "url": "https://www.autodesk.com/education/home",
       "rotulo_botao": "Acessar Autodesk Educação"
     },
@@ -211,12 +211,12 @@
     },
     {
       "id": "dne-idjovem",
-      "titulo": "Carteira do Estudante (DNE/CIE) e ID Jovem Federal",
+      "titulo": "Carteira do Estudante (DNE / Carteira de Identificação Estudantil — CIE) e ID Jovem Federal",
       "subcategoria": "descontos-direitos",
       "selo": "requer-comprovante",
       "selo_label": "Comprovante / CadÚnico",
-      "resumo": "Garante meia-entrada em cinemas, shows e teatros (DNE nacional a partir de R$ 50 + frete). Quem tem 15–29 anos e CadÚnico (até 2 SM) pode emitir o ID Jovem gratuito com direito a passagens interestaduais e isenção da CIE.",
-      "como_ativar": "Para DNE: envie Comprovante do Sagres + foto em documentodoestudante.com.br. Para ID Jovem: use seu NIS em idjovem.juventude.gov.br.",
+      "resumo": "Garante meia-entrada em cinemas, shows e teatros (DNE nacional a partir de R$ 50 + frete). Quem tem 15–29 anos e Cadastro Único (CadÚnico, até 2 Salários Mínimos — SM) pode emitir a Identidade Jovem (ID Jovem) gratuita com direito a passagens interestaduais e isenção da CIE.",
+      "como_ativar": "Para DNE: envie Comprovante do Sagres + foto em documentodoestudante.com.br. Para ID Jovem: use seu Número de Identificação Social (NIS) em idjovem.juventude.gov.br.",
       "observacao": "Não confunda com o Cartão Estudantil de ônibus de Alagoinhas (All Card / KIM+), tratado na página do Campus II.",
       "url": "https://www.documentodoestudante.com.br/",
       "rotulo_botao": "Solicitar DNE Oficial"

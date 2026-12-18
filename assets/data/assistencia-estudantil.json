@@ -7,7 +7,7 @@
   "alertas_transparencia": [
     "O Campus II (Alagoinhas) NÃO possui Restaurante Universitário (RU) físico em operação (os RUs existentes da UNEB ficam apenas em Salvador) e não paga auxílio-alimentação nem auxílio-transporte mensal universal para quem mora fora das Casas de Estudantes.",
     "A antiga Bolsa Auxílio-Residência (BAR) foi extinta: hoje existe a Bolsa Auxílio Complementar (R$ 700,00/mês), paga exclusivamente a quem já mora nas Casas de Estudantes.",
-    "O sistema oficial de inscrição de bolsas da PRAES chama-se SISBA (www.sisba.uneb.br)."
+    "O sistema oficial de inscrição de bolsas da PRAES chama-se Sistema de Inscrição de Bolsa-Auxílio — SISBA (www.sisba.uneb.br)."
   ],
   "programas": [
     {
@@ -26,8 +26,8 @@
       "titulo": "Bolsa Auxílio Complementar (Substituta da antiga BAR)",
       "orgao": "PRAES / SISBA",
       "valor": "R$ 700,00/mês (até 12 parcelas/ano)",
-      "renda_maxima": "Exclusiva para moradores(as) das Casas de Estudantes com CadÚnico atualizado (≤ 2 anos)",
-      "criterios": "Não pode ter vínculo empregatício, MEI ou estágio remunerado; não acumula com Mais Futuro nem Partiu Estágio.",
+      "renda_maxima": "Exclusiva para moradores(as) das Casas de Estudantes com Cadastro Único para Programas Sociais do Governo Federal (CadÚnico) atualizado (≤ 2 anos)",
+      "criterios": "Não pode ter vínculo empregatício, Microempreendedor Individual (MEI) ou estágio remunerado; não acumula com Mais Futuro nem Partiu Estágio.",
       "como_solicitar": "Inscrição pelo sistema SISBA (sisba.uneb.br) durante edital aberto (ex.: Editais nº 041 e 086/2026).",
       "url": "https://www.sisba.uneb.br/login/index",
       "rotulo_botao": "Acessar SISBA (PRAES)"
@@ -79,7 +79,7 @@
     {
       "id": "emergencial-viagens",
       "titulo": "Auxílio Emergencial e Apoio a Viagens e Eventos",
-      "orgao": "PRAES / SEI Bahia / BA.GOV.BR",
+      "orgao": "PRAES / Sistema Eletrônico de Informações (SEI Bahia) / BA.GOV.BR",
       "valor": "Conforme análise socioeconômica e orçamento do pedido",
       "renda_maxima": "Situação imprevista de vulnerabilidade súbita ou apresentação de trabalho científico",
       "criterios": "Fluxo contínuo via SEI Bahia (usuário externo) e Portal BA.GOV.BR.",
@@ -89,11 +89,11 @@
     },
     {
       "id": "bolsas-academicas-estagio",
-      "titulo": "Monitoria de Ensino, PIBID, Monitor NAI (PROSAIN) e Partiu Estágio",
-      "orgao": "PROGRAD / SAIN / SAEB Bahia",
-      "valor": "Monitoria, PIBID e Monitor NAI: R$ 700,00/mês · Partiu Estágio: R$ 607,00 + auxílio-transporte",
+      "titulo": "Monitoria de Ensino, Programa Institucional de Bolsas de Iniciação à Docência (PIBID), Monitor NAI (Programa Institucional da Secretaria de Acessibilidade e Inclusão — PROSAIN) e Partiu Estágio",
+      "orgao": "Pró-Reitoria de Ensino de Graduação (PROGRAD) / Secretaria de Acessibilidade e Inclusão (SAIN) / Secretaria da Administração do Estado da Bahia (SAEB)",
+      "valor": "Monitoria, PIBID e Monitor do Núcleo de Acessibilidade e Inclusão (NAI): R$ 700,00/mês · Partiu Estágio: R$ 607,00 + auxílio-transporte",
       "renda_maxima": "Mérito acadêmico / atuação em escola, departamento ou órgão estadual",
-      "criterios": "Monitoria exige já ter cursado a disciplina (≥ 7,0). PIBID atua em Biologia (DCET II), Ed. Física (DEDC II) e Letras Português (DLLARTES II). Partiu Estágio exige ≥ 50% do curso concluído e NÃO acumula com Mais Futuro.",
+      "criterios": "Monitoria exige já ter cursado a disciplina (≥ 7,0). PIBID atua em Biologia (Departamento de Ciências Exatas e da Terra II — DCET II), Ed. Física (Departamento de Educação II — DEDC II) e Letras Português (Departamento de Linguística, Literatura e Artes II — DLLARTES II). Partiu Estágio exige ≥ 50% do curso concluído e NÃO acumula com Mais Futuro.",
       "como_solicitar": "Monitorar editais do departamento, PROGRAD, SAIN (Edital 015/2026) e SAEB Bahia.",
       "url": "https://editais.uneb.br/",
       "rotulo_botao": "Consultar Editais UNEB"
@@ -102,7 +102,7 @@
   "matriz_acumulacao": [
     { "programa_a": "Mais Futuro (R$ 400 ou R$ 800)", "programa_b": "Auxílio Parental (R$ 400)", "situacao": "Pode acumular" },
     { "programa_a": "Mais Futuro (R$ 400 ou R$ 800)", "programa_b": "Programa AFIRMATIVA / PROAF (R$ 700)", "situacao": "Pode acumular" },
-    { "programa_a": "Mais Futuro (R$ 400 ou R$ 800)", "programa_b": "IC, Extensão (PROIEX), Monitoria ou PIBID", "situacao": "Pode acumular" },
+    { "programa_a": "Mais Futuro (R$ 400 ou R$ 800)", "programa_b": "Iniciação Científica (IC), Extensão (Programa de Iniciação à Extensão Universitária — PROIEX), Monitoria ou PIBID", "situacao": "Pode acumular" },
     { "programa_a": "Mais Futuro (R$ 400 ou R$ 800)", "programa_b": "Bolsa Auxílio Complementar (PRAES) ou Partiu Estágio", "situacao": "Não pode acumular" },
     { "programa_a": "Bolsa Auxílio Complementar (R$ 700)", "programa_b": "Programa AFIRMATIVA (R$ 700)", "situacao": "Pode acumular" }
   ]
