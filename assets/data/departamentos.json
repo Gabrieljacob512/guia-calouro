@@ -10,7 +10,7 @@
     "alerta_endereco": "Todos os 3 departamentos funcionam no mesmo complexo da BR-110 (Km 03). O rodapé do site oficial do DLLARTES II grafa 'BR 101' por erro de digitação.",
     "transporte": {
       "linhas": "Linhas municipais 5135 – UNEB e Linha 06, com viagem noturna estendida até 23h.",
-      "cartao": "Cartão Estudantil All Card / aplicativo KIM+ (SMTT Alagoinhas): meia-passagem a R$ 2,30 (tarifa inteira R$ 4,60, ref. jan/2026). Envio de lista institucional pela PRAES via meiapassagem@uneb.br.",
+      "cartao": "Cartão Estudantil All Card / aplicativo KIM+ (Superintendência Municipal de Transporte e Trânsito — SMTT Alagoinhas): meia-passagem a R$ 2,30 (tarifa inteira R$ 4,60, ref. jan/2026). Envio de lista institucional pela Pró-Reitoria de Assistência Estudantil (PRAES) via meiapassagem@uneb.br.",
       "tarifa_zero": "Tarifa Zero aos domingos e feriados municipais no transporte coletivo de Alagoinhas."
     }
   },
@@ -67,7 +67,7 @@
         { "nome": "História", "grau": "Licenciatura", "turno": "Noturno e Vespertino (novo turno no Vest. 2027)", "duracao": "8 semestres", "url": "https://dedc.alagoinhas.uneb.br/historia/" },
         { "nome": "Pedagogia", "grau": "Licenciatura", "turno": "Noturno", "duracao": "8 semestres (curso e colegiado ativos; sem novas vagas regulares nos quadros de 2025–2027)", "url": "https://dedc.alagoinhas.uneb.br/pedagogia/" }
       ],
-      "alerta_portal": "As páginas dos cursos no site do DEDC II exibem '0 semestres' e campos modelo em NDE/TCC/Estágio; confira sempre os turnos no edital vigente."
+      "alerta_portal": "As páginas dos cursos no site do DEDC II exibem '0 semestres' e campos modelo em Núcleo Docente Estruturante (NDE) / Trabalho de Conclusão de Curso (TCC) / Estágio; confira sempre os turnos no edital vigente."
     },
     {
       "id": "dllartes-ii",

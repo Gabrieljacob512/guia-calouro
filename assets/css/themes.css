@@ -12,7 +12,7 @@
   }
 
   @media print {
-    .primary-nav, .menu-toggle, .search-box, .filter-bar, .renda-calc__fields {
+    .primary-nav, .menu-toggle, .search-box, .filter-bar, .renda-calc__fields, .site-footer, #reset-steps-btn, #print-steps-btn {
       display: none !important;
     }
     body {
