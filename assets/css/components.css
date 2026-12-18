@@ -103,6 +103,7 @@
 
   /* Figura editorial */
   .figure { max-width: var(--measure); }
+  .figure--wide { max-width: 100%; margin-bottom: var(--s-6); }
   .figure img { width: 100%; border-radius: var(--radius); }
   .figure figcaption { font-size: .875rem; color: var(--c-muted); margin-top: var(--s-2); }
 
