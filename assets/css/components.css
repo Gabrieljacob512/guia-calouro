@@ -79,6 +79,7 @@
   .form-input { width: 100%; min-height: var(--tap); padding: 0 var(--s-3); border: 1px solid var(--c-line-strong); border-radius: var(--radius); background: var(--c-bg); }
   .form-input:focus { border-color: var(--c-brand); }
   .form-row { display: grid; gap: var(--s-3); grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); align-items: end; margin-bottom: var(--s-3); }
+  .form-row--3 { grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); }
   .form-row label { display: block; font-weight: 600; font-size: .9375rem; margin-bottom: var(--s-1); }
   .search-results { list-style: none; padding: 0; margin-top: var(--s-3); border-top: 1px solid var(--c-line); }
   .search-results li { margin: 0; padding: var(--s-3) 0; border-bottom: 1px solid var(--c-line); }
