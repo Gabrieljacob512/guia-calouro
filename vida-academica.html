@@ -174,16 +174,30 @@
 
           <div class="calc-box" aria-labelledby="titulo-calc-final">
             <h3 id="titulo-calc-final">Calculadora da Prova Final</h3>
-            <p>Informe sua média parcial (M<sub>m</sub>) para ver quanto precisa tirar na Prova Final.</p>
+            <p>Informe sua média parcial (M<sub>m</sub>) ou as notas das 3 unidades para ver quanto precisa tirar na Prova Final.</p>
             <form id="final-calc-form" novalidate>
-              <div class="form-row">
+              <div class="filter-bar" role="group" aria-label="Modo de cálculo da média parcial">
+                <button type="button" class="filter-chip" data-calc-mode="media" aria-pressed="true">Já sei a média parcial</button>
+                <button type="button" class="filter-chip" data-calc-mode="unidades" aria-pressed="false">Calcular pelas 3 unidades</button>
+              </div>
+              <div id="final-mode-media" class="form-row">
                 <div>
                   <label for="final-mm-input">Média parcial (M<sub>m</sub>, 0 a 10)</label>
                   <input type="text" inputmode="decimal" id="final-mm-input" class="form-input" placeholder="Ex.: 5,5" autocomplete="off">
                 </div>
+              </div>
+              <div id="final-mode-unidades" class="form-row form-row--3" hidden>
                 <div>
-                  <label for="final-ef-input">Simular Prova Final (E<sub>f</sub>, opcional)</label>
-                  <input type="text" inputmode="decimal" id="final-ef-input" class="form-input" placeholder="Ex.: 6,0" autocomplete="off">
+                  <label for="final-u1-input">1ª unidade (0 a 10)</label>
+                  <input type="text" inputmode="decimal" id="final-u1-input" class="form-input" placeholder="Ex.: 5,0" autocomplete="off">
+                </div>
+                <div>
+                  <label for="final-u2-input">2ª unidade (0 a 10)</label>
+                  <input type="text" inputmode="decimal" id="final-u2-input" class="form-input" placeholder="Ex.: 6,0" autocomplete="off">
+                </div>
+                <div>
+                  <label for="final-u3-input">3ª unidade (0 a 10)</label>
+                  <input type="text" inputmode="decimal" id="final-u3-input" class="form-input" placeholder="Ex.: 5,5" autocomplete="off">
                 </div>
               </div>
               <button type="submit" class="btn btn--primary">Calcular nota necessária</button>
