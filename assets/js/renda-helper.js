@@ -2,26 +2,38 @@
   var form = document.getElementById("renda-calc-form");
   var totalInput = document.getElementById("renda-total-input");
   var pessoasInput = document.getElementById("renda-pessoas-input");
+  var smInput = document.getElementById("renda-sm-input");
   var output = document.getElementById("renda-calc-output");
-  if (!form || !totalInput || !pessoasInput || !output) return;
+  if (!form || !totalInput || !pessoasInput || !smInput || !output) return;
 
-  var sm = parseFloat(form.getAttribute("data-sm-valor") || "1621");
-  var halfSm = sm * 0.5;
-  var threeSm = sm * 3;
-  var oneHalfSm = sm * 1.5;
+  function parseDecimal(raw) {
+    var cleaned = String(raw || "").trim().replace(/\s+/g, "");
+    if (!cleaned) return NaN;
+    if (cleaned.indexOf(",") !== -1 && cleaned.indexOf(".") !== -1) {
+      cleaned = cleaned.replace(/\./g, "").replace(",", ".");
+    } else {
+      cleaned = cleaned.replace(",", ".");
+    }
+    return parseFloat(cleaned);
+  }
 
   function brl(val) {
     return val.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
   }
 
   function calcular() {
-    var total = parseFloat(String(totalInput.value).replace(",", "."));
+    var total = parseDecimal(totalInput.value);
     var pessoas = parseInt(pessoasInput.value, 10);
+    var sm = parseDecimal(smInput.value);
 
-    if (isNaN(total) || total < 0 || isNaN(pessoas) || pessoas < 1) {
-      output.innerHTML = "<p>Informe uma renda familiar bruta válida (igual ou maior que 0) e pelo menos 1 pessoa morando na casa.</p>";
+    if (isNaN(total) || total < 0 || isNaN(pessoas) || pessoas < 1 || isNaN(sm) || sm <= 0) {
+      output.innerHTML = "<p>Informe uma renda familiar bruta válida (igual ou maior que 0), pelo menos 1 pessoa morando na casa e o valor do Salário Mínimo vigente (maior que 0).</p>";
       return;
     }
+
+    var halfSm = sm * 0.5;
+    var threeSm = sm * 3;
+    var oneHalfSm = sm * 1.5;
 
     var perCapita = total / pessoas;
     var atendeMaisFuturo = perCapita <= halfSm && total <= threeSm;
@@ -39,7 +51,7 @@
         (atendeCasa ? "Dentro da faixa de renda máxima." : "Acima da faixa de 1,5 salário mínimo.") +
       "</li>",
       "</ul>",
-      "<p class='card__meta'>Aviso: cálculo educativo baseado no Salário Mínimo de " + brl(sm) + ". Não substitui a análise socioeconômica oficial da PRAES ou da SEC no edital vigente.</p>"
+      "<p class='card__meta'>Aviso: cálculo educativo baseado no Salário Mínimo informado (" + brl(sm) + "). Não substitui a análise socioeconômica oficial da PRAES ou da SEC no edital vigente.</p>"
     ];
 
     output.innerHTML = linhas.join("");
@@ -52,4 +64,5 @@
 
   totalInput.addEventListener("input", calcular);
   pessoasInput.addEventListener("input", calcular);
+  smInput.addEventListener("input", calcular);
 })();

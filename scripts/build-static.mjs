@@ -64,7 +64,7 @@ function renderDepartamentosCards(deptData) {
     </ul>
     <p class="meta"><strong>TI local:</strong> ${esc(d.ti_contato)}<br><strong>Protocolo:</strong> ${esc(d.protocolo_email)}</p>
     <p class="meta">${esc(d.alerta_portal)}</p>
-    ${ext(d.portal_url, `Site oficial do ${esc(d.sigla)}`)}
+    <p>${ext(d.portal_url, `Site oficial do ${esc(d.sigla)}`)} · ${ext(d.estrutura_url, `Administração atual e contatos do ${esc(d.sigla)}`)}</p>
   </section>`;
       })
       .join("\n") +
@@ -84,6 +84,7 @@ function renderBibliotecaTransporte(deptData) {
   <li><a href="${esc(b.portal_url)}" target="_blank" rel="noopener noreferrer">Cadastro na biblioteca (quiz online) ${externalIconSvg()}</a></li>
   <li><a href="${esc(b.pergamum_url)}" target="_blank" rel="noopener noreferrer">Catálogo Pergamum ${externalIconSvg()}</a></li>
   <li><a href="${esc(b.minha_biblioteca_url)}" target="_blank" rel="noopener noreferrer">Minha Biblioteca (livros digitais) ${externalIconSvg()}</a></li>
+  <li><a href="${esc(b.maps_url)}" target="_blank" rel="noopener noreferrer">Ver localização da Biblioteca no Google Maps ${externalIconSvg()}</a></li>
 </ul>
 <h3 id="transporte">Ônibus e meia-passagem em Alagoinhas</h3>
 <ul>
@@ -126,10 +127,14 @@ function renderNupeCards(deptData) {
     deptData.departamentos
       .map((d) => {
         const alerta = d.nupe_alerta ? `\n    <p class="meta">${esc(d.nupe_alerta)}</p>` : "";
+        const links =
+          d.estrutura_url && d.estrutura_url !== d.nupe_url
+            ? `<p>${ext(d.nupe_url, `Página do NUPE ${esc(d.sigla)}`)} · ${ext(d.estrutura_url, `Administração atual do ${esc(d.sigla)}`)}</p>`
+            : ext(d.nupe_url, `Administração atual e NUPE ${esc(d.sigla)}`);
         return `  <li>
     <h3>NUPE do ${esc(d.sigla)}</h3>
     <p>${esc(d.nupe_coord)}</p>${alerta}
-    ${ext(d.nupe_url, `Página do NUPE ${esc(d.sigla)}`)}
+    ${links}
   </li>`;
       })
       .join("\n") +
@@ -193,17 +198,28 @@ function renderBeneficiosLista(benData) {
 function renderAssistenciaProgramas(assData) {
   const alertsHtml =
     '<div class="callout">\n  <p class="callout__title">Antes de solicitar</p>\n  <ul>\n' +
-    assData.alertas_transparencia.map((a) => `    <li>${esc(a)}</li>`).join("\n") +
+    assData.alertas_transparencia
+      .map((a) => {
+        if (typeof a === "string") return `    <li>${esc(a)}</li>`;
+        const link = a.link_url
+          ? ` <a href="${esc(a.link_url)}" target="_blank" rel="noopener noreferrer">${esc(a.link_label)} ${externalIconSvg()}</a>`
+          : "";
+        return `    <li>${esc(a.texto)}${link}</li>`;
+      })
+      .join("\n") +
     "\n  </ul>\n</div>";
 
   const listHtml =
     '<ul class="topic-list">\n' +
     assData.programas
-      .map(
-        (p) => `  <li id="${esc(p.id)}">
+      .map((p) => {
+        const actions = p.maps_url
+          ? `<p>${ext(p.url, esc(p.rotulo_botao))} · ${ext(p.maps_url, esc(p.maps_label || "Ver no Google Maps"))}</p>`
+          : ext(p.url, esc(p.rotulo_botao));
+        return `  <li id="${esc(p.id)}">
     <h3>${esc(p.titulo)}</h3>
     <p class="meta">${esc(p.orgao)}</p>
-    <p><strong>Valor:</strong> ${esc(p.valor)}<br><strong>Renda:</strong> ${esc(p.renda_maxima)}</p>
+    <p><strong>Apoio:</strong> ${esc(p.valor)}<br><strong>Renda:</strong> ${esc(p.renda_maxima)}</p>
     <details class="accordion">
       <summary>Quem pode pedir e como</summary>
       <div class="accordion__body">
@@ -211,9 +227,9 @@ function renderAssistenciaProgramas(assData) {
         <p>${esc(p.como_solicitar)}</p>
       </div>
     </details>
-    ${ext(p.url, esc(p.rotulo_botao))}
-  </li>`
-      )
+    ${actions}
+  </li>`;
+      })
       .join("\n") +
     "\n</ul>";
 
@@ -319,7 +335,7 @@ function buildSearchIndex(deptData, benData, assData, posData, portaisData) {
     { title: "NAIs, SAIN, Apoio Psicossocial, Anti-Trote e Ouvidoria", category: "Inclusão e Apoio", url: "nais-inclusao.html", keywords: "nai nais sain acessibilidade inclusao pcd tea tdah dislexia monitor apoiador prosain emae dois altos cvv 188 ouvidoria trote denuncia assedio acolhimento nome social resolucao 1094 ouvidoria mulher", summary: "Apoio à inclusão (Res. 1.700/2025), saúde mental, combate ao trote, Nome Social e ouvidoria." },
     { title: "Recepção Segura, Combate ao Trote, Nome Social e Ouvidoria", category: "Inclusão e Apoio", url: "nais-inclusao.html#apoio-psicossocial", keywords: "trote denuncia recepcao acolhimento nome social resolucao 1094 identidade genero ouvidoria mulher tag oge assedio", summary: "Canais oficiais contra trote abusivo e assédio, Ouvidoria e como solicitar o Nome Social na UNEB." },
     { title: "Benefícios com Vínculo UNEB (Microsoft, Azure, Dev, Design e Descontos)", category: "Benefícios", url: "beneficios.html", keywords: "email uneb portal 365 windows azure github student jetbrains gemini google ai figma notion autodesk capes cafe spotify youtube apple dne id jovem", summary: "Subcategorias de benefícios com 4 selos verificados e passo a passo via Sagres." },
-    { title: "Assistência Estudantil, Casas de Estudantes e Mais Futuro", category: "Assistência e Moradia", url: "assistencia-estudantil.html", keywords: "praes sisba residencia casa de estudantes moradia renda per capita mais futuro 400 800 parental afirmativa proaf emergencial pibid monitoria ru bar", summary: "Critérios exatos de renda, Casas de Estudantes, Mais Futuro e matriz de acúmulo." },
+    { title: "Assistência Estudantil, Casas de Estudantes e Mais Futuro", category: "Assistência e Moradia", url: "assistencia-estudantil.html", keywords: "praes sisba residencia casa de estudantes moradia renda per capita mais futuro bolsa auxilio ajuda financeira parental afirmativa proaf emergencial pibid monitoria ru bar", summary: "Critérios de renda, Casas de Estudantes, Mais Futuro, editais vigentes e matriz de acúmulo." },
     { title: "Pós-Graduação no Campus II (PPGMSB, Pós-Crítica e mais)", category: "Pós-Graduação", url: "pos-graduacao.html", keywords: "pos graduacao mestrado doutorado especializacao ppgmsb biossistemas ppgbveg ppgem ppgh historia pos critica ssppg", summary: "Todos os 6 programas do Campus II, diferenciando Mestrado, Doutorado e Especialização." },
     { title: "Central de Portais Oficiais e Glossário Completo", category: "Portais e Siglas", url: "portais-e-contatos.html", keywords: "portais links contatos siglas glossario gerinf praes prograd cps sisba sagres lattes", summary: "Todos os links diretos oficiais e o dicionário das siglas da UNEB." },
   ];
