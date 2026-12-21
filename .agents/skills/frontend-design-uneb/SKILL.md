@@ -16,7 +16,7 @@ Os guias de FADIR/UFU, UFRB e Jornal da USP compartilham o mesmo padrão:
 - **Texto curto e factual.** Cada tópico: 1 frase do que é + 1 link "no portal oficial" para aprofundar. Não explicar tudo: mandar ao portal que já explica.
 - **Hierarquia por títulos e listas**, não por cartões coloridos. Divisores finos (1px), muito espaço em branco.
 - **Cores sóbrias**: branco (`#FFFFFF`), superfície/rodapé (`#F4F6F9`), azul primário UNEB (`#0961A4`), azul escuro institucional (`#073F6B`), texto principal (`#1F2933`), texto secundário (`#4A5563`). Acentos restritos: vermelho alerta (`#BA1B1B`), verde institucional (`#00695C`), âmbar de nota (`#C79100`). Todas as cores via tokens em `:root`.
-- **Tipografia**: uma família sans (Poppins/sistema), h1 28–36px, corpo 16–18px, linha 1.6.
+- **Tipografia**: uma família sans (Asap/sistema), h1 28–36px, corpo 16–18px, linha 1.6.
 - Fotos reais/institucionais pequenas, nunca ilustração genérica como protagonista.
 
 ## 2. Banimento de "cara de IA" (reprovar se aparecer)
