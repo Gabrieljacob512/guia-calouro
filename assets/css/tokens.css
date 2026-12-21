@@ -1,13 +1,13 @@
 @layer reset, tokens, base, layout, components, utilities, themes;
 
-@font-face { font-family: "Poppins"; src: url("../fonts/poppins-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Poppins"; src: url("../fonts/poppins-600.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
-@font-face { font-family: "Poppins"; src: url("../fonts/poppins-700.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Asap"; src: url("../fonts/asap-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Asap"; src: url("../fonts/asap-600.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: "Asap"; src: url("../fonts/asap-700.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
 
 /* Padrão editorial institucional (portal UNEB + guias UFU/UFRB/USP) */
 @layer tokens {
   :root {
-    --font-sans: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    --font-sans: "Asap", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 
     --c-bg: #FFFFFF;
     --c-on-brand: #FFFFFF;

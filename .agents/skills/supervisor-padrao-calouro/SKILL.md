@@ -25,7 +25,7 @@ Inspecione os arquivos do repositório em modo leitura e verifique cada item aba
    - A página de Assistência Estudantil acolhe o estudante deixando claro que estudar em universidade gratuita envolve custos reais de moradia, transporte e alimentação, e que permanecer é um direito?
 
 5. **Identidade Visual Fiel ao Portal UNEB ("Casca Institucional + Interior Acolhedor"):**
-   - `assets/css/tokens.css`, `base.css`, `layout.css`, `components.css` e `themes.css` preservam o visual oficial do Portal UNEB (`Poppins`, `#FFFFFF`, `#F7FAFF`, `#2A4993`, `#CF2E2E`, `#F5B731`) sem cores ou fontes genéricas desconectadas da instituição?
+   - `assets/css/tokens.css`, `base.css`, `layout.css`, `components.css` e `themes.css` preservam o visual oficial do Portal UNEB (`Asap`, `#FFFFFF`, `#F7FAFF`, `#2A4993`, `#CF2E2E`, `#F5B731`) sem cores ou fontes genéricas desconectadas da instituição?
 
 ## Formato do Parecer Obrigatório
 Ao concluir a auditoria, emita exatamente:

@@ -1,6 +1,6 @@
 ---
 name: editorial-a11y-css
-description: Padrão visual institucional alinhado ao Portal UNEB (Poppins + branco/#F7FAFF/azul #2A4993/vermelho #CF2E2E/dourado #F5B731) e acessibilidade WCAG AA/AAA em Vanilla CSS com @layer.
+description: Padrão visual institucional alinhado ao Portal UNEB (Asap + branco/#F7FAFF/azul #2A4993/vermelho #CF2E2E/dourado #F5B731) e acessibilidade WCAG AA/AAA em Vanilla CSS com @layer.
 ---
 
 # Skill: Visual Institucional Portal UNEB & Acessibilidade CSS
@@ -25,7 +25,7 @@ Todo CSS deve seguir a ordem declarada em `assets/css/tokens.css`:
 - **Suporte nativo do sistema:** suportar `@media (prefers-contrast: more)` e `@media (forced-colors: active)` diretamente nos tokens em `assets/css/themes.css` (sem botões manuais de contraste ou escala de fonte na barra superior).
 
 ## 3. Tipografia, Movimento e Logos Oficiais
-- Tipografia: `Poppins` (`400`, `600`, `700`) em títulos e corpo de texto, base compacta `15px` (`0.9375rem`), `line-height: 1.65`, medida `<= 66ch`.
+- Tipografia: `Asap` (`400`, `600`, `700`) em títulos e corpo de texto, base compacta `15px` (`0.9375rem`), `line-height: 1.65`, medida `<= 66ch`.
 - Faixa tricolor no topo do cabeçalho, barra dupla azul/vermelha sob os `h2` de seção, cartões com cantos `12px` e sombra leve (`--shadow-card`).
 - Alvos clicáveis `>= 48×48px` e foco visível (`3px solid var(--color-focus-ring)` com `outline-offset: 3px`).
 - Navegação plana de nível único no cabeçalho (sem dropdowns ocultos no desktop), exibindo logo oficial da UNEB (`assets/img/logos/logo-uneb.webp`), destaque suave no `:hover` (`scale(1.11) translateY(-1px)` + sublinhado animado em vermelho `#CF2E2E`); mobile `< 48rem` com botão único `Menu`.
